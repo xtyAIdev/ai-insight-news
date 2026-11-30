@@ -1,24 +1,4 @@
 {
- "2026-11-15": {
-  "paper": [
-   "paper|agentssl can mle agents leverage unlabeled data",
-   "paper|sketching language models context attribution",
-   "paper|classical energies learn reason 1 000x faster than looped models",
-   "paper|flex lbp learning local binary patterns exact binary inference texture classific",
-   "paper|consistent video video translation via explicit correspondences"
-  ],
-  "opensource": [
-   "opensource|magpie every agent s model",
-   "opensource|autoredteam orchestrator local mcp ai attack surface audit evidence gate",
-   "opensource|rea reverse engineer anything agents app behavior",
-   "opensource|dify build agentic workflows rag pipelines rich ai model",
-   "opensource|claude mem persistent context across sessions every agent"
-  ],
-  "enterprise": [
-   "enterprise|领导层变动引发以色列科技界关注 投资人认为挑战者或有机会 nvidia",
-   "enterprise|tencent hunyuan s hy realtime voice model decides when search can sing request p"
-  ]
- },
  "2026-11-16": {
   "paper": [
    "paper|ai enabled remote patient monitoring toward agentic robotics embodiment governan",
@@ -325,6 +305,28 @@
   "enterprise": [
    "enterprise|startup wrap saudi fintech ai deals headline regional startup funding activity a",
    "enterprise|tencent hunyuan sources dfly2 speculative decoding draft model pandaily"
+  ]
+ },
+ "2026-11-30": {
+  "paper": [
+   "paper|which link should i look automated link ranking code reviews",
+   "paper|clash detecting contradictions multi document policy corpora two stage llm frame",
+   "paper|learning realistic athletic sprinting without demonstrations",
+   "paper|providing rapid design feedback 3d obstacle course games using constrained solva",
+   "paper|whispering water materializing human ai dialogue interactive ripples"
+  ],
+  "opensource": [
+   "opensource|openagents openagents collaboration os ai agents",
+   "opensource|需求分析效率提升 lanhu mcp 200",
+   "opensource|qwen2 boundless fine tuned model qwen2 1",
+   "opensource|uncensored fp8 local studio standalone windows 10 11 x64 local cuda 12",
+   "opensource|hermes agent agent that grows you"
+  ],
+  "enterprise": [
+   "enterprise|ripik ai 14 mn series b funding led gaja capital bw disrupt",
+   "enterprise|腾讯发布 原生语音助手 ai chatterfly",
+   "enterprise|what is qwen guide alibaba s ai model family decrypt",
+   "enterprise|alibaba s qwen overtakes meta s llama developers go ai model crypto briefing"
   ]
  }
 }
