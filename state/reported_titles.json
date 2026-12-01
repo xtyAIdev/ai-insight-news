@@ -1,27 +1,4 @@
 {
- "2026-11-16": {
-  "paper": [
-   "paper|ai enabled remote patient monitoring toward agentic robotics embodiment governan",
-   "paper|do verifier judgments survive abstraction measuring verification transport llm a",
-   "paper|bal bidirectional autoregression latent space learning human movement representa",
-   "paper|race ranking uncertainty aware capacity adaptive customization efficient sequent",
-   "paper|recmem recurrent memory compression long sequence generative recommendation"
-  ],
-  "opensource": [
-   "opensource|reflect source reflect rewrite local ai",
-   "opensource|sag wiki lightweight knowledge base people agents",
-   "opensource|skills supercharge your ai agents bots reusable skills",
-   "opensource|hermes agent agent that grows you",
-   "opensource|webui user friendly ai interface supports ollama openai api"
-  ],
-  "enterprise": [
-   "enterprise|前承认明年存在巨大不确定性 算力是公司最深的商业两难 anthropic ceo amodei ipo",
-   "enterprise|step toward defining standard model lattice",
-   "enterprise|our blog science",
-   "enterprise|indian chip startup bharat semi lands 24m seed round it eyes global ai sensor ma",
-   "enterprise|腾讯混元 发布 任务速度大幅提升 hy4 flash"
-  ]
- },
  "2026-11-17": {
   "paper": [
    "paper|evaluating cultural reasoning robustness llms spanish political discourse",
@@ -327,6 +304,29 @@
    "enterprise|腾讯发布 原生语音助手 ai chatterfly",
    "enterprise|what is qwen guide alibaba s ai model family decrypt",
    "enterprise|alibaba s qwen overtakes meta s llama developers go ai model crypto briefing"
+  ]
+ },
+ "2026-12-01": {
+  "paper": [
+   "paper|nothing is harder than nothing until you write it down absence conventions state",
+   "paper|selfguard self supervised deviation modeling multi modal jailbreak detection",
+   "paper|category venue progressive category collaborative semantics aligned generative p",
+   "paper|scaffold3d sfm conditioned pointmap prediction multi view 3d reconstruction",
+   "paper|compute sovereignty capture multi agent threat model civilian control failure"
+  ],
+  "opensource": [
+   "opensource|agents source template building cloud agents",
+   "opensource|mongodb mcp server model context protocol server connect mongodb",
+   "opensource|ai infra init record my learning path ai infra especially",
+   "opensource|evener coding agent give it prompt it reads writes runs",
+   "opensource|nexus multi agent collaboration platform persistent"
+  ],
+  "enterprise": [
+   "enterprise|pure 13 million build modern market precious metals",
+   "enterprise|netomi unlocks agentic web enterprise",
+   "enterprise|people must remain control future",
+   "enterprise|how agents are reshaping software engineering",
+   "enterprise|we re out model training control search services history"
   ]
  }
 }
