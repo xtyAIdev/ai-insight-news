@@ -1,27 +1,4 @@
 {
- "2026-11-17": {
-  "paper": [
-   "paper|evaluating cultural reasoning robustness llms spanish political discourse",
-   "paper|severe but harmless stress testing shift severity frozen time series forecasters",
-   "paper|reveal provenance aware system multimodal urban data exploration",
-   "paper|living context graphs continual semantic learning enterprise data reasoning",
-   "paper|latent lattice language models"
-  ],
-  "opensource": [
-   "opensource|magpie every agent s model",
-   "opensource|openai4s 9",
-   "opensource|internship tracker auto updated tech internships india 160 company",
-   "opensource|dify build agentic workflows rag pipelines rich ai model",
-   "opensource|paperclip source app everyone uses manage agents work"
-  ],
-  "enterprise": [
-   "enterprise|总裁警告全球经济过度依赖 循环融资规模超 万亿美元 imf ai 1",
-   "enterprise|strengthening nato allied cyber defenses ai",
-   "enterprise|broadening access ai scientists",
-   "enterprise|us tightens ai chip export controls deter chinese companies accessing compute re",
-   "enterprise|alibaba takes anthropic qwen ai model pymnts com"
-  ]
- },
  "2026-11-18": {
   "paper": [
    "paper|dynamic task allocation dialogue",
@@ -327,6 +304,29 @@
    "enterprise|people must remain control future",
    "enterprise|how agents are reshaping software engineering",
    "enterprise|we re out model training control search services history"
+  ]
+ },
+ "2026-12-02": {
+  "paper": [
+   "paper|d acr dialogue aware context retrieval long term conversational memory",
+   "paper|adaptive resource pricing multi agent path finding via space time resource compe",
+   "paper|counterstrike 25k large multi view gameplay dataset multi agent imitation learni",
+   "paper|freehand bitter lesson comes agent harnesses",
+   "paper|evaluating ended decision making llm environment"
+  ],
+  "opensource": [
+   "opensource|skills agent skills plugins nvidia products install",
+   "opensource|openbot self hostable alternative closed ai bots",
+   "opensource|第三方应用商店 运维监控 免费大模型 工具 1panel appstore 1panel api nas",
+   "opensource|rea reverse engineer anything agents app behavior",
+   "opensource|hermes agent agent that grows you"
+  ],
+  "enterprise": [
+   "enterprise|just months old israeli ai startup ora 75 million two funding rounds ctech",
+   "enterprise|demand frontier intelligence",
+   "enterprise|bringing dots more people chatgpt",
+   "enterprise|perplexity caught autonomous ai hacker trying steal tokens",
+   "enterprise|ai software factories still need human help says sonar ceo tariq shaukat"
   ]
  }
 }
