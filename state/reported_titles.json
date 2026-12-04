@@ -1,50 +1,4 @@
 {
- "2026-11-18": {
-  "paper": [
-   "paper|dynamic task allocation dialogue",
-   "paper|retrieval augmented correction generalist medical image segmentation",
-   "paper|polarity composition hypothesis causal evidence negation nli",
-   "paper|mind gap deployed multi agent system documentation maintenance",
-   "paper|word diffusion based posterior inference online goal recognition"
-  ],
-  "opensource": [
-   "opensource|openbot self hostable alternative closed ai bots",
-   "opensource|agent foundation a13n build run manage ai agents scale your",
-   "opensource|ai infra init record my learning path ai infra especially",
-   "opensource|n8n fair code workflow automation platform native ai",
-   "opensource|cc switch cross platform desktop all one assistant claude"
-  ],
-  "enterprise": [
-   "enterprise|model ml 250m automate investment banking grunt work",
-   "enterprise|gpt 6 2 astra sol",
-   "enterprise|put gemini work you",
-   "enterprise|nvidia says source ai strategy remains intact after jensen huang s exit",
-   "enterprise|decision model use skyrockets is customization next frontier"
-  ]
- },
- "2026-11-19": {
-  "paper": [
-   "paper|knowing what you know trait theory reviewer value human ai cognitive systems",
-   "paper|does action matter probing action conditioned semantic forecasting world model a",
-   "paper|jailbreak detection large language models via contrastive prototype structures",
-   "paper|who are you personal imitation game",
-   "paper|ground iterate trace decomposing ai research ideation"
-  ],
-  "opensource": [
-   "opensource|poki poki uses your iphone like you do",
-   "opensource|sag wiki lightweight knowledge base people agents",
-   "opensource|dify build agentic workflows rag pipelines rich ai model",
-   "opensource|hyperframes ai video you can actually edit",
-   "opensource|lobehub lobehub super agents your team"
-  ],
-  "enterprise": [
-   "enterprise|定价每股 日以代码 登陆纳斯达克 anthropic ipo 83 00 11 19 ant",
-   "enterprise|research acceleration jagged frontier",
-   "enterprise|gemini app is now available lower memory android devices",
-   "enterprise|more banks say customers using ai agents are their own even if they get hacked",
-   "enterprise|felicis leads 7 5m bet unsiloed ai make enterprise documents usable ai agents"
-  ]
- },
  "2026-11-20": {
   "paper": [
    "paper|democratizing cross project knowledge transforming water governance climate resi",
@@ -327,6 +281,29 @@
    "enterprise|bringing dots more people chatgpt",
    "enterprise|perplexity caught autonomous ai hacker trying steal tokens",
    "enterprise|ai software factories still need human help says sonar ceo tariq shaukat"
+  ]
+ },
+ "2026-12-04": {
+  "paper": [
+   "paper|how selection shapes diversity llm ecosystems",
+   "paper|grounded policy learning computer use agents",
+   "paper|unwrite deleting records linear attention memory without replay",
+   "paper|generative curriculum learning",
+   "paper|multi surface attack agent is only safe weakest surface"
+  ],
+  "opensource": [
+   "opensource|graphiti build real time knowledge graphs ai agents",
+   "opensource|openbot self hostable alternative closed ai bots",
+   "opensource|rea reverse engineer anything agents app behavior",
+   "opensource|firecrawl firecrawl is knowledge infrastructure make your",
+   "opensource|webui user friendly ai interface supports ollama openai api"
+  ],
+  "enterprise": [
+   "enterprise|完成 亿美元融资 估值达 亿美元 cognition 30 780",
+   "enterprise|how we measure alignment",
+   "enterprise|intuit openai build nightfalcon complex workflows",
+   "enterprise|mid conversation instructions gemini api",
+   "enterprise|ai news we november 2026"
   ]
  }
 }
