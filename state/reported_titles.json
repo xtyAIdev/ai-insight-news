@@ -1,27 +1,4 @@
 {
- "2026-11-20": {
-  "paper": [
-   "paper|democratizing cross project knowledge transforming water governance climate resi",
-   "paper|agentrobocritic understanding capability frontier agents direct robot control",
-   "paper|hybrid retrieval government scheme search english marathi",
-   "paper|automaster autonomous post training making same model better teacher",
-   "paper|glide fast calibrated decision model distilled reasoning teachers"
-  ],
-  "opensource": [
-   "opensource|hermes agent agent that grows you",
-   "opensource|paperclip source app everyone uses manage agents work",
-   "opensource|unsloth local ui run train llms diffusion models",
-   "opensource|milvus milvus is high performance cloud native vector database",
-   "opensource|lightrag emnlp2025 lightrag simple fast retrieval augmented"
-  ],
-  "enterprise": [
-   "enterprise|former alibaba exec s everful 48 5m connect retailers chinese factories",
-   "enterprise|tool retrieval gemini api",
-   "enterprise|meta s muse charm device may cost 300",
-   "enterprise|meta s ai agent muse is mixing up conversations could be exposing private data r",
-   "enterprise|these tech outages are giving y2k ai agent style"
-  ]
- },
  "2026-11-21": {
   "paper": [
    "paper|multimodal error detection chest x ray reports large language model reading imag",
@@ -304,6 +281,29 @@
    "enterprise|intuit openai build nightfalcon complex workflows",
    "enterprise|mid conversation instructions gemini api",
    "enterprise|ai news we november 2026"
+  ]
+ },
+ "2026-12-05": {
+  "paper": [
+   "paper|causal claim trust graph calibrating long horizon trust claim level failure prov",
+   "paper|style signature emoji fingerprints ai coding agents pull requests",
+   "paper|beyond late fusion reciprocal critique revocable decoding multimodal generative ",
+   "paper|cure coupled user grouped reinforcement learning cross domain recommendation non",
+   "paper|cotac codec prior guided token triage compression streaming video understanding"
+  ],
+  "opensource": [
+   "opensource|福利站导航 免费白嫖 ai coding welfare ai coding claude code codex",
+   "opensource|apify mcp server apify mcp server enables your ai agents extract data",
+   "opensource|windows mcp mcp server computer use windows",
+   "opensource|agent foundation a13n build run manage ai agents scale your",
+   "opensource|reflect source reflect rewrite local ai"
+  ],
+  "enterprise": [
+   "enterprise|总裁布罗克曼发内部备忘录 前以营收增长取代用户数为核心指标 openai ipo",
+   "enterprise|expanding ai access california s public servants",
+   "enterprise|sierra completes 3 months work 2 days codex",
+   "enterprise|tsmc adds 100b arizona factory because everyone is thirsty chips",
+   "enterprise|jensen huang s testimony has made nvidia s mess lot bigger"
   ]
  }
 }
