@@ -1,27 +1,4 @@
 {
- "2026-11-21": {
-  "paper": [
-   "paper|multimodal error detection chest x ray reports large language model reading imag",
-   "paper|memfolder structure guided memory folding efficient agent memory management",
-   "paper|hisa sparsifying hidden dimension rope attention llms",
-   "paper|beam model technical report",
-   "paper|rl post training diffusion transformers is activation steering"
-  ],
-  "opensource": [
-   "opensource|rea reverse engineer anything agents app behavior",
-   "opensource|code review fast efficient battle tested alibaba s scale",
-   "opensource|agent foundation a13n build run manage ai agents scale your",
-   "opensource|dify build agentic workflows rag pipelines rich ai model",
-   "opensource|omniroute never stop coding"
-  ],
-  "enterprise": [
-   "enterprise|破纪录 未能止住 抛售 全球股市下挫 anthropic ipo ai",
-   "enterprise|combatting adversarial distillation",
-   "enterprise|superhuman pushes go assistant everywhere",
-   "enterprise|沐曦股份曦云 系列 率先完成腾讯混元 适配 c gpu hy4 day 0",
-   "enterprise|tencent hunyuan team makes reddit next gen model scale up significantly won t bl"
-  ]
- },
  "2026-11-22": {
   "paper": [
    "paper|tidecache efficient hybrid llm serving transparent cache management layer wise s",
@@ -304,6 +281,29 @@
    "enterprise|sierra completes 3 months work 2 days codex",
    "enterprise|tsmc adds 100b arizona factory because everyone is thirsty chips",
    "enterprise|jensen huang s testimony has made nvidia s mess lot bigger"
+  ]
+ },
+ "2026-12-06": {
+  "paper": [
+   "paper|cancellation is not reclamation cleanup ownership resource accounting software a",
+   "paper|plaideval prompt level axis controlled instruction dataset instruction following",
+   "paper|use limitations large language models historical scholarship",
+   "paper|what extra euler steps reveal about residual networks feature dynamics weight ti",
+   "paper|self reinforcing creativity diffusion generative models"
+  ],
+  "opensource": [
+   "opensource|驱动的多市场股票智能分析系统 多源行情 实时新闻 决策看板与自动推送 daily stock analysis llm",
+   "opensource|omlx llm inference server continuous batching ssd caching",
+   "opensource|uzu high performance inference engine ai models",
+   "opensource|accordion ai hackathon 2026 uc berkeley intelligent context",
+   "opensource|rea reverse engineer anything reimagine everything"
+  ],
+  "enterprise": [
+   "enterprise|joint statement openai anthropic recent advances cryptography",
+   "enterprise|biggest obstacle runaway ai is paying compute",
+   "enterprise|tencent apologizes drops limits employees use outside ai models trending weibo",
+   "enterprise|alibaba s qwen model runs tasks 0 55 roughly 6x cheaper than predecessor decoder",
+   "enterprise|alibaba weight qwen4 model defiant"
   ]
  }
 }
