@@ -1,26 +1,4 @@
 {
- "2026-11-22": {
-  "paper": [
-   "paper|tidecache efficient hybrid llm serving transparent cache management layer wise s",
-   "paper|active feature acquisition distilling oracle teacher",
-   "paper|realized versus population reliability anytime valid self consistency certificat",
-   "paper|probing conscious mind selective access global workspace vision language models",
-   "paper|text aware vision blind how multimodal image editing systems handle unsafe input"
-  ],
-  "opensource": [
-   "opensource|openbot self hostable alternative closed ai bots",
-   "opensource|eta eta is self contained 0 vendor multi agent all one",
-   "opensource|推理王国 关于 推理机制的思想实验手册 reasoning kingdom ai",
-   "opensource|juben multi agent platform short drama planning writing",
-   "opensource|hermes agent agent that grows you"
-  ],
-  "enterprise": [
-   "enterprise|hebbia sees improvements financial research gpt 6 astra",
-   "enterprise|here are top ai agents that can live your text messages",
-   "enterprise|tencent s yao shunyu team late night full response computing power shortages ben",
-   "enterprise|tencent s hunyuan holds public q amp next generation model scale up significantl"
-  ]
- },
  "2026-11-23": {
   "paper": [
    "paper|evaluating prompting strategies zero shot multilingual aspect based sentiment an",
@@ -304,6 +282,29 @@
    "enterprise|tencent apologizes drops limits employees use outside ai models trending weibo",
    "enterprise|alibaba s qwen model runs tasks 0 55 roughly 6x cheaper than predecessor decoder",
    "enterprise|alibaba weight qwen4 model defiant"
+  ]
+ },
+ "2026-12-07": {
+  "paper": [
+   "paper|archaeo ner greek dataset benchmark entity extraction archaeological texts",
+   "paper|context aware generative imputation robust multimodal learning missing modality ",
+   "paper|chunkingvdr bridging page level token level visual document retrieval structured",
+   "paper|reranking misses bridge diagnosing multi hop rag failures grounded bridge rerank",
+   "paper|dar dub multi agent director actor reviewer framework scenario level emotionally"
+  ],
+  "opensource": [
+   "opensource|corvid lang programming language that checks your ai before it runs",
+   "opensource|hermes agent agent that grows you",
+   "opensource|n8n fair code workflow automation platform native ai",
+   "opensource|autogpt autogpt gives you team ai experts research",
+   "opensource|dify build agentic workflows rag pipelines rich ai model"
+  ],
+  "enterprise": [
+   "enterprise|china s tencent lift employee token quota external ai models after internal back",
+   "enterprise|qwen3 8 27b 27b model 1m context apache 2 0 shattered io",
+   "enterprise|tencent says weight hy4 hyprover solved 65 unsolved math problems all 416 traces",
+   "enterprise|qwen4 alibaba s free ai model runs locally 18 gb memory notebookcheck",
+   "enterprise|分享 采访视频 hugging face ceo cl ment delangue cbs face nation"
   ]
  }
 }

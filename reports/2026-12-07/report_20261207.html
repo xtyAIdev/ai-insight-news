@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-07</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-07: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-07">
+<meta property="og:description" content="2026-12-07: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261207.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-07">
+<meta name="twitter:description" content="2026-12-07: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261207.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-07 ｜ report_20261207</div>
+<div class="sub" data-lang-title="zh">2026-12-07 ｜ report_20261207</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-07: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. Corvid-lang：The programming language that checks your AI before it runs</h3>
+          <p class="news-body">The programming language that checks your AI before it runs.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">Micrurus-Ai</span> <span class="tag tag-star">⭐ 258</span> <span class="tag tag-gray">ai / llm / programming-language / 大模型</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=258，forks=24，open_issues=8</div>
+          <div class="source">Source：<a href="https://github.com/Micrurus-Ai/Corvid-lang" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. hermes-agent：The agent that grows with you</h3>
+          <p class="news-body">The agent that grows with you</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">NousResearch</span> <span class="tag tag-star">⭐ 268,858</span> <span class="tag tag-gray">ai / ai-agent / ai-agents / anthropic</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=268,858，forks=61304，open_issues=54561</div>
+          <div class="source">Source：<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. n8n：Fair-code workflow automation platform with native AI</h3>
+          <p class="news-body">Fair-code workflow automation platform with native AI capabilities. Combine visual building with custom code, self-host or cloud, 400+ integrations.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">n8n-io</span> <span class="tag tag-star">⭐ 213,377</span> <span class="tag tag-gray">ai / apis / automation / cli</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=213,377，forks=61771，open_issues=1366</div>
+          <div class="source">Source：<a href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. AutoGPT：AutoGPT gives you a team of AI experts for research,</h3>
+          <p class="news-body">AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">Significant-Gravitas</span> <span class="tag tag-star">⭐ 188,328</span> <span class="tag tag-gray">agentic-ai / agentic-workflow / agents / ai</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=188,328，forks=45817，open_issues=851</div>
+          <div class="source">Source：<a href="https://github.com/Significant-Gravitas/AutoGPT" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. dify：Build Agentic workflows, RAG pipelines, with rich AI model</h3>
+          <p class="news-body">Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">langgenius</span> <span class="tag tag-star">⭐ 162,554</span> <span class="tag tag-gray">agent / agentic-ai / agentic-framework / agentic-workflow</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=162,554，forks=25682，open_issues=1403</div>
+          <div class="source">Source：<a href="https://github.com/langgenius/dify" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts</h3>
+          <p class="news-body">We present Archaeo-NER-Greek, the first manually annotated Named Entity Recognition (NER) dataset and benchmark for archaeological texts in Modern Greek, intended to support information extraction and search over archaeological literature. The corpus comprises 1,464 sentences (5,126 entities) from 99 publications, reports, and catalogue descriptions, annotated with eight domain-specific categories (e.g., Artefact, Context, Period); double annotation of 195 sentences yields 0.89 micro-F1 agreement. We benchmark eight open-weight Large Language Models (LLMs) under zero- and few-shot prompting against four supervised architectures: GreekBERT, SpanMarker, GLiNER2, and LoRA-adapted Qwen 3 8B. Under mention-level exact match, the supervised models reach 0.75--0.78 micro-F1 (SpanMarker 0.78, GLiNER2 0.77), outperforming all evaluated LLMs (&amp;lt;= 0.66). The dataset and code for reproducibility are released as open resources.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ACL 2027 录用，作者数=2</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.07830v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios</h3>
+          <p class="news-body">Multimodal models often suffer from missing data modalities due to acquisition costs, privacy constraints, or sensor failures, leading to severe performance degradation. Existing approaches based on shared representations or expert routing struggle when modality-specific information is absent. When a modality is unobserved, the target representation is not uniquely identifiable, making naive latent prediction prone to degenerate or collapsed solutions. We propose Cross-modal Embedding Prediction and Alignment (CEPA), a framework that addresses missing modalities through task-driven latent representation imputation rather than raw input synthesis. CEPA employs masked representation learning with data-driven masking patterns and a context-conditional distribution alignment objective that stabilizes latent prediction and mitigates representation collapse. We evaluate CEPA on the MIMIC multimodal benchmark spanning EHR time-series, chest X-rays, and radiology reports, across three clinical prediction tasks under controlled missing-modality patterns, and on the CMU-MOSEI sentiment benchmark. CEPA achieves comparable or better performance than prior missing-modality methods, with ablations confirming the contribution of adaptive masking and context-conditional alignment. Code is available at https://github.com/jungwon-choi/CEPA.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=NeurIPS 2026 录用，作者数=2</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.07894v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks</h3>
+          <p class="news-body">Visual Document Retrieval (VDR) builds retrieval systems by encoding page image into embedding with vision-language models. Existing methods face a fundamental trade-off. Token-level multi-vector models enable fine-grained evidence matching through late interaction, but require substantial storage and incur high retrieval latency. Page-level single-vector models are more efficient, but compress the entire page into a single global representation, causing local evidence to be overlooked. To address this issue, we propose **ChunkingVDR**, a chunk-level multi-vector VDR framework. It first constructs an axial chunk pyramid by partitioning pages along horizontal and vertical reading axes. A lightweight residual alignment adapter then calibrates query and chunk representations through multi-node contrastive learning. Finally, a two-route multi-scale retrieval algorithm aggregates query-relevant evidence across scales. Without costly token-level late interaction, ChunkingVDR enables local-evidence-aware retrieval. Experiments on the ViDoRe v3 benchmark show that ChunkingVDR consistently improves mainstream single-vector backbones, with average gains of $2.10$ and $3.09$ points under the $8$B and $2$B settings, respectively. ChunkingVDR-8B achieves $96\%$ of the retrieval performance of the best token-level multi-vector model while using only $1.99\%$ of its storage and $12.05\%$ of its latency, achieving a better balance between performance and efficiency.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=AAAI 录用，作者数=5</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.07150v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking</h3>
+          <p class="news-body">Retrieval-augmented generation (RAG) has become the standard recipe for knowledge-intensive question answering, and its hardest setting is multi-hop QA, where evidence must be chained across passages. However, the reranker that selects which retrieved passages reach the reader often fails in this setting: standard cross-encoders and listwise LLM rerankers are unstable or even harmful on multi-hop queries. We trace this failure to the query-invisible bridge: a later-hop gold passage is relevant to an intermediate bridge entity rather than to the query surface, so relevance-based rerankers demote or drop gold that is already in the candidate pool; we confirm this diagnosis causally with an oracle bridge-injection probe. To address this issue, we propose Grounded-Bridge Reranking (GBR), a training-free reranker that (i) recovers the bridge entity through a citation-backed reasoning chain in a single LLM call, and (ii) grounds the recovered bridge against the corpus through a named-entity index with a global-frequency gate, promoting the query-invisible gold into the top-5 with no extra LLM call and no graph. Extensive experiments with four retrievers on six benchmarks, covering 7,255 multi-hop, single-hop, and news-domain queries, demonstrate that GBR ranks first on recall@5 in every evaluated retriever x benchmark cell (by up to 15 points over no reranking, with the gain significant on every multi-hop cell) and is never significantly worse than any baseline on F1, while decodin</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=AAAI 2027 录用，作者数=3</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.06892v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. DAR-Dub: A Multi-Agent Director-Actor-Reviewer Framework for Scenario-level Emotionally Consistent Movie Dubbing</h3>
+          <p class="news-body">Movie dubbing aims to generate speech that aligns temporally and emotionally with video clips. However, existing methods often focus on isolated utterances, simplifying the complex dubbing process into fragmented workflows. This overlooks the script-driven nature of professional dubbing, failing to capture inter-character emotional dependencies, interaction tension, and iterative refinement mechanisms in multi-speaker scenarios. To address these challenges, we propose DAR-Dub, a scenario-level movie dubbing framework. Specifically, we first construct DAR-Animation, a scenario-level benchmark of 100 movies comprising approximately 120 hours of speech across about 2,400 scenarios, and introduce evaluation metrics SECT and SEACCC to respectively assess speaker emotional transition naturalness and global emotional consistency. We then develop a closed-loop multi-agent architecture comprising a Director, Actor, and Reviewer to enable feedback-driven performance refinement and RAG-based knowledge accumulation. Furthermore, we design EmotionGateformer within the Actor agent to implement a two-stage dubbing paradigm, simulating professional emotional cognition by fusing multimodal guidance and scenario-level context for emotional brewing prior to utterance-level generation. Extensive experiments demonstrate that DAR-Dub significantly outperforms state-of-the-art methods in emotional consistency, interaction quality, and scenario-level naturalness.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.MM</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=AAAI 2027 录用，作者数=7</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.06997v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. China’s Tencent to Lift Employee Token Quota on External AI Models After Internal Backlash - Yicai Global</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkVwSG9BQUpKS2lxdEdzcVI1TWtjb3d2SXpfY3pwcmpEYm9nQmNIbVNyT3J4T3BTVExCUWhXX2dMdVZmVkhBWDhHWFhKbmVFNnNEYWMzVzk4VkZhWWhYcXVEMlR2QjdSamJNSGZEN0NRc0w3UVZyVkpaTGZpSEZpNFowOUUzRFlxUS1ISHVYRFkyWEh4T0lNbDlFbWVoS2hwMFlZcWhTWEw5cnpQdTdlVjJqdUxBUU1</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">腾讯</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 1.8, authenticity 1.5, quality verified</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkVwSG9BQUpKS2lxdEdzcVI1TWtjb3d2SXpfY3pwcmpEYm9nQmNIbVNyT3J4T3BTVExCUWhXX2dMdVZmVkhBWDhHWFhKbmVFNnNEYWMzVzk4VkZhWWhYcXVEMlR2QjdSamJNSGZEN0NRc0w3UVZyVkpaTGZpSEZpNFowOUUzRFlxUS1ISHVYRFkyWEh4T0lNbDlFbWVoS2hwMFlZcWhTWEw5cnpQdTdlVjJqdUxBUU1qNkFVLXlaTQ?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Qwen3.8-27B: 27B Open Model, 1M Context, Apache 2.0 - shattered.io</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmp3dzlmVlAyU3FWZ3lMOTV3N1lFZzN3MDlJaXlfSU51QUQzcHQ1ckNWSWIyeGUwRmVrZ242VmVMX0xFOWNUcjhZMlZWWExRcEFmcjZHRk5ZUHJsSmhneUM3Q3gwMkNyZGc4dlJXQmVUbUNFejBXNXZmN0Ftd3FzT3MyM29wallq?oc=5&quot; target=&quot;_blank&quot;&amp;gt;Qwen3.8-27B: 27B Open Model, 1M Conte</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-06</span> <span class="tag">阿里巴巴</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 1.8, authenticity 1.5, quality verified</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmp3dzlmVlAyU3FWZ3lMOTV3N1lFZzN3MDlJaXlfSU51QUQzcHQ1ckNWSWIyeGUwRmVrZ242VmVMX0xFOWNUcjhZMlZWWExRcEFmcjZHRk5ZUHJsSmhneUM3Q3gwMkNyZGc4dlJXQmVUbUNFejBXNXZmN0Ftd3FzT3MyM29wallq?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Tencent says open-weight Hy4 and HyProver solved 65 unsolved math problems, releases all 416 traces - MLQ.ai</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVhpVmFpSlJ3OF9pTXV5Q2s0TU1hcnlHdWZsYnJkcExyXzdQSHhaVDhWUV83dEJLb2t6bExaTWpUcVA1MVdSVnpCM2k0X0VrLWdGci1Oc3VzV0U0dHltVElHZzVNZlVoeDZNb2FNclZXOVBGaXNheGxMVk1TdFZCVHk4YXBsdHYyalJ3bWFORWt1NVFMS2Jpb0pQVjg4VnVVQ2NqMEZ1Y2c4eGhMSnFEWXR1MjVWOWp</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-06</span> <span class="tag">腾讯</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 1.8, authenticity 1.5, quality verified</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVhpVmFpSlJ3OF9pTXV5Q2s0TU1hcnlHdWZsYnJkcExyXzdQSHhaVDhWUV83dEJLb2t6bExaTWpUcVA1MVdSVnpCM2k0X0VrLWdGci1Oc3VzV0U0dHltVElHZzVNZlVoeDZNb2FNclZXOVBGaXNheGxMVk1TdFZCVHk4YXBsdHYyalJ3bWFORWt1NVFMS2Jpb0pQVjg4VnVVQ2NqMEZ1Y2c4eGhMSnFEWXR1MjVWOWpuSEh3?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5&quot; target=&quot;_b</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-05</span> <span class="tag">阿里巴巴</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 1.8, authenticity 1.5, quality verified</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频</h3>
+          <p class="news-body">Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-06</span> <span class="tag">Hugging face</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 1.5, authenticity 1, quality verified</div>
+          <div class="source">Source：<a href="https://x.com/ClementDelangue/status/2129624519023469036" target="_blank" rel="noopener">X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-07 共收录 15 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 5 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. Micrurus-Ai发布最新动态</h3>
+          <p class="news-body">事件为「Corvid-lang：The programming language that checks your AI before it runs」。The programming language that checks your A</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">Micrurus-Ai</span> <span class="tag tag-star">⭐ 258</span> <span class="tag tag-gray">ai / llm / programming-language / 大模型</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=258，forks=24，open_issues=8</div>
+          <div class="source">来源：<a href="https://github.com/Micrurus-Ai/Corvid-lang" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. NousResearch发布Agent新动态</h3>
+          <p class="news-body">事件为「hermes-agent：The agent that grows with you」。The agent that grows with you</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">NousResearch</span> <span class="tag tag-star">⭐ 268,858</span> <span class="tag tag-gray">ai / ai-agent / ai-agents / anthropic</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=268,858，forks=61304，open_issues=54561</div>
+          <div class="source">来源：<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. n8n-io发布Fair-code</h3>
+          <p class="news-body">事件为「n8n：Fair-code workflow automation platform with native AI」。Fair-code workflow automation platform with native AI cap</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">n8n-io</span> <span class="tag tag-star">⭐ 213,377</span> <span class="tag tag-gray">ai / apis / automation / cli</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=213,377，forks=61771，open_issues=1366</div>
+          <div class="source">来源：<a href="https://github.com/n8n-io/n8n" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Significant-Gravitas研究搜索学习新动态</h3>
+          <p class="news-body">事件为「AutoGPT：AutoGPT gives you a team of AI experts for research,」。AutoGPT gives you a team of AI experts for research, c</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">Significant-Gravitas</span> <span class="tag tag-star">⭐ 188,328</span> <span class="tag tag-gray">agentic-ai / agentic-workflow / agents / ai</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=188,328，forks=45817，open_issues=851</div>
+          <div class="source">来源：<a href="https://github.com/Significant-Gravitas/AutoGPT" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. langgenius发布RAG新动态</h3>
+          <p class="news-body">事件为「dify：Build Agentic workflows, RAG pipelines, with rich AI model」。Build Agentic workflows, RAG pipelines, with rich A</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">langgenius</span> <span class="tag tag-star">⭐ 162,554</span> <span class="tag tag-gray">agent / agentic-ai / agentic-framework / agentic-workflow</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=162,554，forks=25682，open_issues=1403</div>
+          <div class="source">来源：<a href="https://github.com/langgenius/dify" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. Archaeo-NER：大模型+搜索学习</h3>
+          <p class="news-body">事件为「Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts」。We present Archaeo-NER-Gre</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ACL 2027 录用，作者数=2</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.07830v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Context-Aware：多模态+搜索学习</h3>
+          <p class="news-body">事件为「Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios」。Multimodal models</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=NeurIPS 2026 录用，作者数=2</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.07894v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Token-Level：大模型+多模态</h3>
+          <p class="news-body">事件为「ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks」。Visual Docum</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=AAAI 录用，作者数=5</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.07150v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Retrieval-augmented：大模型+推理</h3>
+          <p class="news-body">事件为「Reranking Misses the Bridge: Diagnosing Multi-Hop RAG Failures with Grounded-Bridge Reranking」。Retrieval-augmented g</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=AAAI 2027 录用，作者数=3</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.06892v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Director-Actor：Agent+多模态</h3>
+          <p class="news-body">事件为「DAR-Dub: A Multi-Agent Director-Actor-Reviewer Framework for Scenario-level Emotionally Consistent Movie Dubbing」。Mo</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-04</span> <span class="tag tag-gray">cs.MM</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=AAAI 2027 录用，作者数=7</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.06997v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. 腾讯发布最新动态</h3>
+          <p class="news-body">事件为「China’s Tencent to Lift Employee Token Quota on External AI Models After Internal Backlash - Yicai Global」。&amp;lt;a hre</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-07</span> <span class="tag">腾讯</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 1.8，真实性 1.5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQTkVwSG9BQUpKS2lxdEdzcVI1TWtjb3d2SXpfY3pwcmpEYm9nQmNIbVNyT3J4T3BTVExCUWhXX2dMdVZmVkhBWDhHWFhKbmVFNnNEYWMzVzk4VkZhWWhYcXVEMlR2QjdSamJNSGZEN0NRc0w3UVZyVkpaTGZpSEZpNFowOUUzRFlxUS1ISHVYRFkyWEh4T0lNbDlFbWVoS2hwMFlZcWhTWEw5cnpQdTdlVjJqdUxBUU1qNkFVLXlaTQ?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. 阿里巴巴发布Qwen新动态</h3>
+          <p class="news-body">事件为「Qwen3.8-27B: 27B Open Model, 1M Context, Apache 2.0 - shattered.io」。&amp;lt;a href=&quot;https://news.google.com/rss/articles</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-06</span> <span class="tag">阿里巴巴</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 1.8，真实性 1.5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZmp3dzlmVlAyU3FWZ3lMOTV3N1lFZzN3MDlJaXlfSU51QUQzcHQ1ckNWSWIyeGUwRmVrZ242VmVMX0xFOWNUcjhZMlZWWExRcEFmcjZHRk5ZUHJsSmhneUM3Q3gwMkNyZGc4dlJXQmVUbUNFejBXNXZmN0Ftd3FzT3MyM29wallq?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. 腾讯发布新动态</h3>
+          <p class="news-body">事件为「Tencent says open-weight Hy4 and HyProver solved 65 unsolved math problems, releases all 416 traces - MLQ.ai」。&amp;lt;a</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-06</span> <span class="tag">腾讯</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 1.8，真实性 1.5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOWVhpVmFpSlJ3OF9pTXV5Q2s0TU1hcnlHdWZsYnJkcExyXzdQSHhaVDhWUV83dEJLb2t6bExaTWpUcVA1MVdSVnpCM2k0X0VrLWdGci1Oc3VzV0U0dHltVElHZzVNZlVoeDZNb2FNclZXOVBGaXNheGxMVk1TdFZCVHk4YXBsdHYyalJ3bWFORWt1NVFMS2Jpb0pQVjg4VnVVQ2NqMEZ1Y2c4eGhMSnFEWXR1MjVWOWpuSEh3?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. 阿里巴巴发布Qwen新动态</h3>
+          <p class="news-body">事件为「Qwen4: Alibaba's free AI model runs locally on 18 GB of memory - Notebookcheck」。&amp;lt;a href=&quot;https://news.google.com/</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-05</span> <span class="tag">阿里巴巴</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 1.8，真实性 1.5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNLURrZXo5Ni1fekJ6MUw5TlBoaHl0SkFJMndWTlBhcTVLX1lFTklsY2xZdENPVUxaYkMxS25HaHVPYjNlaE5QRmQ3QXk4TURxWVRZdFhCdEx0UTlnWlpnWUlzeHpPWVQtWHRKMlpwUzE1cGNzZ01BTkJ5Rlp1dnZRak1HdmVSZGdEdUtzWk96T2dZenJySWk4ZlJ5NHJ6QmhNV2pENFI1OGE2UQ?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频</h3>
+          <p class="news-body">Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-06</span> <span class="tag">Hugging face</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 1.5，真实性 1，质量经校验通过</div>
+          <div class="source">来源：<a href="https://x.com/ClementDelangue/status/2129624519023469036" target="_blank" rel="noopener">X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>Archaeo-NER-Greek: A Dataset and Benchmark for Entity Extraction in Archaeological Texts</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>Context-Aware Generative Imputation for Robust Multimodal Learning in Missing Modality Scenarios</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>ChunkingVDR: Bridging Page-Level and Token-Level Visual Document Retrieval with Structured Page Chunks</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-07T08:22:05.632Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>
