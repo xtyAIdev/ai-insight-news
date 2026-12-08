@@ -1,26 +1,4 @@
 {
- "2026-11-23": {
-  "paper": [
-   "paper|evaluating prompting strategies zero shot multilingual aspect based sentiment an",
-   "paper|beyond self critique epistemic convergence control multi agent research verifica",
-   "paper|windchime audiovisual installation audio language model implementations",
-   "paper|epistemic social learning latent behavioral structure under endogenous multi age",
-   "paper|memonce scalable memory architecture large language models"
-  ],
-  "opensource": [
-   "opensource|rea reverse engineer anything agents app behavior",
-   "opensource|dify build agentic workflows rag pipelines rich ai model",
-   "opensource|paperclip source app everyone uses manage agents work",
-   "opensource|ragflow ragflow is agent native database retrieval augmented",
-   "opensource|hyperframes source ai video editor edit your own footage"
-  ],
-  "enterprise": [
-   "enterprise|前三家机构如何重注押注 anthropic ipo",
-   "enterprise|perplexity intelligence",
-   "enterprise|阿里云旗下公司入股艾捷科芯",
-   "enterprise|alibaba widely qwen4 max ai model 2 4 trillion parameters vietnam vn"
-  ]
- },
  "2026-11-24": {
   "paper": [
    "paper|agentic ai intent management control autonomous communication networks",
@@ -305,6 +283,29 @@
    "enterprise|tencent says weight hy4 hyprover solved 65 unsolved math problems all 416 traces",
    "enterprise|qwen4 alibaba s free ai model runs locally 18 gb memory notebookcheck",
    "enterprise|分享 采访视频 hugging face ceo cl ment delangue cbs face nation"
+  ]
+ },
+ "2026-12-08": {
+  "paper": [
+   "paper|measuring directed documentation structure normalized magnetic spectra",
+   "paper|optimizing llm personas two agent divergent association task",
+   "paper|ltv gpt generative framework any horizon customer lifetime value prediction",
+   "paper|decentralized planning coordination refinement via exploration temporary constra",
+   "paper|when majority vote hurts llm judge panels can trail single judge under frozen ev"
+  ],
+  "opensource": [
+   "opensource|octop smarter self hosted ai assistant multi user",
+   "opensource|一站式 小说 短剧桌面创作工作台 reveric agent native ai",
+   "opensource|lyceum lyceum 155 line system prompt every model",
+   "opensource|lobehub lobehub super agents your team",
+   "opensource|unsloth local ui run train llms diffusion models"
+  ],
+  "enterprise": [
+   "enterprise|与中国监管机构的非公开协议被指帮助中国 实验室追赶 nvidia ai",
+   "enterprise|join google kaggle s ai evaluation intensive",
+   "enterprise|instinct doordash team up agent led deliveries",
+   "enterprise|nvidia s secret deal beijing regulators helped chinese ai labs catch up",
+   "enterprise|cohere updates source transcription model nano version"
   ]
  }
 }
