@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-09</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-09: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-09">
+<meta property="og:description" content="2026-12-09: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261209.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-09">
+<meta name="twitter:description" content="2026-12-09: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261209.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-09 ｜ report_20261209</div>
+<div class="sub" data-lang-title="zh">2026-12-09 ｜ report_20261209</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-09: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. TensorRT-LLM：TensorRT LLM provides users with an easy-to-use Python API</h3>
+          <p class="news-body">TensorRT LLM provides users with an easy-to-use Python API to define Large Language Models (LLMs) and supports state-of-the-art optimizations to perform inference efficiently on NVIDIA GPUs. TensorRT LLM also contains components to create Python and C++ runtimes that orchestrate the inference execution in a performant way.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">NVIDIA</span> <span class="tag tag-star">⭐ 15,229</span> <span class="tag tag-gray">blackwell / cuda / llm-serving / moe</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=15,229，forks=3014，open_issues=2126</div>
+          <div class="source">Source：<a href="https://github.com/NVIDIA/TensorRT-LLM" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. catboost：A fast, scalable, high performance Gradient Boosting on</h3>
+          <p class="news-body">A fast, scalable, high performance Gradient Boosting on Decision Trees library, used for ranking, classification, regression and other machine learning tasks for Python, R, Java, C++. Supports computation on CPU and GPU.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">catboost</span> <span class="tag tag-star">⭐ 9,236</span> <span class="tag tag-gray">big-data / catboost / categorical-features / coreml</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=9,236，forks=1366，open_issues=768</div>
+          <div class="source">Source：<a href="https://github.com/catboost/catboost" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. warp：A Python framework for GPU-accelerated simulation,</h3>
+          <p class="news-body">A Python framework for GPU-accelerated simulation, robotics, and machine learning.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">NVIDIA</span> <span class="tag tag-star">⭐ 7,427</span> <span class="tag tag-gray">cuda / differentiable-programming / gpu / gpu-acceleration</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=7,427，forks=748，open_issues=584</div>
+          <div class="source">Source：<a href="https://github.com/NVIDIA/warp" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. gpustack：A GPU cluster manager for high-performance AI model serving</h3>
+          <p class="news-body">A GPU cluster manager for high-performance AI model serving (vLLM, SGLang) and on-demand SSH-accessible GPU instances.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">gpustack</span> <span class="tag tag-star">⭐ 6,203</span> <span class="tag tag-gray">ascend / cuda / deepseek / distributed-inference</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=6,203，forks=786，open_issues=869</div>
+          <div class="source">Source：<a href="https://github.com/gpustack/gpustack" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. HyperQwen：Serve large Qwen models fast on the GPUs you actually own</h3>
+          <p class="news-body">Serve large Qwen models fast on the GPUs you actually own. Qwen3.8-27B on a single 24 GB card with vLLM: 127 tok/s single-user (381 when the answer quotes the prompt), ~1,035 tok/s at 64 concurrent, 150k-262k context. vLLM patches, requant pipeline, benchmarks.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">syv-ai</span> <span class="tag tag-star">⭐ 2,864</span> <span class="tag tag-gray">consumer-gpu / cuda / inference-optimization / kv-cache</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=2,864，forks=363，open_issues=3</div>
+          <div class="source">Source：<a href="https://github.com/syv-ai/HyperQwen" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization</h3>
+          <p class="news-body">We present our submission to the COILD-INDIC-MT 2026 shared task, which focuses on direct translation across six pairs of Indian languages, facilitating machine translation for under-resourced Indian languages. Specifically, we participate in the unconstrained track, which permits fine-tuning of pretrained models. Within this setting, we evaluate open-source decoder-only large language models (LLMs) using zero-shot and few-shot prompting, as well as LoRA-based fine-tuning approaches. Our submitted systems are based on Sarvam-30B and Gemma-3-12B, fine-tuned jointly across 12 translation directions using native scripts. Our team, WüNLP, secured first place in the unconstrained track, achieving the best performance across all 12 translation directions. The code for our experiments is publicly available at https://github.com/formallinguist/Icon_2026.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.13565v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings</h3>
+          <p class="news-body">Widely available global elevation products such as Copernicus DEM GLO-30 provide broad coverage, but often retain digital surface model (DSM)-like biases over vegetation and built structures, limiting their use as bare-earth digital terrain models (DTMs). This study tests whether geospatial foundation model embeddings can serve as transferable auxiliary context for refining such products, and whether their utility depends on fusion design. Using released AlphaEarth embeddings as the evaluated foundation model representation, we formulate GLO-30-to-terrain refinement as residual learning across 113 areas of interest in the conterminous United States, with a 10 m bare-earth DTM from the U.S. Geological Survey 3D Elevation Program (3DEP) as reference. We compare AlphaEarth with conventional Sentinel-1/2 composites under an AOI-level random split and a Leave-One-Ecoregion-Out (LOEO) geographic transfer protocol, using three matched fusion designs: naive early concatenation, dual-branch bottleneck concatenation, and DualBranch-FiLM, a DEM-centric feature-wise linear modulation architecture that conditions the elevation pathway with auxiliary features. Under DualBranch-FiLM, AlphaEarth reduces random-split RMSE from 2.35 m with Sentinel-1/2 to 1.95 m and lowers LOEO macro-averaged RMSE from 3.14 m to 2.61 m. The same configuration also yields the lowest terrain-derivative errors, indicating that elevation improvements are accompanied by better topographic fidelity. Stratified analy</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.CV</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=2</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.13604v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</h3>
+          <p class="news-body">AI systems increasingly act as social actors in people's decisions: they persuade, negotiate, and take actions on a person's behalf. Measuring how such a system bears on a decision is a precondition for studying whether it supports a person's agency or exploits them. Large language model (LLM) judges can score the behavior, but agreement with human raters, their standard validation, shows that the judge scores as a rater would, not that what it scores corresponds to the actual outcome. We ask what recorded outcomes alone can establish about such a judge, using one simple test: given a theory-grounded rubric, do an LLM judge's reply-level and trajectory-level scores predict the final decision, at each stage of the interaction? In negotiation, under a strong reasoning judge, our rubric's scores cut held-out prediction error by 39.3% in the final quartile of the interaction. A generic natural-language-generation quality rubric, scored by the same judge, cuts it by 4.3%, and adds nothing beyond explicitly stated agreements and refusals, where ours still does. The behaviors our rubric scores predict success early in the interaction and failure late, an effect that whole-conversation scoring averages away. Human raters applying the same rubric agree with a lower-cost judge as closely as they agree with each other, and their scores predict the decisions comparably. With only the rubric swapped, the instrument transfers to persuasion for charitable donation, where the outcome is a hu</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=NeurIPS 2026 录用，作者数=3</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.13673v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models</h3>
+          <p class="news-body">Vision Language Action (VLA) models map multimodal inputs to robot actions, yet their interpretability remains critically underexplored (unlike in LLMs and VLMs) despite the direct physical consequences of failures. Furthermore, the scarcity of robotics data constrains conventional interpretability methods. We address both challenges via inference-time steering. We apply a Sparse Autoencoder (SAE) based steering method that operates directly on weight vectors rather than activations, disentangling polysemantic features to precisely amplify target concepts without additional training data. Using OpenVLA-Libero10 on long-horizon tasks, we first benchmark prompt based and prior weight space steering baselines. Our proposed SAE based steering reduces execution time by 0.5-1.42 seconds and improves task success at certain steering strengths on LIBERO-10 for the concept &quot;fast&quot;. Our work establishes the effectiveness of SAE-based weight-space steering framework for VLA models and surfaces fundamental asymmetries in concept controllability, offering key insights for safe, interpretable robot deployment. Code: https://github.com/sweta-98/RSAI_VLA_interp</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=IJCAI 录用，作者数=7</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.13645v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search</h3>
+          <p class="news-body">E-commerce search commonly uses multi-stage cascades that optimize query understanding, retrieval, relevance, and ranking with stage-specific objectives, creating objective mismatches and information loss across stages. Generative retrieval offers a more unified alternative through discrete Semantic IDs, but quantizing continuous item embeddings into finite codes can discard fine-grained semantics. Retrieving candidate sets also incurs multi-step autoregressive decoding and beam expansion, while a limited set of decoding paths must cover diverse query facets. These limitations make semantic fidelity, candidate coverage, and efficient retrieval-ranking integration difficult to achieve together. To address these challenges, we propose GRAM-RR, a unified reasoning-aligned retrieval and ranking framework for search advertising. GRAM-RR replaces discrete ID decoding with continuous latent intent generation and jointly optimizes rationale learning, retrieval, and ranking within a unified student objective. Specifically, reward-aligned Chain-of-Thought (CoT) supervision distills behavior-grounded reasoning signals into continuous intent states during training. Fast-Thinking Inference bypasses explicit CoT and ID generation, directly generating multiple intent embeddings for parallel retrieval and downstream ranking. Extensive offline experiments and an online A/B test on live traffic demonstrate improvements in retrieval/ranking quality and statistically significant business gains.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=WSDM 2027 录用，作者数=7</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.12974v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. Concept raises $18M to teach AI agents how to be good coworkers</h3>
+          <p class="news-body">“When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">Concept</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">Composite score 3.3事件数据：amount_wan=1800</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Scaling a coordinated response to critical vulnerabilities</h3>
+          <p class="news-body">Scaling a coordinated response to critical vulnerabilities Share Understanding how far a vulnerability reaches Understanding how far a vulnerability reaches A narrowing window for defenders Putting more capable AI in the hands of defenders Understanding how far a vulnerability reaches A narrowing window for defenders Putting more capable AI in the hands of defenders AI is helping security researchers uncover vulnerabilities in software that has been in use for decades. As the pace of discovery a</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/vulnerability-response-with-ai" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Perplexity builds and secures AI search with Codex and Daybreak</h3>
+          <p class="news-body">Perplexity builds and secures AI search with Codex and Daybreak Perplexity’s users get long-horizon work done with GPT‑6 Astra and GPT‑6 Sol, while its engineers build with Codex and Daybreak. Computer coordinates models, including GPT‑6 Astra ⁠ and GPT‑6 Sol ⁠ , to help users complete tasks from writing software to creating documents. Perplexity’s team uses Codex and GPT‑6 models to build its software, while Daybreak helps find security issues across systems. “Our goal is to help users get to d</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Create and edit images in Search with Nano Banana 3, our best image model yet.</h3>
+          <p class="news-body">Create and edit images in Search with Nano Banana 3, our best image model yet. Starting today, our best and most precise image model yet — Nano Banana 3 — is rolling out globally in Google Search. 1 Nano Banana 3 was built to give people more precision and control, so you can edit and refine your images until they look just right. It also brings big improvements across instruction following, character consistency, and real-world knowledge, as well as support for transparent backgrounds — making</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.</h3>
+          <p class="news-body">See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics. Before you lock your 2027 plan, know what actually worked in 2026, and why. Ask Advisor in Google Analytics is an agentic, conversational experience built with Gemini capabilities — a year end review partner that helps uncover clear learnings and insights. For example you could say, &quot;Show me 2026 revenue by month and which age groups convert best.&quot; Then ask why: &quot;Why did our full-funnel conversion rate fall durin</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-09 共收录 15 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 5 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. NVIDIA发布大模型新动态</h3>
+          <p class="news-body">事件为「TensorRT-LLM：TensorRT LLM provides users with an easy-to-use Python API」。TensorRT LLM provides users with an easy-to</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">NVIDIA</span> <span class="tag tag-star">⭐ 15,229</span> <span class="tag tag-gray">blackwell / cuda / llm-serving / moe</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=15,229，forks=3014，open_issues=2126</div>
+          <div class="source">来源：<a href="https://github.com/NVIDIA/TensorRT-LLM" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. catboost发布CPU</h3>
+          <p class="news-body">事件为「catboost：A fast, scalable, high performance Gradient Boosting on」。A fast, scalable, high performance Gradient Boosti</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">catboost</span> <span class="tag tag-star">⭐ 9,236</span> <span class="tag tag-gray">big-data / catboost / categorical-features / coreml</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=9,236，forks=1366，open_issues=768</div>
+          <div class="source">来源：<a href="https://github.com/catboost/catboost" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. NVIDIA发布GPU-accelerated</h3>
+          <p class="news-body">事件为「warp：A Python framework for GPU-accelerated simulation,」。A Python framework for GPU-accelerated simulation, robotics</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">NVIDIA</span> <span class="tag tag-star">⭐ 7,427</span> <span class="tag tag-gray">cuda / differentiable-programming / gpu / gpu-acceleration</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=7,427，forks=748，open_issues=584</div>
+          <div class="source">来源：<a href="https://github.com/NVIDIA/warp" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. gpustack发布SSH-accessible</h3>
+          <p class="news-body">事件为「gpustack：A GPU cluster manager for high-performance AI model serving」。A GPU cluster manager for high-performance AI</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">gpustack</span> <span class="tag tag-star">⭐ 6,203</span> <span class="tag tag-gray">ascend / cuda / deepseek / distributed-inference</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=6,203，forks=786，open_issues=869</div>
+          <div class="source">来源：<a href="https://github.com/gpustack/gpustack" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. syv-ai发布Qwen新动态</h3>
+          <p class="news-body">事件为「HyperQwen：Serve large Qwen models fast on the GPUs you actually own」。Serve large Qwen models fast on the GPUs you ac</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-09</span> <span class="tag">syv-ai</span> <span class="tag tag-star">⭐ 2,864</span> <span class="tag tag-gray">consumer-gpu / cuda / inference-optimization / kv-cache</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=2,864，forks=363，open_issues=3</div>
+          <div class="source">来源：<a href="https://github.com/syv-ai/HyperQwen" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. COILD-INDIC：大模型</h3>
+          <p class="news-body">事件为「WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization」。We pr</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.13565v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. High-resolution：大模型+RAG</h3>
+          <p class="news-body">事件为「High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings」。Widely</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.CV</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=2</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.13604v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Outcome-Grounded：Agent+大模型</h3>
+          <p class="news-body">事件为「Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue」。AI system</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=NeurIPS 2026 录用，作者数=3</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.13673v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Weights-based：大模型+多模态</h3>
+          <p class="news-body">事件为「Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models」。Vision La</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=IJCAI 录用，作者数=7</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.13645v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Multi-Intent：推理+RAG</h3>
+          <p class="news-body">事件为「GRAM-RR: Generative Rationale Alignment for Multi-Intent Retrieval and Ranking in E-commerce Search」。E-commerce sear</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=WSDM 2027 录用，作者数=7</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.12974v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. Concept融资Agent新动态</h3>
+          <p class="news-body">事件为「Concept raises $18M to teach AI agents how to be good coworkers」。“When you imagine an employee joining a company or</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">Concept</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">综合评分 3.3事件数据：amount_wan=1800</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. OpenAI发布最新动态</h3>
+          <p class="news-body">事件为「Scaling a coordinated response to critical vulnerabilities」。Scaling a coordinated response to critical vulnerabiliti</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/vulnerability-response-with-ai" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. OpenAI融资搜索学习新动态</h3>
+          <p class="news-body">事件为「Perplexity builds and secures AI search with Codex and Daybreak」。Perplexity builds and secures AI search with Codex</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Google发布多模态新动态</h3>
+          <p class="news-body">事件为「Create and edit images in Search with Nano Banana 3, our best image model yet.」。Create and edit images in Search wit</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/products-and-platforms/products/search/nano-banana-3-search/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Google发布最新动态</h3>
+          <p class="news-body">事件为「See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.」。See what worked in 2026 before</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-08</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>WüNLP at COILD-INDIC-MT 2026: LoRA-Tuned LLMs for Direct Indic-Indic Translation and the Cost of Romanization</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>High-resolution terrain mapping from global elevation products using geospatial foundation model embeddings</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>Measuring How AI Agents Persuade and Negotiate: Outcome-Grounded Process Evaluation of Strategic Dialogue</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-09T11:32:39.613Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>

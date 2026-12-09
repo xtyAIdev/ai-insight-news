@@ -1,27 +1,4 @@
 {
- "2026-11-24": {
-  "paper": [
-   "paper|agentic ai intent management control autonomous communication networks",
-   "paper|susi rag hybrid graph rag equipment maintenance",
-   "paper|trae trustworthy automated esg annotation via multi agent consensus confidence a",
-   "paper|toolsmith automatic tool generation framework multimodal search agents",
-   "paper|co graft attributing reinforcement learning gains search agents via role level p"
-  ],
-  "opensource": [
-   "opensource|magpie every agent s model",
-   "opensource|agent foundation a13n build run manage ai agents scale your",
-   "opensource|swipt universal ios automation platform",
-   "opensource|eta eta is self contained 0 vendor multi agent all one",
-   "opensource|mydb high performance mysql compatible database htap"
-  ],
-  "enterprise": [
-   "enterprise|supertake 20m let ai agents turn your market predictions stock portfolios",
-   "enterprise|openai cisco shirudo",
-   "enterprise|connected intelligence house legal",
-   "enterprise|more tailored google search that s uniquely yours",
-   "enterprise|阿里巴巴回应子公司被列入美实体清单 将通过一切法律途径维护公司权益"
-  ]
- },
  "2026-11-25": {
   "paper": [
    "paper|uncertainty aware candidate generation entity linking cyber threat intelligence",
@@ -306,6 +283,29 @@
    "enterprise|instinct doordash team up agent led deliveries",
    "enterprise|nvidia s secret deal beijing regulators helped chinese ai labs catch up",
    "enterprise|cohere updates source transcription model nano version"
+  ]
+ },
+ "2026-12-09": {
+  "paper": [
+   "paper|w nlp coild indic mt 2026 lora tuned llms direct indic indic translation cost ro",
+   "paper|high resolution terrain mapping global elevation products using geospatial found",
+   "paper|measuring how ai agents persuade negotiate outcome grounded process evaluation s",
+   "paper|controlling robot behavior inference time weights based sae steering vision lang",
+   "paper|gram rr generative rationale alignment multi intent retrieval ranking e commerce"
+  ],
+  "opensource": [
+   "opensource|tensorrt llm tensorrt llm provides users easy use python api",
+   "opensource|catboost fast scalable high performance gradient boosting",
+   "opensource|warp python framework gpu accelerated simulation",
+   "opensource|gpustack gpu cluster manager high performance ai model serving",
+   "opensource|hyperqwen serve large qwen models fast gpus you actually own"
+  ],
+  "enterprise": [
+   "enterprise|concept 18m teach ai agents how be good coworkers",
+   "enterprise|scaling coordinated response critical vulnerabilities",
+   "enterprise|perplexity builds ai search codex daybreak",
+   "enterprise|create edit images search nano banana 3 our best image model yet",
+   "enterprise|see what worked 2026 before you plan 2027 ask advisor google analytics"
   ]
  }
 }
