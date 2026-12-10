@@ -1,27 +1,4 @@
 {
- "2026-11-25": {
-  "paper": [
-   "paper|uncertainty aware candidate generation entity linking cyber threat intelligence",
-   "paper|diacap jointly learning who speaks when audiovisual dialogue captioning",
-   "paper|cot proxy cross format transfer distilling long horizon policies",
-   "paper|bias disguise tiny gradient edits stop small language model s thinking loops com",
-   "paper|sag mem 1 0 technical report"
-  ],
-  "opensource": [
-   "opensource|graphiti build real time knowledge graphs ai agents",
-   "opensource|pydantic ai how python does ai",
-   "opensource|webrouter webrouter is source standard that connects your",
-   "opensource|n8n fair code workflow automation platform native ai",
-   "opensource|dify build agentic workflows rag pipelines rich ai model"
-  ],
-  "enterprise": [
-   "enterprise|上市不到一周跌破 美元发行价 anthropic 83",
-   "enterprise|gpt 6 models demonstrate intrinsic protein design capabilities",
-   "enterprise|searching distant planets astra",
-   "enterprise|how gemini is changing game golden state s organization fans",
-   "enterprise|walmart teams up meta bring black friday deals ai agent muse"
-  ]
- },
  "2026-11-26": {
   "opensource": [
    "opensource|trueforge source agent harness runtime layer that",
@@ -306,6 +283,29 @@
    "enterprise|perplexity builds ai search codex daybreak",
    "enterprise|create edit images search nano banana 3 our best image model yet",
    "enterprise|see what worked 2026 before you plan 2027 ask advisor google analytics"
+  ]
+ },
+ "2026-12-10": {
+  "paper": [
+   "paper|adaptive multi agent framework decentralized bounding box fusion object detectio",
+   "paper|rethinking calibration vision language model weight pruning source selection str",
+   "paper|alex adaptive legal rag via complexity aware routing coherence driven evidence o",
+   "paper|trajectories skills temporal skill reuse efficient exploration cooperative marl",
+   "paper|let s fail step step better contrastive distillation reliable worse teachers"
+  ],
+  "opensource": [
+   "opensource|openbot self hostable alternative closed ai bots",
+   "opensource|astrai lightweight transformer training inference framework",
+   "opensource|rea reverse engineer anything reimagine everything",
+   "opensource|hermes agent agent that grows you",
+   "opensource|n8n fair code workflow automation platform native ai"
+  ],
+  "enterprise": [
+   "enterprise|英伟达延迟提交 风险因素增至 10 q 11",
+   "enterprise|honoring human rights defenders",
+   "enterprise|openai moonshot partner earlier interventions help prevent violence related harm",
+   "enterprise|try your google ai ultra plan eligible coding agents",
+   "enterprise|ai safety can t wait we need bold action now protect public"
   ]
  }
 }
