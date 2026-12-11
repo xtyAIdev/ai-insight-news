@@ -1,20 +1,4 @@
 {
- "2026-11-26": {
-  "opensource": [
-   "opensource|trueforge source agent harness runtime layer that",
-   "opensource|tensorfold llm inference engine metal cuda vulkan",
-   "opensource|rulesync utility cli ai coding agents",
-   "opensource|chunkhound enterprise scale engineering research",
-   "opensource|nexus multi agent collaboration platform persistent"
-  ],
-  "enterprise": [
-   "enterprise|scoop ai search platform exa talks fresh funds around 7 billion valuation newcom",
-   "enterprise|amazon meta reportedly talks lift blockade ai agent muse",
-   "enterprise|even best ai agents struggle everyday life",
-   "enterprise|tencent hunyuan sources hy4 flash gguf quantized weights 224b large model squeez",
-   "enterprise|bytedance s doubao xiaodou public beta joining battle personal ai assistant entr"
-  ]
- },
  "2026-11-27": {
   "paper": [
    "paper|hierarchical semantic learning multimodal sentiment analysis missing modalities",
@@ -306,6 +290,29 @@
    "enterprise|openai moonshot partner earlier interventions help prevent violence related harm",
    "enterprise|try your google ai ultra plan eligible coding agents",
    "enterprise|ai safety can t wait we need bold action now protect public"
+  ]
+ },
+ "2026-12-11": {
+  "paper": [
+   "paper|atlas agentic asr tuning research labor scaling",
+   "paper|what gets lost handoff query awareness information reuse across questions",
+   "paper|intervened partial replay multi turn agent trajectory repair",
+   "paper|weighted copula veto robust efficient layer pruning large language models",
+   "paper|policy self distillation automatisation when why thinking collapses reasoning mo"
+  ],
+  "opensource": [
+   "opensource|code review fast efficient battle tested alibaba s scale",
+   "opensource|moss low latency llm inference built retrieval",
+   "opensource|fastembed fast accurate lightweight python library make state",
+   "opensource|software agent sdk clean modular sdk building ai agents openhands",
+   "opensource|eta eta is self contained 0 vendor multi agent all one"
+  ],
+  "enterprise": [
+   "enterprise|investing san francisco",
+   "enterprise|updates synthid detector",
+   "enterprise|search live adds visual responses your voice conversations",
+   "enterprise|meta adds paid plan edits more storage higher ai limits",
+   "enterprise|ai agent instinct out own app ahead whatsapp removal"
   ]
  }
 }

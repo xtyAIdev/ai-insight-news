@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-11</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-11: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-11">
+<meta property="og:description" content="2026-12-11: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261211.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-11">
+<meta name="twitter:description" content="2026-12-11: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261211.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-11 ｜ report_20261211</div>
+<div class="sub" data-lang-title="zh">2026-12-11 ｜ report_20261211</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-11: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale</h3>
+          <p class="news-body">Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">alibaba</span> <span class="tag tag-star">⭐ 59,241</span> <span class="tag tag-gray">agent / agent-skills / code-review / code-review-assistant</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=59,241，forks=4685，open_issues=318</div>
+          <div class="source">Source：<a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. moss：Low-latency LLM inference with built-in retrieval for</h3>
+          <p class="news-body">Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">usemoss</span> <span class="tag tag-star">⭐ 4,414</span> <span class="tag tag-gray">ai-agents / ai-infra / inference / llm</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=4,414，forks=1662，open_issues=140</div>
+          <div class="source">Source：<a href="https://github.com/usemoss/moss" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. fastembed：Fast, Accurate, Lightweight Python library to make State of</h3>
+          <p class="news-body">Fast, Accurate, Lightweight Python library to make State of the Art Embedding</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">qdrant</span> <span class="tag tag-star">⭐ 3,334</span> <span class="tag tag-gray">embeddings / openai / rag / retrieval</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=3,334，forks=334，open_issues=145</div>
+          <div class="source">Source：<a href="https://github.com/qdrant/fastembed" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. software-agent-sdk：A clean, modular SDK for building AI agents with OpenHands</h3>
+          <p class="news-body">A clean, modular SDK for building AI agents with OpenHands V1.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">OpenHands</span> <span class="tag tag-star">⭐ 1,491</span> <span class="tag tag-gray">agent / sdk / Agent / 智能体</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=1,491，forks=864，open_issues=946</div>
+          <div class="source">Source：<a href="https://github.com/OpenHands/software-agent-sdk" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. eta：Eta is a self-contained 0-vendor multi-agent all-in-one</h3>
+          <p class="news-body">Eta is a self-contained 0-vendor multi-agent all-in-one endomorphic agent loop/runtime/harness/app.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">0xfe-project</span> <span class="tag tag-star">⭐ 523</span> <span class="tag tag-gray">agent / claude-code / grok-bot / harness</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=523，周增长=+105，forks=44，open_issues=28</div>
+          <div class="source">Source：<a href="https://github.com/0xfe-project/eta" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. ATLAS: Agentic ASR Tuning for Research Labor Scaling</h3>
+          <p class="news-body">Multilingual automatic speech recognition (ASR) models now cover a wide range of languages, but adapting them to a specific low-resource language still requires substantial research labor. This labor does not scale easily, because adaptation to each new language remains dependent on human trial-and-error. We tackle this bottleneck by introducing \textit{A}gentic ASR \textit{T}uning for Research \textit{LA}bor \textit{S}caling (\textit{ATLAS}), an open-source agent workflow built on ESPnet3 that automates iterative experimentation. Given a natural-language objective and an initial recipe, ATLAS executes experiments and accumulates empirical knowledge to guide subsequent decisions. We evaluate ATLAS in two complementary settings: low-resource ASR tasks on seven languages for assessing the agent's capability to autonomously adapt systems, and the 100-hour subset of LibriSpeech as a controlled setting for analyzing compute and research labor efficiency. We compare against Optuna, a standard hyperparameter-optimization framework, zero-shot multilingual ASR baselines and expert human tuning in terms of ASR performance. Results suggest that autonomous agents can reduce manual trial-and-error in low-resource ASR, approaching strong non-agent performance on most languages while requiring substantially less human effort.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.17287v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions</h3>
+          <p class="news-body">Large Language Model agents increasingly collaborate on complex tasks by passing information through handoffs. To manage strict context limits, agents typically condense accumulated evidence into summaries before passing them downstream. However, this creates a fundamental tension: tailoring a summary to optimise for an immediate task may inadvertently discard broader context required for future, unanticipated tasks. We empirically investigate this reuse penalty by comparing query-aware and generic summaries on a dataset of full research papers paired with multiple information-seeking questions. Downstream agents are evaluated on their ability to answer both the immediate question and held-out questions using only the compressed handoffs. Our results reveal a persistent &quot;held-out gap&quot;: while query-aware summaries outperform generic summaries on the immediate question, they consistently underperform them on held-out questions. Crucially, simply increasing word budgets fails to close this gap, as tailored summaries inherently strip away evidence outside the current query's scope. Extractive sentence selection narrows the gap but yields lower absolute performance. These findings expose a critical vulnerability in multi-agent architectures: optimising context for the present fundamentally degrades the robustness of the shared knowledge base for the future. Consequently, evaluating agent handoffs must move beyond measuring immediate utility to explicitly assessing the preservation</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.16320v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Intervened partial replay for multi-turn agent trajectory repair</h3>
+          <p class="news-body">The growing presence of AI agents in real-world applications is contrasted by their very limited reliability in task execution, resulting in agent failures that are intrinsically context-dependent and laborious to fix on a case-by-case basis. Failures in multi-turn interactions often occur at long horizons that are hard to foresee at task initiation. To understand and mitigate these failures, we consider measuring agent reliability in multi-turn interactions as life testing and construct local insertion fixes through agent-agent interactions. Inspired by repair mechanisms in conversations and programs, we propose an offline replay method to produce quality instruction interventions using best-of-N sampling, which induce behavioral changes in the agent trajectory leading to repair. Our replay-based approach delegates trajectory intervention to a separate agent, thereby eliminating the cognitive capacity needed for self-initiated repair. Using a single, localized feedback around the failure onset within the agent trajectory, we reduce the inference cost and demonstrate significant performance improvement on existing long-horizon agent tasks without any model capability enhancement, as quantified by the success rate and turn-indexed survival metrics. The results offer insights to designing verbalized controls to shape multiagent interactions that underlie many existing AI agent operations.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=NeurIPS 2026 录用，作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.17271v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models</h3>
+          <p class="news-body">Layer pruning provides direct wall-clock acceleration for Large Language Models (LLMs), but existing methods typically rely on a single evaluation metric---such as loss sensitivity, cosine similarity, or perplexity---to select pruning layers. Our preliminary analysis reveals that these metrics capture complementary structural properties, and their integration is most effective under a conservative veto strategy, which safeguards a layer if even a single metric strongly opposes its removal. Building on this foundation, we propose CoVeR (Copula-Veto based Restoration), a framework grounded in the copula function to conservatively safeguard essential representations. Furthermore, CoVeR reconstructs the excised layer dynamics by training an adaptive low-rank module, integrating residual learning and non-linear activations to ease optimization and ensure expressive power. Validated on LLaMA2 and Qwen3 across 20-60% sparsity, CoVeR consistently achieves state-of-the-art or competitive accuracy with $\sim 4\times$ reduction in trainable parameters compared to standard baselines.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ACL 2027 录用，作者数=5</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.17189v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models</h3>
+          <p class="news-body">On-policy self-distillation (OPSD) is a post-training technique in which a model teaches itself by distilling from a copy which is granted privileged context, such as the ground-truth answer to the task. It has been reported to match or outperform reinforcement learning with verifiable rewards, such as GRPO, while producing much shorter reasoning. However, on some tasks OPSD cuts reasoning so aggressively that accuracy drops sharply, a phenomenon called thinking collapse. Using the framework of usable, or $\mathcal{V}$-, information, we find that the longer and more relevant to the answer the privileged context is, the more the student shortens its reasoning. Yet this shortening turns into collapse when the privileged context is a model-generated rollout for the task, most strongly the model's own. To explain why, we draw on a classic distinction from cognitive neuroscience between slow, deliberate thinking (controlled) and fast, practised responses (automatic). Like repeated practice, OPSD can make reasoning automatic: the model gains little usable information about the correct answer from its reasoning. Such automatic reasoning no longer matches its effort to the task: it cuts most where the model reasoned longest before training, leading to performance degradation as task difficulty increases, even outside the training domain. We additionally uncover a previously undocumented failure mode of OPSD: students inherit the teacher's trust in context, which makes them easier to </p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.17319v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. Investing in San Francisco</h3>
+          <p class="news-body">Investing in San Francisco Share San Francisco is OpenAI’s home, and we’ve long worked with local organizations to support the city’s population, strengthen small businesses and help more people benefit from AI. Today, we’re building on those efforts with a commitment of up to $100 million in loans to help get more homes built in San Francisco. Our commitment supports the SF Housing Catalyst Fund initiative, led by the Housing Accelerator Fund (HAF) with the City’s support. This funding is aimed</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">Composite score 3.9事件数据：amount_wan=10000</div>
+          <div class="source">Source：<a href="https://openai.com/index/investing-in-san-francisco-housing" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. New updates to SynthID Detector</h3>
+          <p class="news-body">New updates to SynthID Detector SynthID Detector now checks uploaded images, video and audio for C2PA Content Credentials alongside imperceptible SynthID watermarks from Google and partners, including OpenAI, NVIDIA, Kakao, Apple, and new partner HeyGen — giving you more context in one place. Today, Google Cloud is also making the Verify AI API generally available for images, bringing together C2PA Content Credentials and broader AI image detection in a single API.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Search Live adds new visual responses for your voice conversations.</h3>
+          <p class="news-body">Search Live adds new visual responses for your voice conversations. Search Live is great for asking questions and talking through ideas out loud — but sometimes, it’s helpful to see information visually as well. Thanks to our new Gemini 4 Live model, Search Live now delivers glanceable, visual responses on your screen to complement the voice conversation. Maybe you need help building a gingerbread house, or want a local shop to mend your suede jacket. Just tap the Live icon in the Google app (av</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Meta adds paid plan to Edits with more storage and higher AI limits</h3>
+          <p class="news-body">Meta's video-editing app will also offer a free tier called Edits Cloud, which includes 10GB of storage.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">Meta</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.3, authenticity 4, quality verified</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/" target="_blank" rel="noopener">TechCrunch</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. AI agent Instinct rolls out its own app ahead of WhatsApp removal</h3>
+          <p class="news-body">Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">Instinct</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.3, authenticity 4, quality verified</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>ATLAS: Agentic ASR Tuning for Research Labor Scaling</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>Intervened partial replay for multi-turn agent trajectory repair</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-11 共收录 15 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 5 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. alibaba融资NPE</h3>
+          <p class="news-body">事件为「open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale」。Secure, fast, efficient, battle-tested a</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">alibaba</span> <span class="tag tag-star">⭐ 59,241</span> <span class="tag tag-gray">agent / agent-skills / code-review / code-review-assistant</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=59,241，forks=4685，open_issues=318</div>
+          <div class="source">来源：<a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. usemoss发布大模型新动态</h3>
+          <p class="news-body">事件为「moss：Low-latency LLM inference with built-in retrieval for」。Low-latency LLM inference with built-in retrieval for vo</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">usemoss</span> <span class="tag tag-star">⭐ 4,414</span> <span class="tag tag-gray">ai-agents / ai-infra / inference / llm</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=4,414，forks=1662，open_issues=140</div>
+          <div class="source">来源：<a href="https://github.com/usemoss/moss" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. qdrant发布最新动态</h3>
+          <p class="news-body">事件为「fastembed：Fast, Accurate, Lightweight Python library to make State of」。Fast, Accurate, Lightweight Python library to</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">qdrant</span> <span class="tag tag-star">⭐ 3,334</span> <span class="tag tag-gray">embeddings / openai / rag / retrieval</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=3,334，forks=334，open_issues=145</div>
+          <div class="source">来源：<a href="https://github.com/qdrant/fastembed" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. OpenHands发布Agent新动态</h3>
+          <p class="news-body">事件为「software-agent-sdk：A clean, modular SDK for building AI agents with OpenHands」。A clean, modular SDK for building AI</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">OpenHands</span> <span class="tag tag-star">⭐ 1,491</span> <span class="tag tag-gray">agent / sdk / Agent / 智能体</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=1,491，forks=864，open_issues=946</div>
+          <div class="source">来源：<a href="https://github.com/OpenHands/software-agent-sdk" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. 0xfe-project发布Agent新动态</h3>
+          <p class="news-body">事件为「eta：Eta is a self-contained 0-vendor multi-agent all-in-one」。Eta is a self-contained 0-vendor multi-agent all-in-one</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-11</span> <span class="tag">0xfe-project</span> <span class="tag tag-star">⭐ 523</span> <span class="tag tag-gray">agent / claude-code / grok-bot / harness</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=523，周增长=+105，forks=44，open_issues=28</div>
+          <div class="source">来源：<a href="https://github.com/0xfe-project/eta" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. ATLAS：Agent+搜索学习</h3>
+          <p class="news-body">事件为「ATLAS: Agentic ASR Tuning for Research Labor Scaling」。Multilingual automatic speech recognition (ASR) models now cov</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.17287v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Questions：Agent+大模型</h3>
+          <p class="news-body">事件为「What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions」。Large Language Model agents inc</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.16320v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Intervened：Agent+推理</h3>
+          <p class="news-body">事件为「Intervened partial replay for multi-turn agent trajectory repair」。The growing presence of AI agents in real-world ap</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=NeurIPS 2026 录用，作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.17271v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Copula-Veto：大模型+搜索学习</h3>
+          <p class="news-body">事件为「Weighted Copula-Veto for Robust and Efficient Layer Pruning of Large Language Models」。Layer pruning provides direct</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ACL 2027 录用，作者数=5</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.17189v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. On-Policy：推理+强化学习</h3>
+          <p class="news-body">事件为「On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models」。On-policy self-d</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.17319v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. OpenAI发布HAF</h3>
+          <p class="news-body">事件为「Investing in San Francisco」。Investing in San Francisco Share San Francisco is OpenAI’s home, and we’ve long</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">综合评分 3.9事件数据：amount_wan=10000</div>
+          <div class="source">来源：<a href="https://openai.com/index/investing-in-san-francisco-housing" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Google更新HeyGen</h3>
+          <p class="news-body">事件为「New updates to SynthID Detector」。New updates to SynthID Detector SynthID Detector now checks uploaded images, vid</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Google发布搜索学习新动态</h3>
+          <p class="news-body">事件为「Search Live adds new visual responses for your voice conversations.」。Search Live adds new visual responses for your</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Meta发布RAG新动态</h3>
+          <p class="news-body">事件为「Meta adds paid plan to Edits with more storage and higher AI limits」。Meta's video-editing app will also offer a free</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">Meta</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.3，真实性 4，质量经校验通过</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/" target="_blank" rel="noopener">TechCrunch</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Instinct发布Agent新动态</h3>
+          <p class="news-body">事件为「AI agent Instinct rolls out its own app ahead of WhatsApp removal」。Instinct isn't the only AI agent being pushed off</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-10</span> <span class="tag">Instinct</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.3，真实性 4，质量经校验通过</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>ATLAS: Agentic ASR Tuning for Research Labor Scaling</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>What Gets Lost in a Handoff? Query Awareness and Information Reuse Across Questions</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>Intervened partial replay for multi-turn agent trajectory repair</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-11T15:14:57.090Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>
