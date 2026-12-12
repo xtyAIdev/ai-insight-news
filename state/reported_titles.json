@@ -1,27 +1,4 @@
 {
- "2026-11-27": {
-  "paper": [
-   "paper|hierarchical semantic learning multimodal sentiment analysis missing modalities",
-   "paper|post training policy replication strategy following multi agent deep reinforceme",
-   "paper|stranger things when objects appear without their typical neighbors",
-   "paper|grounding user preferences shared multimodal concepts recommendation",
-   "paper|onequery unified sequence structure generation multilingual e commerce query und"
-  ],
-  "opensource": [
-   "opensource|vibe kanban get 10x more out claude code codex any coding agent",
-   "opensource|pydantic ai how python does ai",
-   "opensource|hermes webui hermes webui best way use hermes agent web",
-   "opensource|openbot self hostable alternative closed ai bots",
-   "opensource|evalscope streamlined customizable framework efficient"
-  ],
-  "enterprise": [
-   "enterprise|every 17 5m series 110m valuation help teams adopt ai unite ai",
-   "enterprise|nvidia hits pause chip shipments southeast asia",
-   "enterprise|tencent hunyuan hy3d 3 6 professional high poly 3d assets pandaily",
-   "enterprise|qwen image generator free which model mac fello ai",
-   "enterprise|ai firm modaic claims jev decision model is based alibaba s qwen kucoin"
-  ]
- },
  "2026-11-28": {
   "paper": [
    "paper|where does asymmetry enter staging fairness audit across fused multimodal modera",
@@ -313,6 +290,29 @@
    "enterprise|search live adds visual responses your voice conversations",
    "enterprise|meta adds paid plan edits more storage higher ai limits",
    "enterprise|ai agent instinct out own app ahead whatsapp removal"
+  ]
+ },
+ "2026-12-12": {
+  "paper": [
+   "paper|finding reading right evidence choquet fusion question gated evidence spotlighti",
+   "paper|benchmark gains end turn detection only partly transfer seven training sources t",
+   "paper|assay testing harness edits where agent fails",
+   "paper|reliable ai powered kaplan meier estimator",
+   "paper|learning without looking spherical prototype routing chebyshev adaptation domain"
+  ],
+  "opensource": [
+   "opensource|驱动的多市场股票智能分析系统 多源行情 实时新闻 决策看板与自动推送 daily stock analysis llm",
+   "opensource|pi zaya research assistant local academic library",
+   "opensource|paperclip source app everyone uses manage agents work",
+   "opensource|archify turn any idea plan codebase interactive",
+   "opensource|ragflow ragflow is agent native database retrieval augmented"
+  ],
+  "enterprise": [
+   "enterprise|week s 10 biggest funding rounds ai space defense tech lead lineup crunchbase ne",
+   "enterprise|gpt 6 3 astra",
+   "enterprise|how mozilla used gpt 6 cyber find 146 firefox bugs",
+   "enterprise|zoox co founder s newest project is shape shifting delivery robot",
+   "enterprise|here is jensen huang s plan stop nvidia chip diversion"
   ]
  }
 }
