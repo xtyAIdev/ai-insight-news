@@ -1,24 +1,4 @@
 {
- "2026-11-29": {
-  "paper": [
-   "paper|drbench pro knowledge centric benchmark professional deep research agents",
-   "paper|proverbs window collective prescriptions",
-   "paper|repairing trustworthiness distilled language models",
-   "paper|vulnsafe measuring vulnerability aware relational safety large language models",
-   "paper|attack policy selection can mislead monitor evaluators"
-  ],
-  "opensource": [
-   "opensource|evener coding agent give it prompt it reads writes runs",
-   "opensource|nexus multi agent collaboration platform persistent",
-   "opensource|dify build agentic workflows rag pipelines rich ai model",
-   "opensource|paperclip source app everyone uses manage agents work",
-   "opensource|hyperframes source ai video editor edit your own footage"
-  ],
-  "enterprise": [
-   "enterprise|startup wrap saudi fintech ai deals headline regional startup funding activity a",
-   "enterprise|tencent hunyuan sources dfly2 speculative decoding draft model pandaily"
-  ]
- },
  "2026-11-30": {
   "paper": [
    "paper|which link should i look automated link ranking code reviews",
@@ -314,6 +294,25 @@
    "enterprise|bytedance seedance 2 5 ai video model techjuice",
    "enterprise|alibaba s qwen team qwen svg ai model that generates images animation text sound",
    "enterprise|qwen svg alibaba s ai model images animation sound karlobag eu"
+  ]
+ },
+ "2026-12-14": {
+  "paper": [
+   "paper|beyond compliance norm internalisation multi agent systems",
+   "paper|harnesskg evolving hypergraph memory llm context engineering",
+   "paper|worldtriage typed evidence repair multimodal world models",
+   "paper|coordinating rl agents through scalable inference time search",
+   "paper|when debaters are self interested free riders emerge multi agent debate"
+  ],
+  "opensource": [
+   "opensource|code review fast efficient battle tested alibaba s scale",
+   "opensource|octop smarter self hosted ai assistant multi user",
+   "opensource|agent foundation a13n build run manage ai agents scale your",
+   "opensource|面向大厂 研发岗位求职的 教程网站 涵盖技术路线与面试八股文 zero2agent agent agent",
+   "opensource|internship tracker auto updated tech internships india 160 company"
+  ],
+  "enterprise": [
+   "enterprise|runlayer 90m series b give enterprises control over ai agents wowtale"
   ]
  }
 }
