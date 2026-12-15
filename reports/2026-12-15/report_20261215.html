@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-15</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-15: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-15">
+<meta property="og:description" content="2026-12-15: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261215.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-15">
+<meta name="twitter:description" content="2026-12-15: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261215.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-15 ｜ report_20261215</div>
+<div class="sub" data-lang-title="zh">2026-12-15 ｜ report_20261215</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-15: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. goose：an open source, extensible AI agent that goes beyond code</h3>
+          <p class="news-body">an open source, extensible AI agent that goes beyond code suggestions - install, execute, edit, and test with any LLM</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">aaif-goose</span> <span class="tag tag-star">⭐ 57,717</span> <span class="tag tag-gray">acp / ai / ai-agents / mcp</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=57,717，forks=6770，open_issues=648</div>
+          <div class="source">Source：<a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. trueforge：The open-source agent harness - the runtime layer that</h3>
+          <p class="news-body">The open-source agent harness - the runtime layer that turns an LLM into a working agent.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">truefoundry</span> <span class="tag tag-star">⭐ 6,886</span> <span class="tag tag-gray">agent / agentic-ai / agents / engineering-team</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=6,886，forks=613，open_issues=184</div>
+          <div class="source">Source：<a href="https://github.com/truefoundry/trueforge" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. moss：Low-latency LLM inference with built-in retrieval for</h3>
+          <p class="news-body">Low-latency LLM inference with built-in retrieval for voice, web, and long-running agents. Python, TypeScript, and an OpenAI-compatible API.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">usemoss</span> <span class="tag tag-star">⭐ 5,998</span> <span class="tag tag-gray">ai-agents / ai-infra / inference / llm</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=5,998，周增长=+4804，forks=2535，open_issues=139</div>
+          <div class="source">Source：<a href="https://github.com/usemoss/moss" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. juggler：The Juggler Code Agent</h3>
+          <p class="news-body">The Juggler Code Agent</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">juggler-ai</span> <span class="tag tag-star">⭐ 968</span> <span class="tag tag-gray">agent / agentic-ai / agents / ai-agents</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=968，forks=63，open_issues=11</div>
+          <div class="source">Source：<a href="https://github.com/juggler-ai/juggler" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. AI-Infra：init to record my learning path of AI Infra, especially on</h3>
+          <p class="news-body">init to record my learning path of AI Infra, especially on inference.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">pacoxu</span> <span class="tag tag-star">⭐ 375</span> <span class="tag tag-gray">AI Infra / 推理优化</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=375，forks=50，open_issues=56</div>
+          <div class="source">Source：<a href="https://github.com/pacoxu/AI-Infra" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. From Structural Distances to Metric Learning: A Conceptual Review of Architectural Floor Plan Retrieval Methods</h3>
+          <p class="news-body">Floor plan similarity supports an important architectural task: finding relevant precedents that can inform emerging, AI-assisted workflows for design, comparison, and adaptation. Yet architectural similarity is difficult to define computationally, because plans may resemble one another in shape, spatial organization, function, or other design qualities. This paper reviews recent approaches to floor plan retrieval and examines how these different notions of similarity are represented, learned, and evaluated. Based on 15 studies published since 2021, we distinguish four methodological groups: structural distances, engineered similarity, reconstruction-based learning, and metric learning. We further examine how retrieval quality is assessed across these approaches. The review shows that while recent methods learn similarity functions from data, they are commonly supervised by predefined geometric measures rather than architectural judgement. We therefore argue that future retrieval systems should be grounded more directly in human assessments of architectural similarity and evaluated through shared, ranking-based benchmarks.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-14</span> <span class="tag tag-gray">cs.CV</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=2</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.22387v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Personalized Visual Representation Alignment for Generative Multimodal Recommendation</h3>
+          <p class="news-body">With the development of Vision-Language Models (VLMs) for multimodal understanding, recommender systems have increasingly leveraged them to process heterogeneous sources of user-interacted items for recommendation. By fine-tuning VLMs on user interaction data, prior works have adapted these models to capture user preferences, enabling personalized multimodal recommendation. Despite these advances, however, we identify two key limitations: 1) the visual features directly extracted by vision encoders (e.g., CLIP) are insufficient for capturing personalized user preferences, as such encoders are generally trained for generic visual perception rather than capturing user-specific preferences; and 2) existing VLM-based methods often underutilize visual features of user-interacted items in later LLM layers, relying instead on textual descriptions for recommendation -- an unexpected bias that diminishes the contribution of visual features. To address these two limitations, we propose PerVRA, a VLM-based recommendation model consisting of a Personalized Visual Representation Learning (PVRL) module and a Personalized Multimodal Alignment (PMA) module. Specifically, we employ dual contrastive learning, where each module is equipped with its own contrastive objective: The PVRL module learns personalized visual features from user interaction history, while the PMA module enhances the contribution of visual features to the VLMs by explicitly aligning them with text features. Extensive expe</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-14</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.21787v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. YuHeng: Benchmarking Implicit Multimodal Safety in Chinese High-Context Communication</h3>
+          <p class="news-body">Chinese high-context communication often encodes unsafe intent through metaphor, homophony, cultural references, and cross-modal cues that are not explicit in either text or image alone. We present YuHeng, a diagnostic benchmark of 5,984 Chinese image-text samples for evaluating implicit safety reasoning in Multimodal Large Language Models (MLLMs). YuHeng covers suggestive innuendo, gender bias, socio-economic controversies, and geographic or cultural stereotypes. Its cross-modal interaction matrix separates visual safety, textual safety, and their association, enabling fine-grained diagnosis of unimodal and emergent risks. We further introduce structured metrics that distinguish successful detection from superficial cue matching and over-refusal. Experiments on representative MLLMs reveal persistent literal bias, modality dominance, weak cross-modal attribution, and insufficient semantic grounding. The repository at https://github.com/TJ050512/YuHeng-Benchmark provides annotation documentation, reference evaluation code, and a privacy-filtered subset. The complete benchmark will be released under controlled access after publication.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-13</span> <span class="tag tag-gray">cs.MM</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=7</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.20836v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Provenance Tracing for World Models: Was This Agent Trained in My World Model?</h3>
+          <p class="news-body">World models have become foundational environments for agent training, as training in imagination is more efficient than collecting expensive real-world interactions. However, no existing mechanism can verify whether a deployed agent originated from a specific world model. We propose DreamPrint, the first method to trace agents to the world model they were trained in. We watermark the world model by planting key-dependent signals into the policies of agents trained inside it. The watermark can later be recovered by querying the agent alone to determine whether the agent was trained in a given world model. To embed the watermark, the owner of a world model uses a secret key to select certain latent states, referred to as anchor latents, and pairs each anchor latent with an anchor action. The world model is then slightly biased whenever an agent takes the anchor action near an anchor latent. Through ordinary reinforcement learning, the agent absorbs a preference for the anchor actions near those latents. We evaluate our method across five state-of-the-art world models and obtain high detection rates at low false-positive rates, while retaining the task performance of the marked agents.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-14</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=AAAI 2027 录用，作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.22953v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs</h3>
+          <p class="news-body">Search relevance in large e-commerce marketplaces is difficult to optimize using engagement signals alone: clicks and purchases are sparse, delayed, and biased toward popular or highly exposed items, while semantic relevance is often subjective and multimodal. We present an end-to-end, production-deployed system for improving search relevance in Etsy's two-sided marketplace using human-aligned multimodal large language models (LLMs). We first align an LLM annotator to expert relevance judgments with curated examples, reasoning-based prompting, and self-consistent inference, enabling scalable relevance labeling in a subjective domain. We then train a multimodal offline teacher on LLM-annotated data and distill its semantic knowledge into a low-latency three-tower student model for online retrieval-stage filtering. Across offline experiments, multimodal signals and rationale supervision consistently improve relevance classification, with gains concentrated on partially relevant and irrelevant cases. In online A/B tests on live production traffic, the deployed student model significantly reduces candidate irrelevance at the retrieval stage and enhances downstream search conversion when leveraged in ranking. These results demonstrate a practical, end-to-end path for integrating aligned multimodal LLMs into industrial search systems under strict real-time serving constraints.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-14</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=SIGIR 录用，作者数=6</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.22527v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion</h3>
+          <p class="news-body">Oracle 在 2027 财年二季报中表示其 2027 至 2030 财年的 AI 基建投资已全部落实资金（不含现有债务再融资），并提前建成得州 Abilene 的千兆瓦级 AI 数据中心园区。</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">AI 企业</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">Composite score 3.3事件数据：amount_wan=244000</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" target="_blank" rel="noopener">TechCrunch：AI（RSS）</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. The judgement bubble</h3>
+          <p class="news-body">The judgement bubble ChatGPT Share Authors’ note: This is the third essay in our series on the next economy . It reflects our independent views, not those of OpenAI or our colleagues. Put the two of us on a call with the world’s best lawyer and send us into court. We would improve considerably, but you should still hire someone else. There are economic limits on how much we can outsource our decisions. We believe these limits apply even to a superintelligence. Beyond where we choose not to use A</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/the-judgement-bubble" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Dynamic Weird Machine Programming</h3>
+          <p class="news-body">Dynamic Weird Machine Programming Driving a live heap corruption exploit with a reasoning model. By: Dave Aitel, Member of Technical Staff at OpenAI Share Exploit primitives and (very) weird machines Exploit primitives and (very) weird machines “Programming” the live target The frontier is composition Helping address the vulnerability What we’re doing and what defenders can do Conclusion Exploit primitives and (very) weird machines “Programming” the live target The frontier is composition Helpin</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. A more helpful creative agent in Google Flow</h3>
+          <p class="news-body">A more helpful creative agent in Google Flow With Standard and Deep Thinking modes, Flow works across your project for longer, multi-step productions. Describe what you want in plain language, and your Flow agent can help plan shots, create visuals, add narration, and sync music to every cut — while keeping each creative decision in your hands. Say you’re producing a 60-second launch video for a product or campaign. Your agent handles the creative workflow alongside you in a single thread: Check</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. How Gemini 4 is helping scientists accelerate their research</h3>
+          <p class="news-body">How Gemini 4 is helping scientists accelerate their research From a formally verified quantum proof and faster open-source simulators to complex protein structures and wet-lab enzyme design, see how Gemini 4 and Google Antigravity are helping scientists make discoveries more quickly. We're sharing new case studies showing how scientists use Gemini models in Google Antigravity across quantum physics, enzyme engineering, and simulation software. These agentic workflows help researchers verify math</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>From Structural Distances to Metric Learning: A Conceptual Review of Architectural Floor Plan Retrieval Methods</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>Personalized Visual Representation Alignment for Generative Multimodal Recommendation</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>YuHeng: Benchmarking Implicit Multimodal Safety in Chinese High-Context Communication</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-15 共收录 15 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 5 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. aaif-goose开源Agent新动态</h3>
+          <p class="news-body">事件为「goose：an open source, extensible AI agent that goes beyond code」。an open source, extensible AI agent that goes beyon</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">aaif-goose</span> <span class="tag tag-star">⭐ 57,717</span> <span class="tag tag-gray">acp / ai / ai-agents / mcp</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=57,717，forks=6770，open_issues=648</div>
+          <div class="source">来源：<a href="https://github.com/aaif-goose/goose" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. truefoundry开源Agent新动态</h3>
+          <p class="news-body">事件为「trueforge：The open-source agent harness - the runtime layer that」。The open-source agent harness - the runtime layer</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">truefoundry</span> <span class="tag tag-star">⭐ 6,886</span> <span class="tag tag-gray">agent / agentic-ai / agents / engineering-team</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=6,886，forks=613，open_issues=184</div>
+          <div class="source">来源：<a href="https://github.com/truefoundry/trueforge" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. usemoss发布大模型新动态</h3>
+          <p class="news-body">事件为「moss：Low-latency LLM inference with built-in retrieval for」。Low-latency LLM inference with built-in retrieval for vo</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">usemoss</span> <span class="tag tag-star">⭐ 5,998</span> <span class="tag tag-gray">ai-agents / ai-infra / inference / llm</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=5,998，周增长=+4804，forks=2535，open_issues=139</div>
+          <div class="source">来源：<a href="https://github.com/usemoss/moss" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. juggler-ai发布Agent新动态</h3>
+          <p class="news-body">事件为「juggler：The Juggler Code Agent」。The Juggler Code Agent</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">juggler-ai</span> <span class="tag tag-star">⭐ 968</span> <span class="tag tag-gray">agent / agentic-ai / agents / ai-agents</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=968，forks=63，open_issues=11</div>
+          <div class="source">来源：<a href="https://github.com/juggler-ai/juggler" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. pacoxu发布搜索学习新动态</h3>
+          <p class="news-body">事件为「AI-Infra：init to record my learning path of AI Infra, especially on」。init to record my learning path of AI Infra, es</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">pacoxu</span> <span class="tag tag-star">⭐ 375</span> <span class="tag tag-gray">AI Infra / 推理优化</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=375，forks=50，open_issues=56</div>
+          <div class="source">来源：<a href="https://github.com/pacoxu/AI-Infra" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. AI-assisted：RAG+搜索学习</h3>
+          <p class="news-body">事件为「From Structural Distances to Metric Learning: A Conceptual Review of Architectural Floor Plan Retrieval Methods」。Flo</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-14</span> <span class="tag tag-gray">cs.CV</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=2</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.22387v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Vision-Language：大模型+多模态</h3>
+          <p class="news-body">事件为「Personalized Visual Representation Alignment for Generative Multimodal Recommendation」。With the development of Visio</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-14</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.21787v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. High-Context：大模型+多模态</h3>
+          <p class="news-body">事件为「YuHeng: Benchmarking Implicit Multimodal Safety in Chinese High-Context Communication」。Chinese high-context communic</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-13</span> <span class="tag tag-gray">cs.MM</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=7</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.20836v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. DreamPrint：Agent+强化学习</h3>
+          <p class="news-body">事件为「Provenance Tracing for World Models: Was This Agent Trained in My World Model?」。World models have become foundationa</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-14</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=AAAI 2027 录用，作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.22953v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Human-Aligned：大模型+多模态</h3>
+          <p class="news-body">事件为「Evaluating and Improving Search Relevance in Two-sided Marketplaces with Human-Aligned Multimodal LLMs」。Search relev</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-14</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=SIGIR 录用，作者数=6</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.22527v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. Oracle 称其 AI 基建资金已落实至 2030 财年，单季负自由现金流达 $24.4 billion</h3>
+          <p class="news-body">Oracle 在 2027 财年二季报中表示其 2027 至 2030 财年的 AI 基建投资已全部落实资金（不含现有债务再融资），并提前建成得州 Abilene 的千兆瓦级 AI 数据中心园区。</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">AI 企业</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">综合评分 3.3事件数据：amount_wan=244000</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/" target="_blank" rel="noopener">TechCrunch：AI（RSS）</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. OpenAI发布最新动态</h3>
+          <p class="news-body">事件为「The judgement bubble」。The judgement bubble ChatGPT Share Authors’ note: This is the third essay in our</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/the-judgement-bubble" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. OpenAI发布最新动态</h3>
+          <p class="news-body">事件为「Dynamic Weird Machine Programming」。Dynamic Weird Machine Programming Driving a live heap corruption exploit with a</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/dynamic-weird-machine-programming" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Google发布Agent新动态</h3>
+          <p class="news-body">事件为「A more helpful creative agent in Google Flow」。A more helpful creative agent in Google Flow With Standard and Deep Th</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Google研究Gemini新动态</h3>
+          <p class="news-body">事件为「How Gemini 4 is helping scientists accelerate their research」。How Gemini 4 is helping scientists accelerate their re</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-15</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>From Structural Distances to Metric Learning: A Conceptual Review of Architectural Floor Plan Retrieval Methods</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>Personalized Visual Representation Alignment for Generative Multimodal Recommendation</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>YuHeng: Benchmarking Implicit Multimodal Safety in Chinese High-Context Communication</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-15T19:36:59.397Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>
