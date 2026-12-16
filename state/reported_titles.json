@@ -1,27 +1,4 @@
 {
- "2026-12-01": {
-  "paper": [
-   "paper|nothing is harder than nothing until you write it down absence conventions state",
-   "paper|selfguard self supervised deviation modeling multi modal jailbreak detection",
-   "paper|category venue progressive category collaborative semantics aligned generative p",
-   "paper|scaffold3d sfm conditioned pointmap prediction multi view 3d reconstruction",
-   "paper|compute sovereignty capture multi agent threat model civilian control failure"
-  ],
-  "opensource": [
-   "opensource|agents source template building cloud agents",
-   "opensource|mongodb mcp server model context protocol server connect mongodb",
-   "opensource|ai infra init record my learning path ai infra especially",
-   "opensource|evener coding agent give it prompt it reads writes runs",
-   "opensource|nexus multi agent collaboration platform persistent"
-  ],
-  "enterprise": [
-   "enterprise|pure 13 million build modern market precious metals",
-   "enterprise|netomi unlocks agentic web enterprise",
-   "enterprise|people must remain control future",
-   "enterprise|how agents are reshaping software engineering",
-   "enterprise|we re out model training control search services history"
-  ]
- },
  "2026-12-02": {
   "paper": [
    "paper|d acr dialogue aware context retrieval long term conversational memory",
@@ -314,6 +291,29 @@
    "enterprise|dynamic weird machine programming",
    "enterprise|more helpful creative agent google flow",
    "enterprise|how gemini 4 is helping scientists accelerate their research"
+  ]
+ },
+ "2026-12-16": {
+  "paper": [
+   "paper|safeumm safety alignment unified multimodal models learned refinement utility aw",
+   "paper|theta foundation model neural networks",
+   "paper|anchoropt structured runtime optimization agent harnesses",
+   "paper|digital personas human biases measuring math related gender biases anxiety llms",
+   "paper|lossless is not benchmark score occurrence contract storage audit agent memory"
+  ],
+  "opensource": [
+   "opensource|ai dial chat default ui ai dial",
+   "opensource|selfgraph build query versioned knowledge graphs ai agents",
+   "opensource|rea reverse engineer anything reimagine everything",
+   "opensource|hermes agent agent that grows you",
+   "opensource|webui user friendly ai interface supports ollama openai api"
+  ],
+  "enterprise": [
+   "enterprise|how deutsche telekom turns conversation connection",
+   "enterprise|meta brings muse india after forcing instinct off whatsapp",
+   "enterprise|nvidia is challenge jev weight decision model",
+   "enterprise|kind cyberattack is targeting coding agents",
+   "enterprise|ai agents are running busywork problem"
   ]
  }
 }
