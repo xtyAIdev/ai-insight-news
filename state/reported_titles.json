@@ -1,27 +1,4 @@
 {
- "2026-12-02": {
-  "paper": [
-   "paper|d acr dialogue aware context retrieval long term conversational memory",
-   "paper|adaptive resource pricing multi agent path finding via space time resource compe",
-   "paper|counterstrike 25k large multi view gameplay dataset multi agent imitation learni",
-   "paper|freehand bitter lesson comes agent harnesses",
-   "paper|evaluating ended decision making llm environment"
-  ],
-  "opensource": [
-   "opensource|skills agent skills plugins nvidia products install",
-   "opensource|openbot self hostable alternative closed ai bots",
-   "opensource|第三方应用商店 运维监控 免费大模型 工具 1panel appstore 1panel api nas",
-   "opensource|rea reverse engineer anything agents app behavior",
-   "opensource|hermes agent agent that grows you"
-  ],
-  "enterprise": [
-   "enterprise|just months old israeli ai startup ora 75 million two funding rounds ctech",
-   "enterprise|demand frontier intelligence",
-   "enterprise|bringing dots more people chatgpt",
-   "enterprise|perplexity caught autonomous ai hacker trying steal tokens",
-   "enterprise|ai software factories still need human help says sonar ceo tariq shaukat"
-  ]
- },
  "2026-12-04": {
   "paper": [
    "paper|how selection shapes diversity llm ecosystems",
@@ -314,6 +291,29 @@
    "enterprise|nvidia is challenge jev weight decision model",
    "enterprise|kind cyberattack is targeting coding agents",
    "enterprise|ai agents are running busywork problem"
+  ]
+ },
+ "2026-12-17": {
+  "paper": [
+   "paper|prediction powered corpus mining coverage valid statistics scarce labels",
+   "paper|feature selection trajectory inference",
+   "paper|cari chain aware recursive induction towards coherent multi step visual reasonin",
+   "paper|beyond top k iterative retrieval refinement lets weak retriever identify product",
+   "paper|instantprotect zero shot facial privacy protection via identity anchored dual gu"
+  ],
+  "opensource": [
+   "opensource|moss low latency llm inference built retrieval",
+   "opensource|tair kvcache alibaba cloud s high performance kvcache system llm",
+   "opensource|internship tracker auto updated tech internships india 160 company",
+   "opensource|comfy webui recipe driven waas platform comfyui that turns",
+   "opensource|claude mem persistent context across sessions every agent"
+  ],
+  "enterprise": [
+   "enterprise|cyera cybersecurity startup focused agent safety 1b",
+   "enterprise|how brex is testing daybreak speed up security reviews",
+   "enterprise|advancing frontier cyber defense gemini titanium",
+   "enterprise|meta s muse can now make images videos so brace holiday ai slop",
+   "enterprise|muse arrives meta ai glasses us"
   ]
  }
 }
