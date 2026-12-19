@@ -1,27 +1,4 @@
 {
- "2026-12-04": {
-  "paper": [
-   "paper|how selection shapes diversity llm ecosystems",
-   "paper|grounded policy learning computer use agents",
-   "paper|unwrite deleting records linear attention memory without replay",
-   "paper|generative curriculum learning",
-   "paper|multi surface attack agent is only safe weakest surface"
-  ],
-  "opensource": [
-   "opensource|graphiti build real time knowledge graphs ai agents",
-   "opensource|openbot self hostable alternative closed ai bots",
-   "opensource|rea reverse engineer anything agents app behavior",
-   "opensource|firecrawl firecrawl is knowledge infrastructure make your",
-   "opensource|webui user friendly ai interface supports ollama openai api"
-  ],
-  "enterprise": [
-   "enterprise|完成 亿美元融资 估值达 亿美元 cognition 30 780",
-   "enterprise|how we measure alignment",
-   "enterprise|intuit openai build nightfalcon complex workflows",
-   "enterprise|mid conversation instructions gemini api",
-   "enterprise|ai news we november 2026"
-  ]
- },
  "2026-12-05": {
   "paper": [
    "paper|causal claim trust graph calibrating long horizon trust claim level failure prov",
@@ -337,6 +314,29 @@
    "enterprise|perfectted is making ai everyone s advantage",
    "enterprise|embeddinggemma biomedicine",
    "enterprise|meta s muse wants be voice your app"
+  ]
+ },
+ "2026-12-19": {
+  "paper": [
+   "paper|swelsp symbol indexed navigation efficient coding agents",
+   "paper|rtlstrategist task adaptive revisable workflow strategies multi agent rtl genera",
+   "paper|post hoc dimensionality reduction text embeddings",
+   "paper|self sparsifying representations joint embedding predictive architectures",
+   "paper|curse corpus do models reason beyond counting composition"
+  ],
+  "opensource": [
+   "opensource|backlog md backlog",
+   "opensource|guardrail don t just filter what ai agents say gate what they do",
+   "opensource|rea reverse engineer anything reimagine everything",
+   "opensource|hermes agent agent that grows you",
+   "opensource|autogpt autogpt gives you team ai experts research"
+  ],
+  "enterprise": [
+   "enterprise|saudi deeptech startup hazen ai series funding cairoscene",
+   "enterprise|staying loop measuring human oversight agent mediated ai research",
+   "enterprise|how we built intelligent ui chatgpt",
+   "enterprise|google s 2026 year review research breakthroughs agentic era",
+   "enterprise|thinking machines real time ai model limited preview"
   ]
  }
 }
