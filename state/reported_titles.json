@@ -1,27 +1,4 @@
 {
- "2026-12-06": {
-  "paper": [
-   "paper|cancellation is not reclamation cleanup ownership resource accounting software a",
-   "paper|plaideval prompt level axis controlled instruction dataset instruction following",
-   "paper|use limitations large language models historical scholarship",
-   "paper|what extra euler steps reveal about residual networks feature dynamics weight ti",
-   "paper|self reinforcing creativity diffusion generative models"
-  ],
-  "opensource": [
-   "opensource|驱动的多市场股票智能分析系统 多源行情 实时新闻 决策看板与自动推送 daily stock analysis llm",
-   "opensource|omlx llm inference server continuous batching ssd caching",
-   "opensource|uzu high performance inference engine ai models",
-   "opensource|accordion ai hackathon 2026 uc berkeley intelligent context",
-   "opensource|rea reverse engineer anything reimagine everything"
-  ],
-  "enterprise": [
-   "enterprise|joint statement openai anthropic recent advances cryptography",
-   "enterprise|biggest obstacle runaway ai is paying compute",
-   "enterprise|tencent apologizes drops limits employees use outside ai models trending weibo",
-   "enterprise|alibaba s qwen model runs tasks 0 55 roughly 6x cheaper than predecessor decoder",
-   "enterprise|alibaba weight qwen4 model defiant"
-  ]
- },
  "2026-12-07": {
   "paper": [
    "paper|archaeo ner greek dataset benchmark entity extraction archaeological texts",
@@ -334,6 +311,26 @@
   "enterprise": [
    "enterprise|ellipsis health 70m series b ai care manager sage wowtale",
    "enterprise|meta s muse glimmer 1 5 dethrones alibaba s qwen 4 most intelligent weight ai mo"
+  ]
+ },
+ "2026-12-21": {
+  "paper": [
+   "paper|mosaicrec diagnosing specification grounding construction recommendation agents",
+   "paper|whose motion is it learning motion source attribution vision language models",
+   "paper|psws learning predictive semantic world state multimodal understanding",
+   "paper|solo self supervised policy rl offline agent interactions",
+   "paper|larvae lightweight aligned residual variational autoencoders"
+  ],
+  "opensource": [
+   "opensource|awesome llm apps 100 ai agents agent skills rag apps free",
+   "opensource|code review fast efficient battle tested alibaba s scale",
+   "opensource|openai agents python lightweight powerful framework multi agent workflows",
+   "opensource|wodenbase high performance mysql compatible database htap",
+   "opensource|snowgate let gemini code one folder your computer"
+  ],
+  "enterprise": [
+   "enterprise|dalpha krw 47b series bringing total funding krw 60 3b unite ai",
+   "enterprise|us senate passes chip export controls"
   ]
  }
 }
