@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-22</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-22: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-22">
+<meta property="og:description" content="2026-12-22: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261222.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-22">
+<meta name="twitter:description" content="2026-12-22: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261222.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-22 ｜ report_20261222</div>
+<div class="sub" data-lang-title="zh">2026-12-22 ｜ report_20261222</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-22: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. xinchao-nian：心潮念（Xinchao·Nian）— 会惦记你的AI心智：心潮动态驱力引擎 + Ombre Brain</h3>
+          <p class="news-body">心潮念（Xinchao·Nian）— 会惦记你的AI心智：心潮动态驱力引擎 + Ombre Brain 记忆库深度融合，一键联合部署。非商业(含OB二改约束)。，⭐ 385</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">tianyupaipai-cmd</span> <span class="tag tag-star">⭐ 385</span> <span class="tag tag-gray">ai-companion / docker-compose / mcp / memory</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=385，forks=131，open_issues=6</div>
+          <div class="source">Source：<a href="https://github.com/tianyupaipai-cmd/xinchao-nian" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. rea：Reverse engineer anything, Reimagine everything</h3>
+          <p class="news-body">Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">morluto</span> <span class="tag tag-star">⭐ 507,045</span> <span class="tag tag-gray">agent-skills / ai / android / claude-code</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=507,045，forks=120956，open_issues=1179</div>
+          <div class="source">Source：<a href="https://github.com/morluto/rea" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. hermes-agent：The agent that grows with you</h3>
+          <p class="news-body">The agent that grows with you</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">NousResearch</span> <span class="tag tag-star">⭐ 275,296</span> <span class="tag tag-gray">ai / ai-agent / ai-agents / anthropic</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=275,296，周增长=+3889，forks=62977，open_issues=58253</div>
+          <div class="source">Source：<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. dify：Build Agentic workflows, RAG pipelines, with rich AI model</h3>
+          <p class="news-body">Build Agentic workflows, RAG pipelines, with rich AI model and tool support on one collaborative workspace. Deploy on cloud, VPC, or self-hosted, so teams move from prototype to production without rebuilding the stack.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">langgenius</span> <span class="tag tag-star">⭐ 163,504</span> <span class="tag tag-gray">agent / agentic-ai / agentic-framework / agentic-workflow</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=163,504，forks=25932，open_issues=1701</div>
+          <div class="source">Source：<a href="https://github.com/langgenius/dify" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. dsh-our-free-model：无需其它操作，安装即可免费使用kimi k3</h3>
+          <p class="news-body">无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择，⭐ 100,678</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">Ebony-Vinyl</span> <span class="tag tag-star">⭐ 100,678</span> <span class="tag tag-gray">ai-agents / ai-gateway / deepseek / deepseek-harness</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=100,678，forks=2941，open_issues=84</div>
+          <div class="source">Source：<a href="https://github.com/Ebony-Vinyl/dsh-our-free-model" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. Do RAG pipelines benefit from query-biased snippets?</h3>
+          <p class="news-body">Retrieval-augmented generation (RAG) inherits design choices shaped by decades of research into how humans search and consume results. Query-biased snippets are one such design choice: short extractive or abstractive surrogates that let a reader judge relevance without opening the full document. It is unclear whether this benefit transfers to the generator, a large language model (LLM), which can read the full document and yet, in standard RAG, cannot read beyond the snippet. On KILT-NQ and KILT-TriviaQA with three generator LLMs, we replace the top-5 retrieved Wikipedia pages with extractive (BM25, cross-encoder) and abstractive (LLM-generated) query-biased snippets, and compare answer accuracy and query-time latency against the original documents and against query-independent representations that can be pre-computed. No snippet method consistently improves answer accuracy over the original documents: extractive snippets cut query-time latency by over 75% but at substantially lower accuracy, while abstractive snippets match their accuracy, but producing the snippet at query time adds considerably more latency than it saves. Smaller snippet LLMs are faster only at a further loss of accuracy. Pre-computed query-independent representations such as LLM-generated summaries, by contrast, retain most of the original documents' accuracy at about a third of their latency. These findings suggest that, in standard RAG, query-biased snippets are an artefact of human-facing retrieval tha</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=3</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.33889v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems</h3>
+          <p class="news-body">Multi-agent systems (MAS) built on large language models (LLMs) are increasingly implemented with agentic frameworks. Their failures are hard to localize, and many raise no error at all. Prior studies classify agent framework bugs by root cause and symptom, but none uses the fix to locate where a bug originates in the agent's execution or tests how that origin relates to how the bug manifests. We study 303 fixed agent-specific bugs from six widely used agentic frameworks, each paired with its merged repair, and label each bug along three dimensions: root cause, lifecycle origin, and manifestation. Control- and data-logic faults in the orchestration code form the largest group of root causes. A second class is specific to multi-agent coordination: faulty handoffs and lost shared context. Most defects arise as the agent turns its plan into tool calls and executes the workflow. Where a defect originates is associated with how it manifests: defects at the model-tool boundary raise explicit errors, whereas defects in the agent's output pipeline fail silently. Silent failure is the most common manifestation, which makes detection a key reliability challenge. We release the labeled dataset.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-20</span> <span class="tag tag-gray">cs.SE</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.32710v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training</h3>
+          <p class="news-body">Multimodal deep search agents are increasingly post-trained on complex synthetic tasks designed to demand iterative retrieval and multi-step reasoning across visual and textual web evidence. Existing synthesis methods typically organize interconnected evidence into multi-step solution structures, deriving questions via structural constraints and solver-based filtering to promote task difficulty. However, evidence sufficient to construct an answerable query is not necessarily required to solve it: visually grounded facts may be recovered through text alone, intended premises can be bypassed, and intermediate answers may leak into the prompt. A task can therefore remain valid yet fail to supervise its intended capabilities--a mismatch we term the sufficiency-necessity gap. To bridge this gap, we introduce EvidenceWeave, a task synthesis framework that jointly addresses evidence access, premise dependence, and information exposure. By composing qualified atomic relations into multi-step dependencies while keeping intermediate answers implicit, EvidenceWeave ties evidence acquisition and intermediate reasoning to the information requested by the query. Extensive experiments show that our queries yield lower direct-answer recovery rates than the public queries evaluated, depend strongly on online visual access, and elicit visual evidence acquisition and use in correct teacher solutions. Fine-tuning Qwen3.5-27B on the resulting trajectories improves performance across five core ben</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=10</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.34262v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs</h3>
+          <p class="news-body">For enterprises to adopt Generative UI, generated interfaces must consistently adhere to their design systems. Yet large language models incur high inference costs, while pre-designing UIs for all user scenarios is impractical. To address this, we propose OGen, an end-to-end framework that structures design systems as ontologies and supports UI generation within registered design systems using on-device small language models. OGen formalizes a design system as a knowledge graph based on the Atomic Design vocabulary. Given model-extracted requirements, the ontology deterministically derives the composition skeleton, while the model fills content within a closed candidate space. OGen validates generated specifications against the component registry and uses explicit fallbacks for unsupported nodes. OGen also provides OGen Studio, a visual authoring environment for ontologies, together with a rendering runtime, allowing it to be integrated as an add-on without replacing the existing application stack. In the same-model automatic evaluation, OGen placed requested components more completely than a catalog-based baseline. In a separate blinded study comparing systems with different model configurations, participants preferred OGen in 52 of 80 comparisons and the baseline in 16, with 12 ties. These results indicate that ontology-based structuring improves compliant UI generation with small models, and that the resulting system is preferred by users.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ACL 2027 录用，作者数=2</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.34248v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches</h3>
+          <p class="news-body">Bidirectional diffusion language models repeatedly recompute key-value (KV) states for long prompts during generation, incurring substantial inference cost. Sparse attention and cache reuse reduce this cost; adapting models to these approximate states helps preserve generation quality. We propose REPRISE, which distills a frozen dense teacher into a student using sparse attention and reused caches. Selective replay exploits generation refreshes that overwrite historical generation KV, rebuilding only the cache computations required by selected predictions so later losses train prompt-cache construction. Inference combines sparse prompt attention with separate prompt and generation refresh schedules. We evaluate UltraLLaDA-8B on RULER and LongBench V1/V2. Under shared parallel decoding, REPRISE achieves 5.05$\times$ and 1.55$\times$ complete-generation speedups over Dual Cache on RULER 32K and LongBench V1 subsets, respectively, with an 8.59-point RULER score gain. In matched later-block tests with fixed trajectories and identical selected losses, selective replay matches the gradients of activation-checkpointed full-history reconstruction using only 8.7-17.6% of its update time and 22.4-46.6% of its peak GPU memory. REPRISE is available at https://anonymous.4open.science/r/REPRISE-1454/.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=10</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.34146v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. Earendil releases Pi Roam, an open source agentic operating system</h3>
+          <p class="news-body">Earendil, the makers of the coding harness Pi, has raised $25 million in seed funding and launched Pi Roam, an open source agentic operating system.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">字节跳动</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">Composite score 3.3事件数据：amount_wan=2500</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work</h3>
+          <p class="news-body">Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">月之暗面</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash" target="_blank" rel="noopener">Kimi Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Introducing OpenAI Voyager</h3>
+          <p class="news-body">Introducing OpenAI Voyager Resize the artwork. Use the arrow keys to move a square. Press Enter to select the next square. Everything you see in this video was made by GPT-Ada from a single prompt. We iterated on the prompt, but the entire video came from one run. “GPT-Ada through Voyager has demonstrated abilities on complex silicon design tasks that, for us, have not been possible with previous models. This inflection point in AI-driven design has arrived faster than anticipated, and we look f</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/voyager" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. GPT-Ada helps physicists make progress on decades-old problems</h3>
+          <p class="news-body">GPT‑Ada helps physicists make progress on decades-old problems Share Accelerating scientific discovery is one of the most promising ways AI could benefit humanity. In two new preprints, physicists describe how they used GPT‑Ada, the first model available through the OpenAI Voyager ⁠ program, to make progress on problems that physicists have pursued for decades. One paper builds on previous research by many physicists to synthesize the simplest model yet of an accelerating universe in M-theory, a</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/gpt-ada-physics" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. 70 of our most helpful tips and prompts of 2026</h3>
+          <p class="news-body">70 of our most helpful tips and prompts of 2026 Consider this a year's worth of tips all in one place. We spent 2026 sharing ways to get more out of our latest Gemini models, AI Mode in Search, Ask Maps, Gemini in Chrome, and more, and here are 70 of the most helpful. Read on to get help with whatever's on your plate, like prototyping a working web app, planning a trip on a budget, organizing dense research, and plenty of other day-to-day tasks. 2. Draft docs and search your inbox hands-free wit</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>Do RAG pipelines benefit from query-biased snippets?</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-22 共收录 15 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 5 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. xinchao-nian：心潮念（Xinchao·Nian）— 会惦记你的AI心智：心潮动态驱力引擎 + Ombre Brain</h3>
+          <p class="news-body">心潮念（Xinchao·Nian）— 会惦记你的AI心智：心潮动态驱力引擎 + Ombre Brain 记忆库深度融合，一键联合部署。非商业(含OB二改约束)。</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">tianyupaipai-cmd</span> <span class="tag tag-star">⭐ 385</span> <span class="tag tag-gray">ai-companion / docker-compose / mcp / memory</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=385，forks=131，open_issues=6</div>
+          <div class="source">来源：<a href="https://github.com/tianyupaipai-cmd/xinchao-nian" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. morluto发布RE</h3>
+          <p class="news-body">事件为「rea：Reverse engineer anything, Reimagine everything」。Reverse engineer anything, Reimagine everything. RE anything fr</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">morluto</span> <span class="tag tag-star">⭐ 507,045</span> <span class="tag tag-gray">agent-skills / ai / android / claude-code</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=507,045，forks=120956，open_issues=1179</div>
+          <div class="source">来源：<a href="https://github.com/morluto/rea" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. NousResearch发布Agent新动态</h3>
+          <p class="news-body">事件为「hermes-agent：The agent that grows with you」。The agent that grows with you</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">NousResearch</span> <span class="tag tag-star">⭐ 275,296</span> <span class="tag tag-gray">ai / ai-agent / ai-agents / anthropic</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=275,296，周增长=+3889，forks=62977，open_issues=58253</div>
+          <div class="source">来源：<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. langgenius发布RAG新动态</h3>
+          <p class="news-body">事件为「dify：Build Agentic workflows, RAG pipelines, with rich AI model」。Build Agentic workflows, RAG pipelines, with rich A</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">langgenius</span> <span class="tag tag-star">⭐ 163,504</span> <span class="tag tag-gray">agent / agentic-ai / agentic-framework / agentic-workflow</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=163,504，forks=25932，open_issues=1701</div>
+          <div class="source">来源：<a href="https://github.com/langgenius/dify" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. dsh-our-free-model：无需其它操作，安装即可免费使用kimi k3</h3>
+          <p class="news-body">无需其它操作，安装即可免费使用kimi k3.1pro，deepseek v4.1 flash等前沿模型，完全免费不限量，本地 AI 路由网关 + Agent 客户端接管：复用各家客户端登录态，一键为你设备本地的agent接入 170+ 家模型额度，统一 OpenAI / Anthropic / 接口，多账号路由、签到、余额与请求报表统一管理，长期记忆，智能决策模型选择，支持一键在你的设备上选择并部署开源本地对话/TTS/生图/视频模型，多种主流推理引擎自由选择</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">Ebony-Vinyl</span> <span class="tag tag-star">⭐ 100,678</span> <span class="tag tag-gray">ai-agents / ai-gateway / deepseek / deepseek-harness</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=100,678，forks=2941，open_issues=84</div>
+          <div class="source">来源：<a href="https://github.com/Ebony-Vinyl/dsh-our-free-model" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. Retrieval-augmented：大模型+RAG</h3>
+          <p class="news-body">事件为「Do RAG pipelines benefit from query-biased snippets?」。Retrieval-augmented generation (RAG) inherits design choices s</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=3</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.33889v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Agent-Specific：Agent+大模型</h3>
+          <p class="news-body">事件为「An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems」。Multi-agent systems (MAS) built on large languag</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-20</span> <span class="tag tag-gray">cs.SE</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.32710v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Sufficiency-Necessity：Agent+多模态</h3>
+          <p class="news-body">事件为「More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent P</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=10</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.34262v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Ontology-Grounded：大模型+推理</h3>
+          <p class="news-body">事件为「OGen: Ontology-Grounded Generative UI in Enterprise Design Systems via Knowledge Graphs」。For enterprises to adopt Ge</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ACL 2027 录用，作者数=2</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.34248v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Long-Context：大模型+推理</h3>
+          <p class="news-body">事件为「REPRISE: Efficient Long-Context Diffusion Inference via Distillation through Reused KV Caches」。Bidirectional diffusi</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=10</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.34146v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. 字节跳动发布Agent新动态</h3>
+          <p class="news-body">事件为「Earendil releases Pi Roam, an open source agentic operating system」。Earendil, the makers of the coding harness Pi, h</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">字节跳动</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">综合评分 3.3事件数据：amount_wan=2500</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. 月之暗面发布最新动态</h3>
+          <p class="news-body">事件为「Meet Kimi K3.2 Flash, Our First Flash Model for Everyday Work」。Meet Kimi K3.2 Flash, Our First Flash Model for Every</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">月之暗面</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://www.kimi.com/en/blog/kimi-k3-2-flash" target="_blank" rel="noopener">Kimi Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. OpenAI发布AI-driven</h3>
+          <p class="news-body">事件为「Introducing OpenAI Voyager」。Introducing OpenAI Voyager Resize the artwork. Use the arrow keys to move a squa</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/voyager" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. OpenAI发布M-theory</h3>
+          <p class="news-body">事件为「GPT-Ada helps physicists make progress on decades-old problems」。GPT‑Ada helps physicists make progress on decades-ol</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/gpt-ada-physics" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Google发布最新动态</h3>
+          <p class="news-body">事件为「70 of our most helpful tips and prompts of 2026」。70 of our most helpful tips and prompts of 2026 Consider this a yea</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>Do RAG pipelines benefit from query-biased snippets?</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>An Anatomy of Agent-Specific Bugs in LLM-Based Multi-Agent Systems</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>More Evidence to Build Than to Answer: The Sufficiency-Necessity Gap in Task Synthesis for Multimodal Search Agent Post-Training</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-22T06:49:16.932Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>

@@ -1,27 +1,4 @@
 {
- "2026-12-07": {
-  "paper": [
-   "paper|archaeo ner greek dataset benchmark entity extraction archaeological texts",
-   "paper|context aware generative imputation robust multimodal learning missing modality ",
-   "paper|chunkingvdr bridging page level token level visual document retrieval structured",
-   "paper|reranking misses bridge diagnosing multi hop rag failures grounded bridge rerank",
-   "paper|dar dub multi agent director actor reviewer framework scenario level emotionally"
-  ],
-  "opensource": [
-   "opensource|corvid lang programming language that checks your ai before it runs",
-   "opensource|hermes agent agent that grows you",
-   "opensource|n8n fair code workflow automation platform native ai",
-   "opensource|autogpt autogpt gives you team ai experts research",
-   "opensource|dify build agentic workflows rag pipelines rich ai model"
-  ],
-  "enterprise": [
-   "enterprise|china s tencent lift employee token quota external ai models after internal back",
-   "enterprise|qwen3 8 27b 27b model 1m context apache 2 0 shattered io",
-   "enterprise|tencent says weight hy4 hyprover solved 65 unsolved math problems all 416 traces",
-   "enterprise|qwen4 alibaba s free ai model runs locally 18 gb memory notebookcheck",
-   "enterprise|分享 采访视频 hugging face ceo cl ment delangue cbs face nation"
-  ]
- },
  "2026-12-08": {
   "paper": [
    "paper|measuring directed documentation structure normalized magnetic spectra",
@@ -331,6 +308,29 @@
   "enterprise": [
    "enterprise|dalpha krw 47b series bringing total funding krw 60 3b unite ai",
    "enterprise|us senate passes chip export controls"
+  ]
+ },
+ "2026-12-22": {
+  "paper": [
+   "paper|do rag pipelines benefit query biased snippets",
+   "paper|anatomy agent specific bugs llm based multi agent systems",
+   "paper|more evidence build than answer sufficiency necessity gap task synthesis multimo",
+   "paper|ogen ontology grounded generative ui enterprise design systems via knowledge gra",
+   "paper|reprise efficient long context diffusion inference via distillation through reus"
+  ],
+  "opensource": [
+   "opensource|心潮念 会惦记你的 心智 心潮动态驱力引擎 xinchao nian xinchao nian ai ombre brain",
+   "opensource|rea reverse engineer anything reimagine everything",
+   "opensource|hermes agent agent that grows you",
+   "opensource|dify build agentic workflows rag pipelines rich ai model",
+   "opensource|无需其它操作 安装即可免费使用 dsh our free model kimi k3"
+  ],
+  "enterprise": [
+   "enterprise|earendil pi roam source agentic operating system",
+   "enterprise|meet kimi k3 2 flash our flash model everyday work",
+   "enterprise|openai voyager",
+   "enterprise|gpt ada helps physicists make progress decades old problems",
+   "enterprise|70 our most helpful tips prompts 2026"
   ]
  }
 }
