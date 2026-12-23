@@ -1,27 +1,4 @@
 {
- "2026-12-08": {
-  "paper": [
-   "paper|measuring directed documentation structure normalized magnetic spectra",
-   "paper|optimizing llm personas two agent divergent association task",
-   "paper|ltv gpt generative framework any horizon customer lifetime value prediction",
-   "paper|decentralized planning coordination refinement via exploration temporary constra",
-   "paper|when majority vote hurts llm judge panels can trail single judge under frozen ev"
-  ],
-  "opensource": [
-   "opensource|octop smarter self hosted ai assistant multi user",
-   "opensource|一站式 小说 短剧桌面创作工作台 reveric agent native ai",
-   "opensource|lyceum lyceum 155 line system prompt every model",
-   "opensource|lobehub lobehub super agents your team",
-   "opensource|unsloth local ui run train llms diffusion models"
-  ],
-  "enterprise": [
-   "enterprise|与中国监管机构的非公开协议被指帮助中国 实验室追赶 nvidia ai",
-   "enterprise|join google kaggle s ai evaluation intensive",
-   "enterprise|instinct doordash team up agent led deliveries",
-   "enterprise|nvidia s secret deal beijing regulators helped chinese ai labs catch up",
-   "enterprise|cohere updates source transcription model nano version"
-  ]
- },
  "2026-12-09": {
   "paper": [
    "paper|w nlp coild indic mt 2026 lora tuned llms direct indic indic translation cost ro",
@@ -331,6 +308,28 @@
    "enterprise|openai voyager",
    "enterprise|gpt ada helps physicists make progress decades old problems",
    "enterprise|70 our most helpful tips prompts 2026"
+  ]
+ },
+ "2026-12-23": {
+  "paper": [
+   "paper|threshold based leader selection heterogeneous llm agent teams",
+   "paper|contextprov visual diagnosis context assembly provenance multi agent systems",
+   "paper|attunekv receiver aware kv cache handoff efficient multi agent inference",
+   "paper|winner effect llm multi agent systems",
+   "paper|is holm correction delve tracing ai influence research design iclr submissions"
+  ],
+  "opensource": [
+   "opensource|pydantic ai how python does ai",
+   "opensource|3fs high performance distributed system designed",
+   "opensource|ai knowledge graph ai powered knowledge graph generator",
+   "opensource|一款包含了 prompthub",
+   "opensource|kohakuterrarium kohakuterrarium is general purpose ai agent framework"
+  ],
+  "enterprise": [
+   "enterprise|ai startup petrichor 2 6 million record breaking western balkan pre seed round e",
+   "enterprise|chatgpt financial services gets smarter gpt 6 3 astra",
+   "enterprise|update openai s approach safety cases",
+   "enterprise|tencent workbuddy adds alibaba qwen ai office race shifts beyond models longbrid"
   ]
  }
 }

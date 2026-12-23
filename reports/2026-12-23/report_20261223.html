@@ -1,0 +1,436 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-23</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-23: 14 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 4  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-23">
+<meta property="og:description" content="2026-12-23: 14 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 4  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261223.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-23">
+<meta name="twitter:description" content="2026-12-23: 14 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 4  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261223.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-23 ｜ report_20261223</div>
+<div class="sub" data-lang-title="zh">2026-12-23 ｜ report_20261223</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-23: 14 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 4  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. pydantic-ai：How Python does AI</h3>
+          <p class="news-body">How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">pydantic</span> <span class="tag tag-star">⭐ 21,880</span> <span class="tag tag-gray">agent-framework / genai / harness / harness-engineering</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=21,880，forks=3569，open_issues=3108</div>
+          <div class="source">Source：<a href="https://github.com/pydantic/pydantic-ai" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. 3FS：A high-performance distributed file system designed to</h3>
+          <p class="news-body">A high-performance distributed file system designed to address the challenges of AI training and inference workloads.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">deepseek-ai</span> <span class="tag tag-star">⭐ 12,259</span> <span class="tag tag-gray">ai-infra / distributed-file-system / erasure-coding / kvcache</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=12,259，forks=1296，open_issues=237</div>
+          <div class="source">Source：<a href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. ai-knowledge-graph：AI Powered Knowledge Graph Generator</h3>
+          <p class="news-body">AI Powered Knowledge Graph Generator</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">robert-mcdermott</span> <span class="tag tag-star">⭐ 3,151</span> <span class="tag tag-gray">artificial-intelligence / knowledge-distillation / knowledge-graph / llm</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=3,151，forks=420，open_issues=8</div>
+          <div class="source">Source：<a href="https://github.com/robert-mcdermott/ai-knowledge-graph" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. PromptHub：一款包含了</h3>
+          <p class="news-body">一款包含了 Prompt管理，Skill管理，Agent管理的一站式AI工具箱，助你高效管理提示词，一键分发skills，一站式管理Agent资产，并实现云同步，备份，版本管理 | An all-in-one AI toolbox for prompt, agent, and skills management. Reuse prompts, distribute skills with one click, manage agent assets, and support cloud sync, backup, and version control</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">legeling</span> <span class="tag tag-star">⭐ 1,849</span> <span class="tag tag-gray">agent / ai / cli-tool / llm</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=1,849，forks=218，open_issues=8</div>
+          <div class="source">Source：<a href="https://github.com/legeling/PromptHub" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. KohakuTerrarium：KohakuTerrarium is a general-purpose AI agent framework and</h3>
+          <p class="news-body">KohakuTerrarium is a general-purpose AI agent framework and batteries-included app for building, running, and composing self-contained agents and multi-agent teams, with built-in tools, sub-agents, persistent sessions, TUI, and web UI.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">Kohaku-Lab</span> <span class="tag tag-star">⭐ 567</span> <span class="tag tag-gray">agent / agentic-framework / llm / Agent</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=567，forks=80，open_issues=4</div>
+          <div class="source">Source：<a href="https://github.com/Kohaku-Lab/KohakuTerrarium" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams</h3>
+          <p class="news-body">Recent studies suggest that leadership structures can improve coordination in teams of large language model (LLM) agents, but appointing the wrong leader can significantly degrade team performance. This raises a key organizational question: not only who should lead, but when the evidence is strong enough to justify appointing a leader at all. However, in many existing LLM-based frameworks, leader selection is driven by episode-local judgments or unstructured long-horizon memory, which can be brittle under prompt variability and growing interaction histories. We propose a framework for robust leader selection in heterogeneous LLM-agent teams operating over repeated episodes. After each episode, an LLM Evaluator summarizes every agent's leadership-related behavior into a Leadership Performance Index (LPI), which supports aggregation across episodes. A threshold-based appointment rule then commits to a leader only when the accumulated evidence is sufficiently strong. We provide theoretical guarantees that, under mild assumptions, our framework identifies the best agent with high probability and avoids costly appointments when no agent is a suitable leader. We evaluate the proposed framework in the Blocks World for Teams (BW4T) environment. The framework improves coordination efficiency and reduces task completion time compared with leaderless coordination and with ablations that remove cross-episode aggregation or thresholding, and it matches raw trajectory concatenation at subs</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.MA</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=3</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.37485v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems</h3>
+          <p class="news-body">Multi-agent systems (MASs) rely on harnesses to dynamically assemble agent contexts by managing when and how information becomes available to agents and evolves during execution. However, this process can omit necessary information or retain incorrect information, leading to task failures or unnecessary costs. Diagnosing these issues requires tracing related context information, which is challenging because evidence is scattered across agents and operations and evolves over time. We present ContextProv, a visual analytics system to help developers understand context assembly provenance and diagnose related issues. We first propose a Context Assembly Provenance Schema to support consistent diagnosis across MASs. Then, a pipeline reconstructs provenance from traces and screens for issues, while three coordinated views help developers explore context assembly and issues. A quantitative evaluation across seven traces, two case studies, and interviews with experienced MAS developers show that ContextProv helps developers effectively understand context assembly provenance and diagnose assembly issues.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.HC</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=9</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.37271v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference</h3>
+          <p class="news-body">Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses two receiver-side resource decisions: where to spend recomputation and which transferred entries to keep in memory. We present AttuneKV, the first KV handoff method to study how to efficiently bring both receiver time to first token (TTFT) and memory below dense prefill. AttuneKV forwards only the first receiver-side token after the message, before any recomputation. Its layerwise attention ranks message positions for recomputation, while the attention-output change induced by removing each entry ranks positions for retention. The same observation supports both decisions without forwarding the incoming message positions for selection or maintaining a persistent KV reference pool. At 12,288 incoming tokens, AttuneKV achieves a 2.92x TTFT speedup over dense prefill, 1.45x over RelayCaching, and 1.12x over CacheBlend. It also reduces KV-handoff memory by 2.0x relative to dense prefill, CacheBlend, and RelayCaching (0.75 vs. 1.50 GiB of message KV), and it avoids the persistent anchor pool of KVCOMM, which occupies about 24 GiB. On a long-message workload of about 10K input tokens, it re</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=5</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.37607v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. The Winner Effect in LLM Multi-Agent Systems</h3>
+          <p class="news-body">Winning begets winning: individuals with a history of victories are more likely to win again, in part because others defer to them. As large language models (LLMs) have become cheap and easy to call, multi-agent systems in which models consult one another have matured rapidly, and their final judgments depend on how each model weighs what it is told. If a model favors an answer because its source is presented as a winner rather than because the answer has merit, this bias can propagate and distort the system's judgment. We therefore ask whether LLMs exhibit a winner effect, and in which directions. We examine this effect along four dimensions. Subject models span families and capability levels, including open-weight models run offline and proprietary models accessed online. Questions span domains in which a model's own competence differs, and include both closed questions with a correct answer and open questions without one. The winner signal takes the form of a win-loss record, a ranking, or a history of previous answers. Finally, we vary the identity of the winner across other models, humans, and external information sources. For each model and question, we compare the model's choice distribution when it answers alone with its distribution after receiving the signal, isolating the shift the signal causes. We find that winner signals shift the answers models choose, and we characterize how this influence differs across the four dimensions. These findings reveal when multi-ag</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.MA</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=Findings 录用，作者数=3</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.36104v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Is Holm Correction the New &quot;Delve&quot;? Tracing AI Influence on Research Design in ICLR Submissions</h3>
+          <p class="news-body">LLMs now assist with every stage of AI research, from ideation and implementation to literature search and writing, and fully automated AI scientists seem within reach. But to what extent do LLMs already shape the choices of human researchers? We extract the research idea (problem, method, and evaluation) of all 100K papers submitted to ICLR from 2017 to 2027 and track how the toolkit researchers use to solve technical challenges evolves over time. Surprisingly, decades-old statistical techniques such as Holm correction spiked in 2027 as sharply as recent breakthroughs like agent harnesses. Unlike 99% of spiking tools in past years, however, 30% of tools in 2027 cannot be traced to a recent paper that popularized them, suggesting that LLMs recommended them. We find that the 28 tools that don't originate from recent work are a core contribution in 10% of the papers that use them. Our findings suggest that LLMs already heavily influence evaluation practices and are beginning to shape the design of new methods.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：作者数=5</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.37726v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round - EU-Startups</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWFiZjdKM1I3cEFQU0Z6V1NjNDdpdlhseHhwRHAyTHZQR3Q2cURwX21XSHV1NF9NcTFSZDQ3cGhzSDYtTVdTRHJ5ZUNoeUowZEdwaGdkVHEwbE9zbVJNR1lEcGJ5clFPTVptZjg4NHdXV0RTOWw5SzJnTFRNOWV3WVluMEFPWEVqTTRiTEtPNHZlLVRVc3dNazF2bnI3Qjg0WHVmSlc5UHdxYmZfQnl4RjkzbEZEN2N</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">AI 企业</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">Composite score 1.8, authenticity 1.5, quality verified</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWFiZjdKM1I3cEFQU0Z6V1NjNDdpdlhseHhwRHAyTHZQR3Q2cURwX21XSHV1NF9NcTFSZDQ3cGhzSDYtTVdTRHJ5ZUNoeUowZEdwaGdkVHEwbE9zbVJNR1lEcGJ5clFPTVptZjg4NHdXV0RTOWw5SzJnTFRNOWV3WVluMEFPWEVqTTRiTEtPNHZlLVRVc3dNazF2bnI3Qjg0WHVmSlc5UHdxYmZfQnl4RjkzbEZEN2NWc0traDBNWGZMbEpXU0VrS05SY05SLUF6cDFZ?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra</h3>
+          <p class="news-body">The new ChatGPT for Financial Services gets smarter with GPT‑6.3 Astra Stronger financial reasoning and judgment, improved financial search, and new tools help financial professionals evaluate more opportunities in greater depth. Share Stronger financial reasoning with GPT-6.3 Astra Stronger financial reasoning with GPT-6.3 Astra Internal investment banking eval Improved financial search New in ChatGPT for Financial Services Find companies that meet your investment criteria Prepare for client co</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. An update on OpenAI’s approach to safety cases</h3>
+          <p class="news-body">An update on OpenAI’s approach to safety cases Share Safety cases as part of everyday research workloads Safety cases as part of everyday research workloads Pausing experiments with large teams of agents Sharing a redacted safety case for our frontier reinforcement learning training run Future work Conclusion and recommendations Since the Hugging Face incident , we have started requiring safety cases for novel research workloads. Safety cases help us build confidence that our alignment, monitori</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Tencent WorkBuddy Adds Alibaba Qwen: AI Office Race Shifts Beyond Models - Longbridge</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CXzZxV0lyNXk5NjRVM2d0cXdXd1JIX2J5YVlGdlZWbmlPYnlQLU1yTU5ldy1hM2xlUzZQdUxRV3lmNjV2czlvYkxzNmN4NElIYk04?oc=5&quot; target=&quot;_blank&quot;&amp;gt;Tencent WorkBuddy Adds Alibaba Qwen: AI Office Race Shifts Beyond Models&amp;lt;/a&amp;gt;&amp;amp;nbsp;&amp;amp;nbsp;&amp;lt;fon</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">阿里巴巴</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 1.8, authenticity 1.5, quality verified</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CXzZxV0lyNXk5NjRVM2d0cXdXd1JIX2J5YVlGdlZWbmlPYnlQLU1yTU5ldy1hM2xlUzZQdUxRV3lmNjV2czlvYkxzNmN4NElIYk04?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-23 共收录 14 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 4 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. pydantic发布最新动态</h3>
+          <p class="news-body">事件为「pydantic-ai：How Python does AI」。How Python does AI. Agents, realtime voice, image generation, embeddings. Every</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">pydantic</span> <span class="tag tag-star">⭐ 21,880</span> <span class="tag tag-gray">agent-framework / genai / harness / harness-engineering</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=21,880，forks=3569，open_issues=3108</div>
+          <div class="source">来源：<a href="https://github.com/pydantic/pydantic-ai" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. deepseek-ai发布最新动态</h3>
+          <p class="news-body">事件为「3FS：A high-performance distributed file system designed to」。A high-performance distributed file system designed to a</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">deepseek-ai</span> <span class="tag tag-star">⭐ 12,259</span> <span class="tag tag-gray">ai-infra / distributed-file-system / erasure-coding / kvcache</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=12,259，forks=1296，open_issues=237</div>
+          <div class="source">来源：<a href="https://github.com/deepseek-ai/3FS" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. robert-mcdermott发布边缘部署新动态</h3>
+          <p class="news-body">事件为「ai-knowledge-graph：AI Powered Knowledge Graph Generator」。AI Powered Knowledge Graph Generator</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">robert-mcdermott</span> <span class="tag tag-star">⭐ 3,151</span> <span class="tag tag-gray">artificial-intelligence / knowledge-distillation / knowledge-graph / llm</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=3,151，forks=420，open_issues=8</div>
+          <div class="source">来源：<a href="https://github.com/robert-mcdermott/ai-knowledge-graph" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. PromptHub：一款包含了</h3>
+          <p class="news-body">一款包含了 Prompt管理，Skill管理，Agent管理的一站式AI工具箱，助你高效管理提示词，一键分发skills，一站式管理Agent资产，并实现云同步，备份，版本管理 | An all-in-one AI toolbox for prompt, agent, and skills management. Reuse prompts, distribute skills with one click, manage agent assets, and support cloud sync, backup, and version control</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">legeling</span> <span class="tag tag-star">⭐ 1,849</span> <span class="tag tag-gray">agent / ai / cli-tool / llm</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=1,849，forks=218，open_issues=8</div>
+          <div class="source">来源：<a href="https://github.com/legeling/PromptHub" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Kohaku-Lab发布Agent新动态</h3>
+          <p class="news-body">事件为「KohakuTerrarium：KohakuTerrarium is a general-purpose AI agent framework and」。KohakuTerrarium is a general-purpose AI</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">Kohaku-Lab</span> <span class="tag tag-star">⭐ 567</span> <span class="tag tag-gray">agent / agentic-framework / llm / Agent</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=567，forks=80，open_issues=4</div>
+          <div class="source">来源：<a href="https://github.com/Kohaku-Lab/KohakuTerrarium" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. Threshold-Based：Agent+大模型</h3>
+          <p class="news-body">事件为「Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams」。Recent studies suggest that leadership structures</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.MA</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=3</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.37485v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems</h3>
+          <p class="news-body">事件为「ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems」。Multi-agent systems (MASs) rely</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.HC</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=9</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.37271v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Receiver-Aware：Agent+大模型</h3>
+          <p class="news-body">事件为「AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference」。Multi-agent large language model (LLM</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=5</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.37607v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Multi-Agent：Agent+大模型</h3>
+          <p class="news-body">事件为「The Winner Effect in LLM Multi-Agent Systems」。Winning begets winning: individuals with a history of victories are mo</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.MA</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=Findings 录用，作者数=3</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.36104v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. ICLR：Agent+大模型</h3>
+          <p class="news-body">事件为「Is Holm Correction the New &quot;Delve&quot;? Tracing AI Influence on Research Design in ICLR Submissions」。LLMs now assist wit</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：作者数=5</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.37726v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. AI 企业融资新动态</h3>
+          <p class="news-body">事件为「AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round - EU-Startups」。&amp;lt;a href=</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">AI 企业</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">综合评分 1.8，真实性 1.5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMi0wFBVV95cUxQaWFiZjdKM1I3cEFQU0Z6V1NjNDdpdlhseHhwRHAyTHZQR3Q2cURwX21XSHV1NF9NcTFSZDQ3cGhzSDYtTVdTRHJ5ZUNoeUowZEdwaGdkVHEwbE9zbVJNR1lEcGJ5clFPTVptZjg4NHdXV0RTOWw5SzJnTFRNOWV3WVluMEFPWEVqTTRiTEtPNHZlLVRVc3dNazF2bnI3Qjg0WHVmSlc5UHdxYmZfQnl4RjkzbEZEN2NWc0traDBNWGZMbEpXU0VrS05SY05SLUF6cDFZ?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. OpenAI发布GPT新动态</h3>
+          <p class="news-body">事件为「The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra」。The new ChatGPT for Financial Services gets</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/chatgpt-financial-services-updates" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. OpenAI更新安全新动态</h3>
+          <p class="news-body">事件为「An update on OpenAI’s approach to safety cases」。An update on OpenAI’s approach to safety cases Share Safety cases as</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/openai-safety-cases-update" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. 阿里巴巴发布Qwen新动态</h3>
+          <p class="news-body">事件为「Tencent WorkBuddy Adds Alibaba Qwen: AI Office Race Shifts Beyond Models - Longbridge」。&amp;lt;a href=&quot;https://news.goog</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-21</span> <span class="tag">阿里巴巴</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 1.8，真实性 1.5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMiU0FVX3lxTE5CXzZxV0lyNXk5NjRVM2d0cXdXd1JIX2J5YVlGdlZWbmlPYnlQLU1yTU5ldy1hM2xlUzZQdUxRV3lmNjV2czlvYkxzNmN4NElIYk04?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>Threshold-Based Leader Selection in Heterogeneous LLM Agent Teams</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>ContextProv: Visual Diagnosis of Context Assembly Provenance in Multi-agent Systems</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-23T06:12:00.520Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>
