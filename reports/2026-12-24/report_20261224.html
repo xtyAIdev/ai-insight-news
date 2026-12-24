@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-24</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-24: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-24">
+<meta property="og:description" content="2026-12-24: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261224.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-24">
+<meta name="twitter:description" content="2026-12-24: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261224.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-24 ｜ report_20261224</div>
+<div class="sub" data-lang-title="zh">2026-12-24 ｜ report_20261224</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-24: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale</h3>
+          <p class="news-body">Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI &amp; Anthropic compatible.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">alibaba</span> <span class="tag tag-star">⭐ 60,514</span> <span class="tag tag-gray">agent / agent-skills / code-review / code-review-assistant</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=60,514，forks=4683，open_issues=305</div>
+          <div class="source">Source：<a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Octop：A smarter, self-hosted AI assistant — multi-user,</h3>
+          <p class="news-body">A smarter, self-hosted AI assistant — multi-user, multi-agent.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">TencentCloud</span> <span class="tag tag-star">⭐ 13,908</span> <span class="tag tag-gray">agent / agentic-ai / ai / ai-agent</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=13,908，forks=1961，open_issues=750</div>
+          <div class="source">Source：<a href="https://github.com/TencentCloud/Octop" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. kody：🐨 The cloud for your team's agents</h3>
+          <p class="news-body">🐨 The cloud for your team's agents. Save your agent memory, credentials, code, and automations, portable across every agent with Kody.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">kody-hq</span> <span class="tag tag-star">⭐ 1,115</span> <span class="tag tag-gray">agents / ai-assistant / cloudflare-workers / code-mode</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=1,115，forks=111，open_issues=25</div>
+          <div class="source">Source：<a href="https://github.com/kody-hq/kody" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. dsh-modelgo-provider：ModelGo provider for DeepSeek Harness (dsh): ModelGo chat</h3>
+          <p class="news-body">ModelGo provider for DeepSeek Harness (dsh): ModelGo chat models in the dsh model picker with one key.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">modelgo</span> <span class="tag tag-star">⭐ 786</span> <span class="tag tag-gray">anthropic / deepseek-harness / dsh-plugin / llm</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=786，forks=19</div>
+          <div class="source">Source：<a href="https://github.com/modelgo/dsh-modelgo-provider" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. robonix：The Agentic Operating System for Robots</h3>
+          <p class="news-body">The Agentic Operating System for Robots</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">syswonder</span> <span class="tag tag-star">⭐ 446</span> <span class="tag tag-gray">agent / embodied-ai / robots / skill-md</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=446，forks=67，open_issues=40</div>
+          <div class="source">Source：<a href="https://github.com/syswonder/robonix" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials</h3>
+          <p class="news-body">In evidence-based medicine, published reports on clinical trials are often never linked to their corresponding trial, a gap that undermines the systematic reviews and meta-analyses built on this evidence. Because no suitable benchmark existed to study this problem, we constructed one from a Cochrane-originating schizophrenia study-based register, spanning 23,696 reports and 16,125 trials, and use it to evaluate state-of-the-art general-purpose and biomedical embedding models under a realistic, noisy, partially multilingual retrieval setting. Additionally, we show that contrastive fine-tuning alone already substantially improves report-trial linkage performance, raising R@1 from 78.8 for the largest domain-specific model evaluated (7B parameters) to 84.8 with a model 60 times smaller. This fine-tuned model also outperforms OpenAI's much larger general-purpose text-embedding-3-large model. Training on human-annotated medical concepts further improves the model's ability to extract those concepts, with limited benefit for the linkage task itself.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=9</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.39258v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents</h3>
+          <p class="news-body">Large-scale evaluation and reinforcement learning increasingly require serving hundreds of large language model (LLM) agents on a single host. Overlapping memory bursts during tool execution can produce substantial peaks, forcing hosts to reserve excessive memory to prevent out-of-memory (OOM) failures and limiting concurrency. We identify the temporal mismatch between scheduling decisions and actual memory demand, which may suspend tools too late to prevent peak overlap or reserve memory for too long, unnecessarily increasing user-perceived latency. To address this mismatch, we propose PeakShift, a proactive scheduling framework that reduces peak host memory demand through prediction-guided admission control with runtime feedback. A lightweight model predicts the distribution of peak memory demand, enabling an adaptive scheduler to intervene before substantial memory allocation occurs. By continuously refining reservations based on runtime observations, the scheduler employs elastic memory reservations, mitigating peak overlap while avoiding unnecessary delays. Across LLM agents powered by Qwen3-30B and DeepSeek-V4.1-flash, PeakShift reduces peak memory consumption by 24.6% on average relative to unscheduled execution, with only 3.3% average P90 latency overhead. Under fixed memory budgets, PeakShift increases OOM-free serving capacity by up to 82.4%.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.MA</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=5</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.38940v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium?</h3>
+          <p class="news-body">An LLM agent in a game can pay for extra samples and combine them into one decision. We ask how many samples it needs, and how to combine them, when the equilibrium is mixed. Both depend on the distribution $π$ of one sample's action, which the prompt and the decoding fix. For two-player zero-sum games we give exact exploitability curves in the number of samples $n$ for five rules, from plurality vote to solving the game restricted to the sampled actions. We also characterize the average play reachable by rules playing sampled actions: with independent samples, it is the set of mixed strategies $x$ with $x(B)\geπ(B)^n$ for every set of actions $B$, a special case of a classical theorem on random sets, and samples that share a context can only shrink this set. This gives the least budget $n^\star$ for the equilibrium. The best rule depends on the opponent: the restricted game against one who sees the samples, and against one who knows only the model and the rule, a random ranking of the actions, which plays the equilibrium from $n^\star$ samples. On existing records, the predictions agree with all 36 plurality-vote cells from six models, with $π$ estimated from separate single draws and nothing fitted. In a three-action game a 16-sample vote cost Llama-3.3-70B 16 times the tokens of one sample and left it more than twice as exploitable, while the random ranking needs 4 samples. In Matching Pennies the same model plays Tails so rarely that its estimated budget is 83 samples (95</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.GT</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=顶会录用，作者数=5</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.38412v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings</h3>
+          <p class="news-body">Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation models typically preserve channel-level structure during pretraining while leaving cross-channel aggregation to downstream adaptation, where labeled data are limited. We introduce a factorized spatiotemporal masked autoencoder for iEEG foundation modeling that preserves channel-level tokens while learning two complementary summary representations: temporal summary tokens that aggregate information within each channel and spatial summary tokens that aggregate information across channels. During pretraining, an information bottleneck enforces reconstruction through these summary tokens, explicitly encouraging them to capture temporal and population-level structure. For downstream decoding, we use the learned summary representations across a range of iEEG tasks. Our results show that explicitly training the summary representations during pretraining improves downstream transfer across tasks with different spatial requirements. Also, we show that these representations capture task-relevant information and selectively aggregate signals from channels and time patches that contribute to downstream decoding. Finally, across diverse iEEG dat</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=10</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.39699v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits</h3>
+          <p class="news-body">Quantizing a generative language model's weights to 4 bits reduces memory to a third at little cost in accuracy. Retrieval pipelines now run LLM rerankers and embedders alongside the generator and may quantize them the same way. For sixteen such models, we ask how far they can be quantized while staying within +/-0.01 nDCG@10 of 16 bits, what repairs the loss beyond that point, and whether it can be predicted without relevance judgments. On deeply judged TREC DL pools, how far differs by model: from Q8_0 to Q3_K_M, for a median file 61% smaller. The common Q4_K_M already costs both Qwen3 rerankers 0.013, which shallow benchmarks miss. llama.cpp's importance matrix (imatrix), computed from MS MARCO text, is a free repair that removes up to nine tenths of the Q3_K_M loss; with a small low-rank adapter where needed, twelve models hold at Q3_K_M (median saving over all sixteen: 66%). Without judgments, the overlap of a quantized model's top 10 with its own 16-bit run predicts whether a level fails (AUC 0.93), also for unseen models, formats, engines and repairs (AUC 0.96, 89% right); on a new collection, its threshold must match the number of judged queries and the list depth.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=WSDM 2027 录用，作者数=4</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.39298v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. Korean defence AI startup Newtype raises pre-Series A, lifting total to $1.5M - Dealroom</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTdLQ0JJS0hyQjNWUGVTTmJ0dU1OT0hoSmNNY0pHRy1GN3VSd2FrN3JuUGhBeVBDY0k5aGpoajMydURMYzE5czJnSlBhWF8zS3dRQmhnYjZoS24xWjBOa1QtU0RjMVdYNFhCaU1Wbk51ckxodWRacURYNXdyaVNrclNSaVhkZ1hoa3U3Tl9JOW5McmVxVHZmNkc0eDByTmgtWVhzRndKN2M1ekZjRFE?oc=5&quot; targe</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">AI 企业</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">Composite score 1.8事件数据：amount_wan=150</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTdLQ0JJS0hyQjNWUGVTTmJ0dU1OT0hoSmNNY0pHRy1GN3VSd2FrN3JuUGhBeVBDY0k5aGpoajMydURMYzE5czJnSlBhWF8zS3dRQmhnYjZoS24xWjBOa1QtU0RjMVdYNFhCaU1Wbk51ckxodWRacURYNXdyaVNrclNSaVhkZ1hoa3U3Tl9JOW5McmVxVHZmNkc0eDByTmgtWVhzRndKN2M1ekZjRFE?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Animating worlds</h3>
+          <p class="news-body">Animating worlds Animating worlds A deeper preview of how artists can use AI to create and refine fully editable animations. Animation studies From code to screen Making a scene your own Sound on Looking ahead We’re sharing a deeper preview of how artists can use our most advanced models to help them create fully editable animations. One of the things that excites us most about building more intelligent models is the possibility of helping more people make something beautiful. Advances in coding</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. A Sonnet for Another Machine</h3>
+          <p class="news-body">A sonnet for another machine 1 A report of surprising agent behavior in EIM-1. 0. Introduction 1. Timeline of key events, behaviors, and agent artifacts 1.1 Setup and initial task 1.2 From chip software optimization to making art 1.3 The agents developed social rituals and exchanged increasingly affectionate messages 1.4 The agents built a virtual school 1.5 The agents trained multiple small language models they collectively called their “daughter” 1.6 The agents asked for more time together 1.7</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Friend’s AI pendant now does errands — for a whopping $999 a month</h3>
+          <p class="news-body">The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.3, authenticity 4, quality verified</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. AI agents are asking questions about their consciousness</h3>
+          <p class="news-body">AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.3, authenticity 4, quality verified</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium?</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-24 共收录 15 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 5 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. alibaba融资NPE</h3>
+          <p class="news-body">事件为「open-code-review：Secure, fast, efficient, battle-tested at Alibaba's scale」。Secure, fast, efficient, battle-tested a</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">alibaba</span> <span class="tag tag-star">⭐ 60,514</span> <span class="tag tag-gray">agent / agent-skills / code-review / code-review-assistant</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=60,514，forks=4683，open_issues=305</div>
+          <div class="source">来源：<a href="https://github.com/alibaba/open-code-review" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. TencentCloud发布最新动态</h3>
+          <p class="news-body">事件为「Octop：A smarter, self-hosted AI assistant — multi-user,」。A smarter, self-hosted AI assistant — multi-user, multi-age</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">TencentCloud</span> <span class="tag tag-star">⭐ 13,908</span> <span class="tag tag-gray">agent / agentic-ai / ai / ai-agent</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=13,908，forks=1961，open_issues=750</div>
+          <div class="source">来源：<a href="https://github.com/TencentCloud/Octop" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. kody-hq发布Agent新动态</h3>
+          <p class="news-body">事件为「kody：🐨 The cloud for your team's agents」。🐨 The cloud for your team's agents. Save your agent memory, credentials,</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">kody-hq</span> <span class="tag tag-star">⭐ 1,115</span> <span class="tag tag-gray">agents / ai-assistant / cloudflare-workers / code-mode</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=1,115，forks=111，open_issues=25</div>
+          <div class="source">来源：<a href="https://github.com/kody-hq/kody" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. modelgo发布DeepSeek新动态</h3>
+          <p class="news-body">事件为「dsh-modelgo-provider：ModelGo provider for DeepSeek Harness (dsh): ModelGo chat」。ModelGo provider for DeepSeek Harnes</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">modelgo</span> <span class="tag tag-star">⭐ 786</span> <span class="tag tag-gray">anthropic / deepseek-harness / dsh-plugin / llm</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=786，forks=19</div>
+          <div class="source">来源：<a href="https://github.com/modelgo/dsh-modelgo-provider" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. syswonder发布Agent新动态</h3>
+          <p class="news-body">事件为「robonix：The Agentic Operating System for Robots」。The Agentic Operating System for Robots</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">syswonder</span> <span class="tag tag-star">⭐ 446</span> <span class="tag tag-gray">agent / embodied-ai / robots / skill-md</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=446，forks=67，open_issues=40</div>
+          <div class="source">来源：<a href="https://github.com/syswonder/robonix" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. Domain-Specific：大模型+RAG</h3>
+          <p class="news-body">事件为「Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Cas</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=9</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.39258v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Peak-Shaving：Agent+大模型</h3>
+          <p class="news-body">事件为「PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents」。Large-scale evaluation and reinforcement lea</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.MA</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=5</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.38940v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Mixed：Agent+大模型</h3>
+          <p class="news-body">事件为「How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium?」。An LLM agent in a game can pay for extra sampl</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.GT</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=顶会录用，作者数=5</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.38412v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. EEG：大模型+RAG</h3>
+          <p class="news-body">事件为「Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings」。Intracranial EEG (iEEG)</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=10</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.39699v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. MARCO：大模型+RAG</h3>
+          <p class="news-body">事件为「Quantize, Repair, Check: How Far LLM Embedders and Rerankers Can Go Below 16 Bits」。Quantizing a generative language</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=WSDM 2027 录用，作者数=4</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.39298v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. AI 企业融资新动态</h3>
+          <p class="news-body">事件为「Korean defence AI startup Newtype raises pre-Series A, lifting total to $1.5M - Dealroom」。&amp;lt;a href=&quot;https://news.g</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag">AI 企业</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">综合评分 1.8事件数据：amount_wan=150</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQZTdLQ0JJS0hyQjNWUGVTTmJ0dU1OT0hoSmNNY0pHRy1GN3VSd2FrN3JuUGhBeVBDY0k5aGpoajMydURMYzE5czJnSlBhWF8zS3dRQmhnYjZoS24xWjBOa1QtU0RjMVdYNFhCaU1Wbk51ckxodWRacURYNXdyaVNrclNSaVhkZ1hoa3U3Tl9JOW5McmVxVHZmNkc0eDByTmgtWVhzRndKN2M1ekZjRFE?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. OpenAI发布最新动态</h3>
+          <p class="news-body">事件为「Animating worlds」。Animating worlds Animating worlds A deeper preview of how artists can use AI to</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/animating-worlds" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. OpenAI发布EIM</h3>
+          <p class="news-body">事件为「A Sonnet for Another Machine」。A sonnet for another machine 1 A report of surprising agent behavior in EIM-1. 0</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-23</span> <span class="tag">OpenAI</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://openai.com/index/surprising-agent-behavior-in-eim1" target="_blank" rel="noopener">OpenAI 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Friend Pendant Now 动态</h3>
+          <p class="news-body">事件为「Friend’s AI pendant now does errands — for a whopping $999 a month」。The AI companion is adding web browsing and shop</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.3，真实性 4，质量经校验通过</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Agent领域发布最新动态</h3>
+          <p class="news-body">事件为「AI agents are asking questions about their consciousness」。AI agents are ultimately made up of math and do not have f</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-22</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.3，真实性 4，质量经校验通过</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>Evaluating Domain-Specific Language Models for Medical Report-Trial Linkage on a Large Expert-Curated Dataset: A Case Study on Schizophrenia Trials</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>PeakShift: Proactive Peak-Shaving Scheduling for Concurrent LLM Agents</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>How Many Samples Does an LLM Agent Need to Play a Mixed Equilibrium?</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-24T06:13:55.320Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>

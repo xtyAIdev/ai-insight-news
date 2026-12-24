@@ -1,27 +1,4 @@
 {
- "2026-12-09": {
-  "paper": [
-   "paper|w nlp coild indic mt 2026 lora tuned llms direct indic indic translation cost ro",
-   "paper|high resolution terrain mapping global elevation products using geospatial found",
-   "paper|measuring how ai agents persuade negotiate outcome grounded process evaluation s",
-   "paper|controlling robot behavior inference time weights based sae steering vision lang",
-   "paper|gram rr generative rationale alignment multi intent retrieval ranking e commerce"
-  ],
-  "opensource": [
-   "opensource|tensorrt llm tensorrt llm provides users easy use python api",
-   "opensource|catboost fast scalable high performance gradient boosting",
-   "opensource|warp python framework gpu accelerated simulation",
-   "opensource|gpustack gpu cluster manager high performance ai model serving",
-   "opensource|hyperqwen serve large qwen models fast gpus you actually own"
-  ],
-  "enterprise": [
-   "enterprise|concept 18m teach ai agents how be good coworkers",
-   "enterprise|scaling coordinated response critical vulnerabilities",
-   "enterprise|perplexity builds ai search codex daybreak",
-   "enterprise|create edit images search nano banana 3 our best image model yet",
-   "enterprise|see what worked 2026 before you plan 2027 ask advisor google analytics"
-  ]
- },
  "2026-12-10": {
   "paper": [
    "paper|adaptive multi agent framework decentralized bounding box fusion object detectio",
@@ -330,6 +307,29 @@
    "enterprise|chatgpt financial services gets smarter gpt 6 3 astra",
    "enterprise|update openai s approach safety cases",
    "enterprise|tencent workbuddy adds alibaba qwen ai office race shifts beyond models longbrid"
+  ]
+ },
+ "2026-12-24": {
+  "paper": [
+   "paper|evaluating domain specific language models medical report trial linkage large ex",
+   "paper|peakshift proactive peak shaving scheduling concurrent llm agents",
+   "paper|how many samples does llm agent need play mixed equilibrium",
+   "paper|compact spatiotemporal representations via summary tokens human intracranial rec",
+   "paper|quantize repair check how far llm embedders rerankers can go below 16 bits"
+  ],
+  "opensource": [
+   "opensource|code review fast efficient battle tested alibaba s scale",
+   "opensource|octop smarter self hosted ai assistant multi user",
+   "opensource|kody cloud your team s agents",
+   "opensource|dsh modelgo provider modelgo provider deepseek harness dsh modelgo chat",
+   "opensource|robonix agentic operating system robots"
+  ],
+  "enterprise": [
+   "enterprise|korean defence ai startup newtype pre series lifting total 1 5m dealroom",
+   "enterprise|animating worlds",
+   "enterprise|sonnet another machine",
+   "enterprise|friend s ai pendant now does errands whopping 999 month",
+   "enterprise|ai agents are asking questions about their consciousness"
   ]
  }
 }
