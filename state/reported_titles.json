@@ -1,27 +1,4 @@
 {
- "2026-12-10": {
-  "paper": [
-   "paper|adaptive multi agent framework decentralized bounding box fusion object detectio",
-   "paper|rethinking calibration vision language model weight pruning source selection str",
-   "paper|alex adaptive legal rag via complexity aware routing coherence driven evidence o",
-   "paper|trajectories skills temporal skill reuse efficient exploration cooperative marl",
-   "paper|let s fail step step better contrastive distillation reliable worse teachers"
-  ],
-  "opensource": [
-   "opensource|openbot self hostable alternative closed ai bots",
-   "opensource|astrai lightweight transformer training inference framework",
-   "opensource|rea reverse engineer anything reimagine everything",
-   "opensource|hermes agent agent that grows you",
-   "opensource|n8n fair code workflow automation platform native ai"
-  ],
-  "enterprise": [
-   "enterprise|英伟达延迟提交 风险因素增至 10 q 11",
-   "enterprise|honoring human rights defenders",
-   "enterprise|openai moonshot partner earlier interventions help prevent violence related harm",
-   "enterprise|try your google ai ultra plan eligible coding agents",
-   "enterprise|ai safety can t wait we need bold action now protect public"
-  ]
- },
  "2026-12-11": {
   "paper": [
    "paper|atlas agentic asr tuning research labor scaling",
@@ -330,6 +307,28 @@
    "enterprise|sonnet another machine",
    "enterprise|friend s ai pendant now does errands whopping 999 month",
    "enterprise|ai agents are asking questions about their consciousness"
+  ]
+ },
+ "2026-12-25": {
+  "paper": [
+   "paper|patch conditioned regression recovery partial success coding agents",
+   "paper|san style adaptive zero shot coordination via dynamic partner inference",
+   "paper|mo gepa pareto aware multi objective search reflective text evolution",
+   "paper|event rehead event aware head retrieval memory augmented streaming video underst",
+   "paper|rsibench can ai agents improve their own harnesses"
+  ],
+  "opensource": [
+   "opensource|mempalace best benchmarked source ai memory system",
+   "opensource|wegent plan build deliver source self hostable",
+   "opensource|kohakuterrarium kohakuterrarium is general purpose ai agent framework",
+   "opensource|selfgraph build query versioned context graphs ai agents",
+   "opensource|awesome ai curated list ai models tools learning resources"
+  ],
+  "enterprise": [
+   "enterprise|these 5 charts show how ai dominated venture funding exits 2026 crunchbase news",
+   "enterprise|dutch court bans sale meta pervert glasses citing public privacy risks",
+   "enterprise|tencent source hy4 1 flash ai model testingcatalog ai news",
+   "enterprise|china s qwen based 4b ai model can play games without generating text will run 8"
   ]
  }
 }
