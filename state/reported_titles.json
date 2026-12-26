@@ -1,27 +1,4 @@
 {
- "2026-12-11": {
-  "paper": [
-   "paper|atlas agentic asr tuning research labor scaling",
-   "paper|what gets lost handoff query awareness information reuse across questions",
-   "paper|intervened partial replay multi turn agent trajectory repair",
-   "paper|weighted copula veto robust efficient layer pruning large language models",
-   "paper|policy self distillation automatisation when why thinking collapses reasoning mo"
-  ],
-  "opensource": [
-   "opensource|code review fast efficient battle tested alibaba s scale",
-   "opensource|moss low latency llm inference built retrieval",
-   "opensource|fastembed fast accurate lightweight python library make state",
-   "opensource|software agent sdk clean modular sdk building ai agents openhands",
-   "opensource|eta eta is self contained 0 vendor multi agent all one"
-  ],
-  "enterprise": [
-   "enterprise|investing san francisco",
-   "enterprise|updates synthid detector",
-   "enterprise|search live adds visual responses your voice conversations",
-   "enterprise|meta adds paid plan edits more storage higher ai limits",
-   "enterprise|ai agent instinct out own app ahead whatsapp removal"
-  ]
- },
  "2026-12-12": {
   "paper": [
    "paper|finding reading right evidence choquet fusion question gated evidence spotlighti",
@@ -329,6 +306,26 @@
    "enterprise|dutch court bans sale meta pervert glasses citing public privacy risks",
    "enterprise|tencent source hy4 1 flash ai model testingcatalog ai news",
    "enterprise|china s qwen based 4b ai model can play games without generating text will run 8"
+  ]
+ },
+ "2026-12-26": {
+  "paper": [
+   "paper|looped weight space programming llm written transformers long algorithmic reason",
+   "paper|memory last place stored records coding agents bounded net loss",
+   "paper|cross carrier composition attacks novel attack surface pluggable llm agent harne",
+   "paper|demencare caregiver centric metrics pilot evaluation informal dementia caregiver",
+   "paper|cadflow evaluating multimodal agents productivity tasks via professional cad wor"
+  ],
+  "opensource": [
+   "opensource|awesome llm apps 100 ai agents agent skills rag apps free",
+   "opensource|awesome llm rag awesome llm rag curated list advanced retrieval",
+   "opensource|rea reverse engineer anything reimagine everything",
+   "opensource|hermes agent agent that grows you",
+   "opensource|dify build agentic workflows rag pipelines rich ai model"
+  ],
+  "enterprise": [
+   "enterprise|ai startup petrichor 2 6 mn pre seed funding beinsure",
+   "enterprise|china s tencent alibaba bytedance ai office subsidy war spending over 1 billion "
   ]
  }
 }
