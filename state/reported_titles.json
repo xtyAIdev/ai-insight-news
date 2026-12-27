@@ -1,27 +1,4 @@
 {
- "2026-12-12": {
-  "paper": [
-   "paper|finding reading right evidence choquet fusion question gated evidence spotlighti",
-   "paper|benchmark gains end turn detection only partly transfer seven training sources t",
-   "paper|assay testing harness edits where agent fails",
-   "paper|reliable ai powered kaplan meier estimator",
-   "paper|learning without looking spherical prototype routing chebyshev adaptation domain"
-  ],
-  "opensource": [
-   "opensource|驱动的多市场股票智能分析系统 多源行情 实时新闻 决策看板与自动推送 daily stock analysis llm",
-   "opensource|pi zaya research assistant local academic library",
-   "opensource|paperclip source app everyone uses manage agents work",
-   "opensource|archify turn any idea plan codebase interactive",
-   "opensource|ragflow ragflow is agent native database retrieval augmented"
-  ],
-  "enterprise": [
-   "enterprise|week s 10 biggest funding rounds ai space defense tech lead lineup crunchbase ne",
-   "enterprise|gpt 6 3 astra",
-   "enterprise|how mozilla used gpt 6 cyber find 146 firefox bugs",
-   "enterprise|zoox co founder s newest project is shape shifting delivery robot",
-   "enterprise|here is jensen huang s plan stop nvidia chip diversion"
-  ]
- },
  "2026-12-13": {
   "paper": [
    "paper|learning acoustic scene decomposition",
@@ -326,6 +303,27 @@
   "enterprise": [
    "enterprise|ai startup petrichor 2 6 mn pre seed funding beinsure",
    "enterprise|china s tencent alibaba bytedance ai office subsidy war spending over 1 billion "
+  ]
+ },
+ "2026-12-27": {
+  "paper": [
+   "paper|improved analysis stein variational gradient descent",
+   "paper|cdlm solver continuous diffusion language models can generate one thousand token",
+   "paper|numericbridge mitigating numerical discrepancies existing gpu npu stacks scale",
+   "paper|when can disconnected agent act budgeted policy leases safe abstention under sta",
+   "paper|worldshop training free scene editing interactive world models"
+  ],
+  "opensource": [
+   "opensource|agent foundation a13n build run manage ai agents scale your",
+   "opensource|evener coding agent give it prompt it reads writes runs",
+   "opensource|ollama get up running inkling kimi glm minimax",
+   "opensource|claude mem persistent context across sessions every agent",
+   "opensource|lobehub lobehub super agents your team"
+  ],
+  "enterprise": [
+   "enterprise|plaud ai note taking device maker 73m series 1b valuation",
+   "enterprise|researchers strip 97 neurons alibaba s qwen model find reasoning core still inta",
+   "enterprise|tencent gives developers office ai model same usage prices superpower daily"
   ]
  }
 }
