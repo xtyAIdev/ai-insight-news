@@ -1,26 +1,4 @@
 {
- "2026-12-13": {
-  "paper": [
-   "paper|learning acoustic scene decomposition",
-   "paper|mi mmsearch multi image vision centric benchmark multimodal agentic search",
-   "paper|agentic video motion editing point tracks",
-   "paper|mini frontier lab can agents automate ai research train language models scratch",
-   "paper|physhow grounding procedural knowledge physical experience"
-  ],
-  "opensource": [
-   "opensource|openbot self hostable alternative closed ai bots",
-   "opensource|browserskill let ai agents use your real logged browser without",
-   "opensource|ai infra init record my learning path ai infra especially",
-   "opensource|hermes agent agent that grows you",
-   "opensource|dify build agentic workflows rag pipelines rich ai model"
-  ],
-  "enterprise": [
-   "enterprise|月几乎全部季度目标未达成 仍瞄准 上半年 openai 11 2027 ipo",
-   "enterprise|bytedance seedance 2 5 ai video model techjuice",
-   "enterprise|alibaba s qwen team qwen svg ai model that generates images animation text sound",
-   "enterprise|qwen svg alibaba s ai model images animation sound karlobag eu"
-  ]
- },
  "2026-12-14": {
   "paper": [
    "paper|beyond compliance norm internalisation multi agent systems",
@@ -324,6 +302,26 @@
    "enterprise|plaud ai note taking device maker 73m series 1b valuation",
    "enterprise|researchers strip 97 neurons alibaba s qwen model find reasoning core still inta",
    "enterprise|tencent gives developers office ai model same usage prices superpower daily"
+  ]
+ },
+ "2026-12-28": {
+  "paper": [
+   "paper|wam beats vla most tasks controlled comparison",
+   "paper|rua r1 scaling reinforcement learning across heterogeneous simulators robot use ",
+   "paper|ramulus multi agent system sustained research idea closure",
+   "paper|finite groups have no nontrivial periodic automorphism towers",
+   "paper|clarification timing under fixed search budget"
+  ],
+  "opensource": [
+   "opensource|awesome llm apps 100 ai agents agent skills rag apps free",
+   "opensource|pydantic ai how python does ai",
+   "opensource|evalscope streamlined customizable framework efficient",
+   "opensource|rea reverse engineer anything reimagine everything",
+   "opensource|hermes agent agent that grows you"
+  ],
+  "enterprise": [
+   "enterprise|trump warns republicans that chip export bill would make attack taiwan inevitabl",
+   "enterprise|tencent cloud ai gateway combining model mcp agent gateways pandaily"
   ]
  }
 }

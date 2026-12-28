@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-28</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-28: 12 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 2  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-28">
+<meta property="og:description" content="2026-12-28: 12 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 2  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261228.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-28">
+<meta name="twitter:description" content="2026-12-28: 12 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 2  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261228.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-28 ｜ report_20261228</div>
+<div class="sub" data-lang-title="zh">2026-12-28 ｜ report_20261228</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-28: 12 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 2  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. awesome-llm-apps：100+ AI Agents, Agent Skills and RAG Apps - Free and Open</h3>
+          <p class="news-body">100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">Shubhamsaboo</span> <span class="tag tag-star">⭐ 149,695</span> <span class="tag tag-gray">agents / llms / python / rag</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=149,695，周增长=+972，forks=22125，open_issues=4</div>
+          <div class="source">Source：<a href="https://github.com/Shubhamsaboo/awesome-llm-apps" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. pydantic-ai：How Python does AI</h3>
+          <p class="news-body">How Python does AI. Agents, realtime voice, image generation, embeddings. Every model, every interface, typed end to end.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">pydantic</span> <span class="tag tag-star">⭐ 21,982</span> <span class="tag tag-gray">agent-framework / genai / harness / harness-engineering</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=21,982，周增长=+102，forks=3625，open_issues=3221</div>
+          <div class="source">Source：<a href="https://github.com/pydantic/pydantic-ai" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. evalscope：A streamlined and customizable framework for efficient</h3>
+          <p class="news-body">A streamlined and customizable framework for efficient large model (LLM, VLM, AIGC) evaluation and performance benchmarking.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">modelscope</span> <span class="tag tag-star">⭐ 3,870</span> <span class="tag tag-gray">evaluation / llm / performance / rag</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=3,870，forks=729，open_issues=81</div>
+          <div class="source">Source：<a href="https://github.com/modelscope/evalscope" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. rea：Reverse engineer anything, Reimagine everything</h3>
+          <p class="news-body">Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries. Discord: https://discord.gg/reatools</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">morluto</span> <span class="tag tag-star">⭐ 513,069</span> <span class="tag tag-gray">agent-skills / ai / android / blood</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=513,069，周增长=+6024，forks=121682，open_issues=1057</div>
+          <div class="source">Source：<a href="https://github.com/morluto/rea" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. hermes-agent：The agent that grows with you</h3>
+          <p class="news-body">The agent that grows with you</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">NousResearch</span> <span class="tag tag-star">⭐ 276,748</span> <span class="tag tag-gray">ai / ai-agent / ai-agents / anthropic</span></div>
+          <div class="pick-reason">Composite score 3.6社区数据：stars=276,748，forks=63616，open_issues=59190</div>
+          <div class="source">Source：<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. WAM Beats VLA on Most Tasks in a Controlled Comparison</h3>
+          <p class="news-body">Comparisons between vision-language-action models (VLAs) and world action models (WAMs) usually conflate differences in pretrained backbones, action experts, and training data. We present a controlled comparison built on two pretrained backbones of comparable scale: Qwen3-VL-8B, and Wan2.2-TI2V-5B with its frozen 5.7B UMT5-XXL text encoder. We pair each backbone with an independently trained 638M-parameter flow-matching action expert of identical design, and train the resulting policies, Q-VLA and W-WAM, on the same robot demonstrations and training schedules. Following Fast-WAM, W-WAM predicts future frames only during training, so both policies generate actions directly from the current observation at inference. W-WAM beats Q-VLA on most tasks: it wins 62 of 114 tasks across LIBERO, RoboTwin, and RoboCasa, with 20 ties, and achieves higher overall success on all three benchmarks. Under perturbations, it wins 29 of 40 tasks on LIBERO-Plus and 32 of 40 on LIBERO-Pro, and its lead in overall success grows from 1.05 percentage points on LIBERO to 6.43 and 9.08, respectively. Across four real-world tasks, W-WAM completes 78% of standard trials versus 72% for Q-VLA, and 40% versus 26.67% with distractors. The gap also widens with more data: on RoboCasa, doubling the demonstrations while halving the epochs raises W-WAM success from 60.25% to 64.92%, while Q-VLA declines from 57.25% to 51.50%. The advantage comes from video supervision: it raises success by 10.65-16.00 points acros</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">cs.RO</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：作者数=9</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.41454v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</h3>
+          <p class="news-body">Recent advances in robot-use agents (RUAs) show that vision-language models can learn manipulation via online reinforcement learning (RL) without costly teacher demonstrations. Yet scaling tasks within a single simulator still shares one physical model; training across simulators introduces variations in appearance, dynamics, and embodiment that complicate exploration and training, but can improve generalization. We introduce RUA-R1, a generalist RUA trained from Qwen3.8-27B via online RL alone across 13,890 scenarios spanning seven simulators, five physics engines, and ten robot embodiments. To support learning at this scale, RUA-Harness enables cross-embodiment exploration through 3D geometric perception, action chunking, and a shared coordinate frame; RUA-Infra balances asynchronous rollouts despite a 20x episode-duration skew; and DAGPO (Decoupled Asynchronous Group Policy Optimization) pairs asynchronous optimization with a progressive frontier curriculum. Our central finding is that simulator diversity changes how physical generalization scales with experience. At a fixed update budget, training on more simulators improves sample efficiency and transfer. As interaction scales, uniform training in fixed domains plateaus, whereas pairing broader simulator and task coverage with frontier sampling sustains gains across unseen perturbations, simulators, and embodiments. Across LIBERO, LIBERO-PRO, RoboLab-120, and RoboTwin 2.0, RUA-R1 reaches 80.0% average success (+60.1 perc</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">cs.RO</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：作者数=10</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.41437v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</h3>
+          <p class="news-body">Hard research problems are solved over the long term. A question is posed, partial results accumulate over years, and the line of research ends only when the question is closed. Agents built on large language models can now prove research-level theorems, but one agent covers only a short part of such a line: its judgment degrades over a long session, and its work ends with the session. Here we present Ramulus, a multi-agent system for sustained research. Ramulus keeps each line of research in a tree of claims that an ordinary program maintains, so the research continues from one agent to the next and from one campaign to the next. Ramulus determined the worst-case stretch factor of planar Delaunay triangulations, a problem that had been open for nearly four decades. The best known bounds were 1.5932 from below and 1.5949 from above. Ramulus proved in two different ways that the value is exactly 1.5934986... The first proof took two campaigns: one found a candidate for the exact value, together with constructions that approach it from below, and the next started from its claims and proved the value. The second proof works directly on the triangulations, without the chains of disks through which the best bounds had been proved since 2011. We have checked both proofs, and their numerical steps are verified with interval arithmetic. Ramulus also starts lines of research. From one paragraph that describes a topic, it poses research questions and assesses the impact, novelty and fe</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：作者数=3</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.41435v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Finite Groups have no Nontrivial Periodic Automorphism Towers</h3>
+          <p class="news-body">We show that, up to isomorphism, the automorphism tower $\mathrm{Aut}^n(G)$ of a finite group $G$ cannot be periodic unless it is constant. This answers a question of Simon Thomas in the negative. In other words, if the $n$-fold iterated automorphism group $\mathrm{Aut}^n(G)$ is isomorphic to $G$ for some $n\ge 1$, then already $\mathrm{Aut}(G)\cong G$. The core of the proof is a pair of inequalities for finite $p$-groups that may be of separate interest. First, the elementary abelian rank never drops: $a(P)\le a(\mathrm{Aut}\,P)$ for every finite nonabelian $p$-group $P$. Second, when $\mathrm{Aut}\,P$ is a $p$-group and the rank does not grow, a natural measure of how far $P$ is from having a normal elementary abelian subgroup of largest order strictly decreases, unless it is already zero. In a periodic tower both quantities are constant, and what remains is a short analysis of $p$-groups with a normal elementary abelian subgroup of largest order. The argument was found by a system of AI agents, which also produced a complete formal proof of the theorem in Lean; an appendix describes how.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">math.GR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：作者数=1</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.41408v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Clarification Timing under a Fixed Search Budget</h3>
+          <p class="news-body">Top-leading solutions for deep search let an agent issue many searches on behalf of a user and return a grounded answer, and increasingly let it ask a clarifying question when a request admits several readings. The agent must then decide when to ask: before the first search, or after a round of exploration, on the presumption that what it finds will make the question better informed. Whether this presumption holds matters, because searches and user turns are both metered, and exploration draws on the same budget that later has to find the evidence for the reading the user holds. However, a search queries the corpus and not the user. When the agent and the user share a prior over readings, search results show which readings have retrievable evidence and say nothing about which one the user means. In end-to-end evaluations the moment of asking changes together with the model, the question and the number of searches, so its effect stays confounded. To solve this problem, we present Onset, a controlled protocol that moves one yes/no clarifying question along a fixed search budget and holds everything else constant, using real ambiguous questions, a static corpus of real web-search snippets, a preset oracle answerer and exact evaluation over the hidden intent. On 792 test questions with four searches, asking first raises success from 0.283 to 0.446, and asking after three searches gives up 0.016 of this gain, all of it through lost evidence. With a free question and a uniform prio</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：作者数=2</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.41080v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</h3>
+          <p class="news-body">A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.&quot;</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-27</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.3, authenticity 4, quality verified</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Tencent Cloud Releases AI Gateway Combining Model, MCP and Agent Gateways - Pandaily</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMifkFVX3lxTE1GNS1uVmxJY3NzZTl3LVlUVmhoMURNSFBxV3lZS1NYTzRxdGx1c215RW1GWmF0LW0wTVNxQXlCYXY3ODViWGdNWGVWeHBraHEtYlY2dE81MTdRTVU4UWQ2NjR3YlZ6WGRtMTY0U0N4MER2bEtiRWd3ODVucFNQUQ?oc=5&quot; target=&quot;_blank&quot;&amp;gt;Tencent Cloud Releases AI Gateway Combining Model,</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-27</span> <span class="tag">腾讯</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 1.8, authenticity 1.5, quality verified</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1GNS1uVmxJY3NzZTl3LVlUVmhoMURNSFBxV3lZS1NYTzRxdGx1c215RW1GWmF0LW0wTVNxQXlCYXY3ODViWGdNWGVWeHBraHEtYlY2dE81MTdRTVU4UWQ2NjR3YlZ6WGRtMTY0U0N4MER2bEtiRWd3ODVucFNQUQ?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>WAM Beats VLA on Most Tasks in a Controlled Comparison</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-28 共收录 12 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 2 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. Shubhamsaboo发布大模型新动态</h3>
+          <p class="news-body">事件为「awesome-llm-apps：100+ AI Agents, Agent Skills and RAG Apps - Free and Open」。100+ AI Agents, Agent Skills and RAG App</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">Shubhamsaboo</span> <span class="tag tag-star">⭐ 149,695</span> <span class="tag tag-gray">agents / llms / python / rag</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=149,695，周增长=+972，forks=22125，open_issues=4</div>
+          <div class="source">来源：<a href="https://github.com/Shubhamsaboo/awesome-llm-apps" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. pydantic发布最新动态</h3>
+          <p class="news-body">事件为「pydantic-ai：How Python does AI」。How Python does AI. Agents, realtime voice, image generation, embeddings. Every</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">pydantic</span> <span class="tag tag-star">⭐ 21,982</span> <span class="tag tag-gray">agent-framework / genai / harness / harness-engineering</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=21,982，周增长=+102，forks=3625，open_issues=3221</div>
+          <div class="source">来源：<a href="https://github.com/pydantic/pydantic-ai" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. modelscope发布AIGC</h3>
+          <p class="news-body">事件为「evalscope：A streamlined and customizable framework for efficient」。A streamlined and customizable framework for effic</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">modelscope</span> <span class="tag tag-star">⭐ 3,870</span> <span class="tag tag-gray">evaluation / llm / performance / rag</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=3,870，forks=729，open_issues=81</div>
+          <div class="source">来源：<a href="https://github.com/modelscope/evalscope" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. morluto发布RE</h3>
+          <p class="news-body">事件为「rea：Reverse engineer anything, Reimagine everything」。Reverse engineer anything, Reimagine everything. RE anything fr</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">morluto</span> <span class="tag tag-star">⭐ 513,069</span> <span class="tag tag-gray">agent-skills / ai / android / blood</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=513,069，周增长=+6024，forks=121682，open_issues=1057</div>
+          <div class="source">来源：<a href="https://github.com/morluto/rea" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. NousResearch发布Agent新动态</h3>
+          <p class="news-body">事件为「hermes-agent：The agent that grows with you」。The agent that grows with you</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-28</span> <span class="tag">NousResearch</span> <span class="tag tag-star">⭐ 276,748</span> <span class="tag tag-gray">ai / ai-agent / ai-agents / anthropic</span></div>
+          <div class="pick-reason">综合评分 3.6社区数据：stars=276,748，forks=63616，open_issues=59190</div>
+          <div class="source">来源：<a href="https://github.com/NousResearch/hermes-agent" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. WAM：多模态+推理</h3>
+          <p class="news-body">事件为「WAM Beats VLA on Most Tasks in a Controlled Comparison」。Comparisons between vision-language-action models (VLAs) and</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">cs.RO</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：作者数=9</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.41454v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Robot-Use：Agent+大模型</h3>
+          <p class="news-body">事件为「RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents」。Recent advances in robo</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">cs.RO</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：作者数=10</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.41437v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Multi-Agent：Agent+大模型</h3>
+          <p class="news-body">事件为「Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure」。Hard research problems are solved</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：作者数=3</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.41435v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Finite Groups have no Nontrivial Periodic Automorphism Towers</h3>
+          <p class="news-body">事件为「Finite Groups have no Nontrivial Periodic Automorphism Towers」。We show that, up to isomorphism, the automorphism tow</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">math.GR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：作者数=1</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.41408v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Top-leading：Agent+搜索学习</h3>
+          <p class="news-body">事件为「Clarification Timing under a Fixed Search Budget」。Top-leading solutions for deep search let an agent issue many sear</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-24</span> <span class="tag tag-gray">cs.IR</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：作者数=2</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.41080v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’</h3>
+          <p class="news-body">事件为「Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’」。A message sent on behalf of</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-27</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.3，真实性 4，质量经校验通过</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/" target="_blank" rel="noopener">TechCrunch AI</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. 腾讯发布Agent新动态</h3>
+          <p class="news-body">事件为「Tencent Cloud Releases AI Gateway Combining Model, MCP and Agent Gateways - Pandaily」。&amp;lt;a href=&quot;https://news.googl</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-27</span> <span class="tag">腾讯</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 1.8，真实性 1.5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE1GNS1uVmxJY3NzZTl3LVlUVmhoMURNSFBxV3lZS1NYTzRxdGx1c215RW1GWmF0LW0wTVNxQXlCYXY3ODViWGdNWGVWeHBraHEtYlY2dE81MTdRTVU4UWQ2NjR3YlZ6WGRtMTY0U0N4MER2bEtiRWd3ODVucFNQUQ?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>WAM Beats VLA on Most Tasks in a Controlled Comparison</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>Ramulus: A Multi-Agent System for Sustained Research, from First Idea to Closure</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-28T06:45:23.302Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>
