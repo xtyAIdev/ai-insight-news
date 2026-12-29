@@ -1,23 +1,4 @@
 {
- "2026-12-14": {
-  "paper": [
-   "paper|beyond compliance norm internalisation multi agent systems",
-   "paper|harnesskg evolving hypergraph memory llm context engineering",
-   "paper|worldtriage typed evidence repair multimodal world models",
-   "paper|coordinating rl agents through scalable inference time search",
-   "paper|when debaters are self interested free riders emerge multi agent debate"
-  ],
-  "opensource": [
-   "opensource|code review fast efficient battle tested alibaba s scale",
-   "opensource|octop smarter self hosted ai assistant multi user",
-   "opensource|agent foundation a13n build run manage ai agents scale your",
-   "opensource|面向大厂 研发岗位求职的 教程网站 涵盖技术路线与面试八股文 zero2agent agent agent",
-   "opensource|internship tracker auto updated tech internships india 160 company"
-  ],
-  "enterprise": [
-   "enterprise|runlayer 90m series b give enterprises control over ai agents wowtale"
-  ]
- },
  "2026-12-15": {
   "paper": [
    "paper|structural distances metric learning conceptual review architectural floor plan ",
@@ -322,6 +303,28 @@
   "enterprise": [
    "enterprise|trump warns republicans that chip export bill would make attack taiwan inevitabl",
    "enterprise|tencent cloud ai gateway combining model mcp agent gateways pandaily"
+  ]
+ },
+ "2026-12-29": {
+  "paper": [
+   "paper|athenatts bench evaluation framework complex linguistic challenges modern greek",
+   "paper|d 2 guide completion aware agent relative guidance cooperative multi robot searc",
+   "paper|whole body safety multiagent manipulation via reciprocal barrier allocation grap",
+   "paper|suppression relocation safe anchored relocation llm unlearning",
+   "paper|where does video go tracing steering visual evidence flow hallucination mitigati"
+  ],
+  "opensource": [
+   "opensource|openai agents python lightweight powerful framework multi agent workflows",
+   "opensource|omlx llm inference server continuous batching ssd caching",
+   "opensource|moss low latency llm inference built retrieval",
+   "opensource|selfgraph build query versioned context graphs ai agents",
+   "opensource|rbg workload deploying llm inference services"
+  ],
+  "enterprise": [
+   "enterprise|moritz ai startups face 2027 funding squeeze shattered io",
+   "enterprise|tencent hunyuan hypa letting coding agents control robots through five interface",
+   "enterprise|minicpm o 5 vs qwen3 8 omni flash two api omni models orcarouter",
+   "enterprise|tencent hunyuan flash tier model hy4 flash 224b total parameters 12b activated p"
   ]
  }
 }
