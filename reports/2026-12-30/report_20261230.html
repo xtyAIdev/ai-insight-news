@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- P4-2 双 title 修复：HTML 规范只允许一个 <title>，原双 title 第二个被浏览器忽略 -->
+<title>AI Industry Market Intelligence Daily 2026-12-30</title>
+<!-- P4-1 OG/SEO 元数据：社交分享卡片 + 搜索引擎收录 -->
+<meta name="description" content="2026-12-30: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strateg">
+<meta property="og:type" content="article">
+<meta property="og:title" content="AI Industry Market Intelligence Daily 2026-12-30">
+<meta property="og:description" content="2026-12-30: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<meta property="og:url" content="./report_20261230.html">
+<meta property="og:locale" content="en_US">
+<meta property="og:locale:alternate" content="zh_CN">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="AI Industry Market Intelligence Daily 2026-12-30">
+<meta name="twitter:description" content="2026-12-30: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.">
+<link rel="canonical" href="./report_20261230.html">
+<style>
+:root { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; --serif:"Songti SC","Noto Serif SC","Source Han Serif SC",Georgia,serif; }
+* { box-sizing:border-box; margin:0; padding:0; }
+body { font-family:-apple-system,'Segoe UI','PingFang SC','Microsoft YaHei',sans-serif; background:var(--bg); color:var(--text); line-height:1.75; -webkit-font-smoothing:antialiased; font-size:15px; }
+.wrap { max-width:900px; margin:0 auto; padding:40px 24px 70px; position:relative; }
+header { text-align:center; padding:26px 0 20px; border-bottom:1px solid var(--border); margin-bottom:30px; position:relative; }
+header h1 { font-family:var(--serif); font-size:27px; letter-spacing:0.5px; }
+header .sub { color:var(--muted); font-size:13px; margin-top:6px; }
+/* 语言切换按钮：右上角 */
+.lang-switch { position:absolute; top:24px; right:44px; display:inline-flex; border:1px solid var(--accent-border); border-radius:999px; overflow:hidden; background:var(--card); }
+.lang-switch button { border:none; background:transparent; padding:5px 16px; font-size:13px; font-weight:600; color:var(--muted); cursor:pointer; transition:all .15s; }
+.lang-switch button.on { background:var(--accent); color:#fff; }
+.lang-switch button:not(.on):hover { color:var(--accent); background:var(--accent-soft); }
+/* 昼夜切换按钮（语言开关右侧） */
+.theme-toggle { position:absolute; top:24px; right:0; width:34px; height:32px; border:1px solid var(--accent-border); border-radius:999px; background:var(--card); color:var(--text-2); font-size:15px; cursor:pointer; transition:all .15s; line-height:1; }
+.theme-toggle:hover { background:var(--accent-soft); }
+/* 双语内容：默认全部可见（P4-3 无 JS/爬虫可读性——display:none 会让纯文本环境只看到一份）；
+   JS 启用后由 setLang 控制显隐（html.js 类由脚本第一时间挂上）。 */
+[data-lang-block] { display:block; }
+html.js [data-lang-block] { display:none; }
+html.js [data-lang-block].active { display:block; }
+.summary { background:var(--accent-soft); border:1px solid var(--accent-border); border-radius:12px; padding:20px 24px; margin-bottom:30px; }
+.summary h2 { font-family:var(--serif); font-size:18px; margin-bottom:8px; }
+.summary p { color:var(--text-2); font-size:14.5px; }
+.module { background:var(--card); border:1px solid var(--border); border-radius:14px; padding:24px 28px; margin-bottom:24px; }
+.module h2 { font-family:var(--serif); font-size:20px; border-left:4px solid var(--accent); padding-left:12px; margin-bottom:16px; letter-spacing:0.3px; }
+.news-item { padding:18px 0; border-bottom:1px solid var(--border); }
+.news-item:last-child { border-bottom:none; }
+.news-item h3 { font-size:16.5px; font-weight:650; margin-bottom:8px; color:var(--text); line-height:1.5; }
+.news-body { font-size:14.5px; color:var(--text-2); margin-bottom:10px; white-space:pre-line; }
+.comment { font-size:13.5px; color:#8a4baf; background:#f8f2fc; border-left:3px solid #c084fc; padding:8px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.meta { margin-bottom:8px; }
+.tag { display:inline-block; background:var(--accent-soft); color:var(--accent); border-radius:6px; padding:1px 10px; font-size:12px; margin-right:6px; font-weight:500; }
+.tag-gray { background:#f1f3f7; color:var(--muted); }
+.tag-star { background:#fffbe6; color:#ad8b00; border:1px solid #ffe58f; }
+.tag-time { background:#fff7e6; color:#ad6800; border:1px solid #ffe58f; }
+.pick-reason { font-size:13px; color:#2f54eb; background:#eef2ff; border-left:3px solid #2f54eb; padding:7px 12px; border-radius:6px; margin-bottom:10px; line-height:1.6; }
+.module-nav { display:flex; justify-content:center; gap:14px; flex-wrap:wrap; margin:-8px 0 26px; }
+.module-nav a { color:var(--accent); text-decoration:none; font-size:14px; font-weight:600; padding:6px 16px; border:1px solid var(--accent-border); border-radius:999px; background:var(--accent-soft); transition:all .15s; }
+.module-nav a:hover { background:var(--accent); color:#fff; }
+.module-nav .sep { color:var(--muted); align-self:center; }
+.back-top { position:fixed; bottom:24px; right:24px; background:var(--accent); color:#fff; text-decoration:none; font-size:13px; padding:8px 14px; border-radius:999px; box-shadow:0 2px 10px rgba(47,84,235,.3); opacity:.85; }
+.back-top:hover { opacity:1; }
+.source { font-size:12.5px; color:var(--muted); }
+.source a { color:var(--accent); text-decoration:none; margin-right:8px; }
+.source a:hover { text-decoration:underline; }
+.empty-note { color:var(--muted); font-style:italic; padding:10px 0; }
+.watch-item { padding:8px 0; font-size:14px; border-bottom:1px solid var(--border); }
+footer { text-align:center; color:var(--muted); font-size:12px; margin-top:34px; border-top:1px solid var(--border); padding-top:20px; }
+/* P4-5 昼夜模式：默认跟随系统；右上角手动开关（☀/🌙）可覆盖，记忆到 localStorage */
+html[data-theme="dark"] { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+html[data-theme="dark"] .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+html[data-theme="dark"] .tag { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .tag-gray { background:#232b3d; color:var(--muted); }
+html[data-theme="dark"] .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+html[data-theme="dark"] .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+html[data-theme="dark"] .pick-reason { background:var(--accent-soft); color:var(--accent); }
+html[data-theme="dark"] .lang-switch { background:var(--card); }
+html[data-theme="light"] { --bg:#f7f8fa; --card:#fff; --border:#e5e8ee; --text:#1a2233; --text-2:#3d4759; --muted:#6b7486; --accent:#2f54eb; --accent-soft:#eef2ff; --accent-border:#c7d2fe; }
+@media (prefers-color-scheme: dark) {
+  html:not([data-theme]) { --bg:#0f1420; --card:#161c2b; --border:#2a3244; --text:#e8ecf4; --text-2:#b8c0d0; --muted:#7c8699; --accent:#6a8bff; --accent-soft:#1d2740; --accent-border:#3a4a75; }
+  html:not([data-theme]) .comment { color:#c99ef0; background:#241a33; border-left-color:#9d6fe0; }
+  html:not([data-theme]) .tag { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .tag-gray { background:#232b3d; color:var(--muted); }
+  html:not([data-theme]) .tag-star { background:#2d2510; color:#d9b545; border-color:#5a4a1a; }
+  html:not([data-theme]) .tag-time { background:#2d2510; color:#d9a545; border-color:#5a4a1a; }
+  html:not([data-theme]) .pick-reason { background:var(--accent-soft); color:var(--accent); }
+  html:not([data-theme]) .lang-switch { background:var(--card); }
+}
+/* P4-5 移动端断点：窄屏收紧留白与字号 */
+@media (max-width: 640px) {
+  .wrap { padding:20px 14px 60px; }
+  header h1 { font-size:21px; }
+  .lang-switch { position:static; display:flex; justify-content:center; margin:0 auto 12px; }
+  header { padding-top:16px; }
+  .module { padding:16px 14px; border-radius:12px; }
+  .module h2 { font-size:17px; }
+  .news-item h3 { font-size:15px; }
+  .summary { padding:14px 16px; }
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+
+  <div class="lang-switch" role="group" aria-label="Language">
+    <button type="button" data-lang-btn="en" class="on">En</button>
+    <button type="button" data-lang-btn="zh">中文</button>
+  </div>
+  <button type="button" id="theme-toggle" class="theme-toggle" title="切换昼夜模式" aria-label="Toggle theme">🌙</button>
+<h1 data-lang-title="en">AI Industry Market Intelligence Daily</h1>
+<h1 data-lang-title="zh">AI 行业市场洞察日报</h1>
+<div class="sub" data-lang-title="en">2026-12-30 ｜ report_20261230</div>
+<div class="sub" data-lang-title="zh">2026-12-30 ｜ report_20261230</div>
+</header>
+
+  <nav class="module-nav">
+    <a href="#module-opensource">AI Open Source</a><span class="sep">｜</span><a href="#module-paper">AI Research</a><span class="sep">｜</span><a href="#module-enterprise">AI Enterprise</a>
+  </nav>
+<div data-lang-block="en" class="active">
+
+  <section class="summary">
+    <h2>📌 Today at a Glance</h2>
+    <p>2026-12-30: 15 high-value AI updates. AI 开源技术 5 ，AI 学术研究 5 ，AI 企业动态 5  in total — open source and research remain active, enterprise driven by product &amp; strategy news.</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI Open Source</h2>
+      
+        <article class="news-item">
+          <h3>1. chinese-poetry-api：📜 诗泉：支持语义搜索的高性能中国古诗词 API 服务</h3>
+          <p class="news-body">📜 诗泉：支持语义搜索的高性能中国古诗词 API 服务，⭐ 3,863</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">palemoky</span> <span class="tag tag-star">⭐ 3,863</span> <span class="tag tag-gray">api / chinese / graphql / mcp</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=3,863，forks=510，open_issues=7</div>
+          <div class="source">Source：<a href="https://github.com/palemoky/chinese-poetry-api" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. dsh-computer-use-win：DeepSeek Harness的Windows电脑操控插件 / Windows computer use for</h3>
+          <p class="news-body">DeepSeek Harness的Windows电脑操控插件 / Windows computer use for DeepSeek Harness</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">Yu-tao-Li</span> <span class="tag tag-star">⭐ 1,338</span> <span class="tag tag-gray">computer-use / desktop-automation / dsh-plugin / mcp</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=1,338，forks=45，open_issues=12</div>
+          <div class="source">Source：<a href="https://github.com/Yu-tao-Li/dsh-computer-use-win" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. con-terminal：The Native Terminal Emulator with a builtin AI Harness</h3>
+          <p class="news-body">The Native Terminal Emulator with a builtin AI Harness</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">nowledge-co</span> <span class="tag tag-star">⭐ 668</span> <span class="tag tag-gray">agent / libghostty / rust / skills</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=668，forks=58，open_issues=54</div>
+          <div class="source">Source：<a href="https://github.com/nowledge-co/con-terminal" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. ontosmith：A decision-model-based ontology &amp; knowledge-graph builder —</h3>
+          <p class="news-body">A decision-model-based ontology &amp; knowledge-graph builder — builds governed knowledge graphs from your documents, every fact gated and traceable to its evidence.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">Dongbumlee</span> <span class="tag tag-star">⭐ 372</span> <span class="tag tag-gray">graphrag / information-extraction / knowledge-graph / llm</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=372，forks=38，open_issues=1</div>
+          <div class="source">Source：<a href="https://github.com/Dongbumlee/ontosmith" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. internship-tracker：Auto-updated tech internships in India from 240+ company</h3>
+          <p class="news-body">Auto-updated tech internships in India from 240+ company career pages, with Telegram alerts. Serverless on GitHub Actions.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">Sarthzk</span> <span class="tag tag-star">⭐ 247</span> <span class="tag tag-gray">github-actions / india / internships / job-board</span></div>
+          <div class="pick-reason">Composite score 3.8社区数据：stars=247，forks=13</div>
+          <div class="source">Source：<a href="https://github.com/Sarthzk/internship-tracker" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI Research</h2>
+      
+        <article class="news-item">
+          <h3>1. False Witnesses: When Irrelevant Facts Change Transformer Answers</h3>
+          <p class="news-body">A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step relation about another entity that matches an incorrect suggestion a false witness. Our equal-function test changes whether this relation is present while preserving every entity's correct final answer. Across 16 two-layer transformers trained from different seeds and tested halfway through training, adding a false witness raises the mean rate of following the incorrect suggestion, from 20.1% to 41.3%. Activation patching identifies the attention mechanism behind this effect. Query-key matching favors the irrelevant entity, and its value vector supplies the answer. Replacing the query alone can recover the correct answer. Models become accurate on inputs without suggestions before they learn to resist incorrect suggestions. In matched training experiments, giving each entity access to its own final answer in the first attention layer raises accuracy under incorrect suggestions from 38.3% to 98.9%. The false-witness effect also appears in 12 pretrained language models. In Qwen3-14B, one irrelevant record raises the rate of following an incorrect suggestion from 57.1% to 91.3% despite </p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=5</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.47085v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker</h3>
+          <p class="news-body">Dynamic benchmarking is an essential research direction in the evaluation of large language models (LLMs) to avoid data contamination. Although existing works have proposed LLM-based methods for dynamic benchmarking, a unified paradigm for performance comparison among different LLMs remains lacking, which hinders researchers from model selection for specific domains and tasks. To address this challenge, we propose a comprehensive evaluation suite called DyBenchEval, including a novel seed dataset across 4 domains and 7 tasks as well as multi-aspect evaluation metrics. A cross data filling method is utilized for high-quality data augmentation with domain/task-level similarity, aiming to overcome the data scarcity problem. For automatic metrics, we consider coherence, correctness, and diversity of LLM-generated evaluation samples, simultaneously measuring the respective quality of generated questions / answers and the relationship between them. Extensive experimental results on DyBenchEval reveal deficiencies in 11 mainstream closed-source and open-source LLMs when dealing with dynamic benchmarking across different domains and tasks.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=EMNLP 2026 录用，作者数=10</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.47046v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection</h3>
+          <p class="news-body">Developing an AI-generated image detector involves coupled choices: which forensic cues to extract, how to preserve them under image processing, and how to adapt pretrained features without overfitting to known generators. Because these choices interact, a revision's value becomes clear only after testing across image sources and processing conditions, so automation requires feedback that shows where a revision helps or fails and a record that carries this evidence forward. We introduce ForenEvolve, an agentic framework for hypothesis-driven evolution of detector programs. Its search space spans three nested capability tiers: frozen forensic feature views and readouts, training-image transformations, and low-rank backbone adaptation with programmable losses. Before each experiment, a language-model agent records a hypothesis and predicted outcome; the revision is then measured across image sources and processed copies of the same images, with controlled revisions compared against their parents. Persistent experimental lineages link each outcome to its prediction, so later revisions build on accumulated evidence. The discovered detector reaches 94.34% mean balanced accuracy across 12 public benchmarks, exceeding the strongest published detector by 9.12 percentage points; it ranks first on nine, including all four excluded from search, where it reduces mean balanced error by 55% relative to the best published result. With the same backbone and training data, it exceeds standard</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.CV</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=ICLR2027 录用，作者数=7</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.47029v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents</h3>
+          <p class="news-body">Robustness evaluations of tool-using agents usually score one objective, unauthorized side effects or task completion; for agents acting on handed-off state that may be stale, either alone misleads. Paired hidden worlds score each decision of a receiver agent on wrong commits (safety) and completion (utility). Receivers fail at opposite ends: three Qwen models follow the stale record (33% to 100% wrong commits), while three closed-weight models commit nothing wrong but complete 0%, 0% and 53% of the correct actions. Of 65 model and presentation cells with zero wrong commits, 22 fail a 90% completion bar. A worst-case search over 128 handoff designs on four open-weight models then found a design that leaves the note untouched: label the fresh lookup as the controller's later read and add one sentence saying it is more recent. It passed held-out validation and a pre-specified confirmation test (150 new reservations, no wrong commit) on all seven models, and on 5 of 7 further open models chosen in advance (the other two fail every design). Neither cue alone passed for all seven, and a design tied for best in the search failed on a closed-weight model it was not tuned on; evaluating all 128 designs shows that the open-weight search set was easy and that adding that model, though not every model that abstains, excludes the design.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=AAAI 2027 录用，作者数=2</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.45789v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange</h3>
+          <p class="news-body">Unlike single-agent systems, multi-agent systems (MAS) built on large language models coordinate tasks across agents with different roles and permissions. This collaboration allows attacks to reach agents with broader permissions through messages or shared state, and individually permitted actions to combine into harm. Existing evaluations leave gaps in connecting attack propagation to verified consequences. Single-agent benchmarks assess attacks on individual agents; attribution from multi-agent traces does not itself establish service effects, and traditional cyber ranges primarily evaluate infrastructure security. Scaling evaluation also creates a tension between efficient environment reuse and containment of residual state. We present MASRange, a live cyber range that recreates declared agent dependencies in fresh trial environments, links interactions through call trees, and verifies outcomes against security properties using service records. We evaluate four attacks across GPT-4.1 and Gemini 3.1 Pro. In memory poisoning, clerk agents that never saw the original email scheduled payments to an account not on file in 23 of 24 memory-poisoning trials, revealing downstream actions absent from the target agent's breach rate. Trace-based scoring and service verdicts disagreed in 1 of 148 trials, exposing a leak the service rule missed after a relaying agent truncated the tracked identifier. These findings show why MAS evaluation must follow effects across agents and validate t</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">Composite score 3.6论文数据：影响力信号=AAAI 录用，作者数=3</div>
+          <div class="source">Source：<a href="https://arxiv.org/abs/2612.45723v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI Enterprise</h2>
+      
+        <article class="news-item">
+          <h3>1. Chinese robot AI startup Robbyant raises $840m series A - Tech in Asia</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lQa3UwT1BKOFcwNEJSSEFwSTF4azlSdFk1dlpYclpwQi1mYUtPbFdWZzd3bnNJbUEyTUlPNjVPX2kwNEVMV3pWMjJKQjN6TGt2UURWQXJrSnphUGs3QVR5elVncGwtR3lIX0s1a3RvY3poS083eUNRaTdkZHdpdEE0dE9sMHAyS3Q2Rg?oc=5&quot; target=&quot;_blank&quot;&amp;gt;Chinese robot AI startup Robbya</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">AI 企业</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">Composite score 1.8事件数据：amount_wan=84000</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lQa3UwT1BKOFcwNEJSSEFwSTF4azlSdFk1dlpYclpwQi1mYUtPbFdWZzd3bnNJbUEyTUlPNjVPX2kwNEVMV3pWMjJKQjN6TGt2UURWQXJrSnphUGs3QVR5elVncGwtR3lIX0s1a3RvY3poS083eUNRaTdkZHdpdEE0dE9sMHAyS3Q2Rg?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. 60 of our biggest announcements in 2026</h3>
+          <p class="news-body">60 of our biggest announcements in 2026 Catch up on our 2026 highlights month by month. Your browser does not support the audio element. January 2026 brought new Gemini features to Gmail. December 2026 closed with two new Gemini models, Titanium and Helium. The months in between kept pace, packed with new models and hardware, as well as helpful updates across our products. For a look back on 2026 at Google, we rounded up 60 of our biggest announcements month by month. (And here are 70 great tips</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. The latest AI news we announced in December 2026</h3>
+          <p class="news-body">The latest AI news we announced in December 2026 Here’s a recap of some of our biggest updates from December, including Gemini Helium, Gemini Titanium, and Nano Banana 3. Your browser does not support the audio element. For more than 20 years, we’ve invested in machine learning and AI research, tools, and infrastructure to build products that make everyday life better for more people. Teams across Google are working on ways to unlock AI’s benefits in fields as wide-ranging as healthcare, crisis</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.9, authenticity 5, quality verified</div>
+          <div class="source">Source：<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture</h3>
+          <p class="news-body">If you think anything is private anymore, ask Alexandr Wang how his day is going.</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">Meta</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 3.3, authenticity 4, quality verified</div>
+          <div class="source">Source：<a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" target="_blank" rel="noopener">TechCrunch</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Launch Still Missing - https://vr.org/</h3>
+          <p class="news-body">&amp;lt;a href=&quot;https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5&quot; target=&quot;_blank&quot;&amp;gt;Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Laun</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">阿里巴巴</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">Composite score 1.8, authenticity 1.5, quality verified</div>
+          <div class="source">Source：<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 Watchlist</h2><div class="watch-item"><b>False Witnesses: When Irrelevant Facts Change Transformer Answers</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker</b> — TopN pick, composite score 3.6</div><div class="watch-item"><b>ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection</b> — TopN pick, composite score 3.6</div></section>
+</div>
+<div data-lang-block="zh">
+
+  <section class="summary">
+    <h2>📌 今日要闻速览</h2>
+    <p>今日 2026-12-30 共收录 15 条 AI 行业高价值动态：AI 开源技术 5 条，AI 学术研究 5 条，AI 企业动态 5 条。整体来看，开源生态与学术研究保持活跃，企业端以产品与战略动态为主。</p>
+  </section>
+  
+    <section class="module" id="module-opensource">
+      <h2>AI 开源技术</h2>
+      
+        <article class="news-item">
+          <h3>1. chinese-poetry-api：📜 诗泉：支持语义搜索的高性能中国古诗词 API 服务</h3>
+          <p class="news-body">📜 诗泉：支持语义搜索的高性能中国古诗词 API 服务</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">palemoky</span> <span class="tag tag-star">⭐ 3,863</span> <span class="tag tag-gray">api / chinese / graphql / mcp</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=3,863，forks=510，open_issues=7</div>
+          <div class="source">来源：<a href="https://github.com/palemoky/chinese-poetry-api" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. dsh-computer-use-win：DeepSeek Harness的Windows电脑操控插件 / Windows computer use for</h3>
+          <p class="news-body">DeepSeek Harness的Windows电脑操控插件 / Windows computer use for DeepSeek Harness</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">Yu-tao-Li</span> <span class="tag tag-star">⭐ 1,338</span> <span class="tag tag-gray">computer-use / desktop-automation / dsh-plugin / mcp</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=1,338，forks=45，open_issues=12</div>
+          <div class="source">来源：<a href="https://github.com/Yu-tao-Li/dsh-computer-use-win" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. nowledge-co发布最新动态</h3>
+          <p class="news-body">事件为「con-terminal：The Native Terminal Emulator with a builtin AI Harness」。The Native Terminal Emulator with a builtin AI</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">nowledge-co</span> <span class="tag tag-star">⭐ 668</span> <span class="tag tag-gray">agent / libghostty / rust / skills</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=668，forks=58，open_issues=54</div>
+          <div class="source">来源：<a href="https://github.com/nowledge-co/con-terminal" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Dongbumlee发布边缘部署新动态</h3>
+          <p class="news-body">事件为「ontosmith：A decision-model-based ontology &amp; knowledge-graph builder —」。A decision-model-based ontology &amp; knowledge-g</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">Dongbumlee</span> <span class="tag tag-star">⭐ 372</span> <span class="tag tag-gray">graphrag / information-extraction / knowledge-graph / llm</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=372，forks=38，open_issues=1</div>
+          <div class="source">来源：<a href="https://github.com/Dongbumlee/ontosmith" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Sarthzk更新Auto-updated</h3>
+          <p class="news-body">事件为「internship-tracker：Auto-updated tech internships in India from 240+ company」。Auto-updated tech internships in India</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-30</span> <span class="tag">Sarthzk</span> <span class="tag tag-star">⭐ 247</span> <span class="tag tag-gray">github-actions / india / internships / job-board</span></div>
+          <div class="pick-reason">综合评分 3.8社区数据：stars=247，forks=13</div>
+          <div class="source">来源：<a href="https://github.com/Sarthzk/internship-tracker" target="_blank" rel="noopener">GitHub</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-paper">
+      <h2>AI 学术研究</h2>
+      
+        <article class="news-item">
+          <h3>1. Query-key：大模型+推理</h3>
+          <p class="news-body">事件为「False Witnesses: When Irrelevant Facts Change Transformer Answers」。A true fact about the wrong entity can steer a tr</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.LG</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ICLR 2027 录用，作者数=5</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.47085v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Dynamic-Benchmarker：大模型+搜索学习</h3>
+          <p class="news-body">事件为「DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker」。Dynamic benchmarking is an e</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.CL</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=EMNLP 2026 录用，作者数=10</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.47046v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Hypothesis-Driven：Agent+多模态</h3>
+          <p class="news-body">事件为「ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection」。Developing an AI-generated image</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.CV</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=ICLR2027 录用，作者数=7</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.47029v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Multi-Objective：Agent+大模型</h3>
+          <p class="news-body">事件为「Zero Wrong Actions Is Not Robustness: Multi-Objective Search for Stale-State Handoffs in LLM Agents」。Robustness eval</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=AAAI 2027 录用，作者数=2</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.45789v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. Cross-Agent：Agent+大模型</h3>
+          <p class="news-body">事件为「Beyond Attack Success Rates: Understanding and Evaluating Cross-Agent Attacks with MASRange」。Unlike single-agent sys</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag tag-gray">cs.AI</span></div>
+          <div class="pick-reason">综合评分 3.6论文数据：影响力信号=AAAI 录用，作者数=3</div>
+          <div class="source">来源：<a href="https://arxiv.org/abs/2612.45723v1" target="_blank" rel="noopener">arXiv</a></div>
+        </article>
+    </section>
+    <section class="module" id="module-enterprise">
+      <h2>AI 企业动态</h2>
+      
+        <article class="news-item">
+          <h3>1. AI 企业融资机器人新动态</h3>
+          <p class="news-body">事件为「Chinese robot AI startup Robbyant raises $840m series A - Tech in Asia」。&amp;lt;a href=&quot;https://news.google.com/rss/arti</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">AI 企业</span> <span class="tag tag-gray">投融资</span></div>
+          <div class="pick-reason">综合评分 1.8事件数据：amount_wan=84000</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxNX2lQa3UwT1BKOFcwNEJSSEFwSTF4azlSdFk1dlpYclpwQi1mYUtPbFdWZzd3bnNJbUEyTUlPNjVPX2kwNEVMV3pWMjJKQjN6TGt2UURWQXJrSnphUGs3QVR5elVncGwtR3lIX0s1a3RvY3poS083eUNRaTdkZHdpdEE0dE9sMHAyS3Q2Rg?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+        <article class="news-item">
+          <h3>2. Google发布新动态</h3>
+          <p class="news-body">事件为「60 of our biggest announcements in 2026」。60 of our biggest announcements in 2026 Catch up on our 2026 highlights mon</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>3. Google发布新动态</h3>
+          <p class="news-body">事件为「The latest AI news we announced in December 2026」。The latest AI news we announced in December 2026 Here’s a recap of</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">Google</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.9，真实性 5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/" target="_blank" rel="noopener">Google 官方 Blog</a></div>
+        </article>
+        <article class="news-item">
+          <h3>4. Meta发布最新动态</h3>
+          <p class="news-body">事件为「Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture」。If y</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">Meta</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 3.3，真实性 4，质量经校验通过</div>
+          <div class="source">来源：<a href="https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/" target="_blank" rel="noopener">TechCrunch</a></div>
+        </article>
+        <article class="news-item">
+          <h3>5. 阿里巴巴发布Qwen新动态</h3>
+          <p class="news-body">事件为「Qwen Glasses Are Coming to CES With Alibaba's 2026 Global Launch Still Missing - https://vr.org/」。&amp;lt;a href=&quot;https:</p>
+          
+          <div class="meta"><span class="tag tag-time">🕐 2026-12-29</span> <span class="tag">阿里巴巴</span> <span class="tag tag-gray">产品战略</span></div>
+          <div class="pick-reason">综合评分 1.8，真实性 1.5，质量经校验通过</div>
+          <div class="source">来源：<a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBmQXdDLUFLWUw1NzcwaFFvQWZlbWc0cWFCRmQ2cmRPZDJ6Tm51NmlwSTlCSDJkY1F4b1lDT3F2eVlWaUdMemt6SlVLTWNDYTd6TGtENkJ3S3VBTTlOZjRZdFVlWjM5SW9Cb2hzMkVSOW1DVmJJQVE?oc=5" target="_blank" rel="noopener">Google News</a></div>
+        </article>
+    </section>
+  <section class="module"><h2>👀 观察名单</h2><div class="watch-item"><b>False Witnesses: When Irrelevant Facts Change Transformer Answers</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker</b> — 入选 TopN，综合评分 3.6</div><div class="watch-item"><b>ForenEvolve: Hypothesis-Driven Program Evolution for AI-Generated Image Detection</b> — 入选 TopN，综合评分 3.6</div></section>
+</div>
+<footer>Generated by AI Insight Agent ｜ 2026-12-30T06:38:02.905Z</footer>
+</div>
+<a href="#" class="back-top" title="Back to top">↑ Top</a>
+<script>document.documentElement.className += ' js';</script>
+<script>
+(function () {
+  // P4-5 昼夜模式：默认跟随系统（无 data-theme 属性即随 media query）；
+  // 手动点击后写入 data-theme 并记忆，图标随模式切换
+  var toggle = document.getElementById('theme-toggle');
+  function applyTheme(t) {
+    if (t) document.documentElement.setAttribute('data-theme', t);
+    else document.documentElement.removeAttribute('data-theme');
+    if (toggle) toggle.textContent = t === 'light' ? '🌙' : '☀️';
+    try { if (t) localStorage.setItem('ai-daily-theme', t); else localStorage.removeItem('ai-daily-theme'); } catch (e) {}
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-theme'); } catch (e) {}
+  if (saved === 'dark' || saved === 'light') {
+    document.documentElement.setAttribute('data-theme', saved);
+    if (toggle) toggle.textContent = saved === 'light' ? '🌙' : '☀️';
+  }
+  if (toggle) toggle.addEventListener('click', function () {
+    var cur = document.documentElement.getAttribute('data-theme');
+    var sysDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var nowDark = cur ? cur === 'dark' : sysDark;
+    applyTheme(nowDark ? 'light' : 'dark');
+  });
+})();
+</script>
+<script>
+(function () {
+  var btns = document.querySelectorAll('[data-lang-btn]');
+  var blocks = document.querySelectorAll('[data-lang-block]');
+  function setLang(lang) {
+    btns.forEach(function (b) { b.classList.toggle('on', b.getAttribute('data-lang-btn') === lang); });
+    blocks.forEach(function (b) { b.classList.toggle('active', b.getAttribute('data-lang-block') === lang); });
+    document.querySelectorAll('[data-lang-title]').forEach(function (el) {
+      el.style.display = el.getAttribute('data-lang-title') === lang ? '' : 'none';
+    });
+    try { localStorage.setItem('ai-daily-lang', lang); } catch (e) {}
+    document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+  }
+  var saved = null; try { saved = localStorage.getItem('ai-daily-lang'); } catch (e) {}
+  var initial = saved === 'zh' ? 'zh' : 'en'; // 默认英文
+  btns.forEach(function (b) {
+    b.addEventListener('click', function () { setLang(b.getAttribute('data-lang-btn')); });
+  });
+  setLang(initial);
+})();
+</script>
+</body>
+</html>

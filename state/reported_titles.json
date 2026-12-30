@@ -1,27 +1,4 @@
 {
- "2026-12-15": {
-  "paper": [
-   "paper|structural distances metric learning conceptual review architectural floor plan ",
-   "paper|personalized visual representation alignment generative multimodal recommendatio",
-   "paper|yuheng benchmarking implicit multimodal safety chinese high context communicatio",
-   "paper|provenance tracing world models was this agent trained my world model",
-   "paper|evaluating improving search relevance two sided marketplaces human aligned multi"
-  ],
-  "opensource": [
-   "opensource|goose source extensible ai agent that goes beyond code",
-   "opensource|trueforge source agent harness runtime layer that",
-   "opensource|moss low latency llm inference built retrieval",
-   "opensource|juggler juggler code agent",
-   "opensource|ai infra init record my learning path ai infra especially"
-  ],
-  "enterprise": [
-   "enterprise|称其 基建资金已落实至 财年 单季负自由现金流达 oracle ai 2030 24 4 billion",
-   "enterprise|judgement bubble",
-   "enterprise|dynamic weird machine programming",
-   "enterprise|more helpful creative agent google flow",
-   "enterprise|how gemini 4 is helping scientists accelerate their research"
-  ]
- },
  "2026-12-16": {
   "paper": [
    "paper|safeumm safety alignment unified multimodal models learned refinement utility aw",
@@ -325,6 +302,29 @@
    "enterprise|tencent hunyuan hypa letting coding agents control robots through five interface",
    "enterprise|minicpm o 5 vs qwen3 8 omni flash two api omni models orcarouter",
    "enterprise|tencent hunyuan flash tier model hy4 flash 224b total parameters 12b activated p"
+  ]
+ },
+ "2026-12-30": {
+  "paper": [
+   "paper|false witnesses when irrelevant facts change transformer answers",
+   "paper|dybencheval comprehensive evaluation suite measuring llm dynamic benchmarker",
+   "paper|forenevolve hypothesis driven program evolution ai generated image detection",
+   "paper|zero wrong actions is not robustness multi objective search stale state handoffs",
+   "paper|beyond attack success rates understanding evaluating cross agent attacks masrang"
+  ],
+  "opensource": [
+   "opensource|诗泉 支持语义搜索的高性能中国古诗词 服务 chinese poetry api api",
+   "opensource|电脑操控插件 dsh computer use win deepseek harness windows windows computer use",
+   "opensource|con terminal native terminal emulator builtin ai harness",
+   "opensource|ontosmith decision model based ontology knowledge graph builder",
+   "opensource|internship tracker auto updated tech internships india 240 company"
+  ],
+  "enterprise": [
+   "enterprise|chinese robot ai startup robbyant 840m series tech asia",
+   "enterprise|60 our biggest announcements 2026",
+   "enterprise|ai news we december 2026",
+   "enterprise|meta has been selling sunny story about ai but private chief ai officer painted ",
+   "enterprise|qwen glasses are coming ces alibaba s 2026 global still missing https vr org"
   ]
  }
 }
