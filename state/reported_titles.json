@@ -1,27 +1,4 @@
 {
- "2026-12-17": {
-  "paper": [
-   "paper|prediction powered corpus mining coverage valid statistics scarce labels",
-   "paper|feature selection trajectory inference",
-   "paper|cari chain aware recursive induction towards coherent multi step visual reasonin",
-   "paper|beyond top k iterative retrieval refinement lets weak retriever identify product",
-   "paper|instantprotect zero shot facial privacy protection via identity anchored dual gu"
-  ],
-  "opensource": [
-   "opensource|moss low latency llm inference built retrieval",
-   "opensource|tair kvcache alibaba cloud s high performance kvcache system llm",
-   "opensource|internship tracker auto updated tech internships india 160 company",
-   "opensource|comfy webui recipe driven waas platform comfyui that turns",
-   "opensource|claude mem persistent context across sessions every agent"
-  ],
-  "enterprise": [
-   "enterprise|cyera cybersecurity startup focused agent safety 1b",
-   "enterprise|how brex is testing daybreak speed up security reviews",
-   "enterprise|advancing frontier cyber defense gemini titanium",
-   "enterprise|meta s muse can now make images videos so brace holiday ai slop",
-   "enterprise|muse arrives meta ai glasses us"
-  ]
- },
  "2026-12-18": {
   "paper": [
    "paper|j2list two level listwise scoring jev long document reranking",
@@ -325,6 +302,21 @@
    "enterprise|腾讯发布新年全员信 所有核心业务站上 前线 开启新一轮创业 ai",
    "enterprise|alibaba qwen qwen image 3 5 100 round image editing marktechpost",
    "enterprise|alibaba qwen image 3 5 claiming consistency across more than 100 edits superpowe"
+  ]
+ },
+ "2027-01-01": {
+  "paper": [
+   "paper|lego sam segment any lego model through chain disassembly",
+   "paper|orch2act is there anything orchestrate bounding value expert orchestration",
+   "paper|silent influence how minimal inter agent context shapes llm behavior",
+   "paper|understanding state tracking multimodal llms study final state sufficiency graph",
+   "paper|sign symmetric perturbation credit rlvr reward free neutrality conflict reasonin"
+  ],
+  "enterprise": [
+   "enterprise|south florida startups billions 2026 here are 10 biggest deals business journals",
+   "enterprise|alibaba qwen audio 4 models trained partly own ai chips technode",
+   "enterprise|zenmux adds seedance 2 6 video generation model api platform des moines register",
+   "enterprise|key facts tencent hypa reportedly considers shifting up half nvidia budget local"
   ]
  }
 }
