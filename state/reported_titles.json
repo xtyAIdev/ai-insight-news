@@ -1,27 +1,4 @@
 {
- "2026-12-18": {
-  "paper": [
-   "paper|j2list two level listwise scoring jev long document reranking",
-   "paper|duplexkv understanding learning kv cache eviction full duplex speech models",
-   "paper|crisp validity criteria intervention based chain thought faithfulness",
-   "paper|what trust what learn grounded learning curriculum self evolving large multimoda",
-   "paper|selfoley turning audio conditioned video audio models text guided source selecto"
-  ],
-  "opensource": [
-   "opensource|tensorfold llm inference engine metal cuda vulkan",
-   "opensource|agent foundation a13n build run manage ai agents scale your",
-   "opensource|connectonion cli is all you need",
-   "opensource|awesome ai agents collection autonomous agents powered llm",
-   "opensource|用来驯服 的效果绝佳的多角色 puax ai agent prompt skills"
-  ],
-  "enterprise": [
-   "enterprise|ai search startup exa 500m series d 7b triples may valuation ai weekly",
-   "enterprise|global post election report",
-   "enterprise|perfectted is making ai everyone s advantage",
-   "enterprise|embeddinggemma biomedicine",
-   "enterprise|meta s muse wants be voice your app"
-  ]
- },
  "2026-12-19": {
   "paper": [
    "paper|swelsp symbol indexed navigation efficient coding agents",
@@ -317,6 +294,27 @@
    "enterprise|alibaba qwen audio 4 models trained partly own ai chips technode",
    "enterprise|zenmux adds seedance 2 6 video generation model api platform des moines register",
    "enterprise|key facts tencent hypa reportedly considers shifting up half nvidia budget local"
+  ]
+ },
+ "2027-01-02": {
+  "paper": [
+   "paper|scaffolding compression not latent composition controlled grpo token squeezing v",
+   "paper|generalization under imperfect geometry empirical study llm based robot coding a",
+   "paper|when does scheduling help rules fixed periods learning agent delta crdt synchron",
+   "paper|personalosworld benchmarking persistent personal agents real computer environmen",
+   "paper|when does merging language help translated copies multilingual retrieval evaluat"
+  ],
+  "opensource": [
+   "opensource|aegis stack generate full stack python apps you can hand agent",
+   "opensource|graphiti build real time knowledge graphs ai agents",
+   "opensource|omlx llm inference server continuous batching ssd caching",
+   "opensource|hermes webui hermes webui best way use hermes agent web",
+   "opensource|openbot self hostable alternative closed ai bots"
+  ],
+  "enterprise": [
+   "enterprise|pitchbook us startups 618 5b 2026 80 ai ai weekly",
+   "enterprise|icymi alibaba qwen image 3 5 image editing model testingcatalog ai news",
+   "enterprise|alibaba qwen qwen audio 4 live asr tts voice models marktechpost"
   ]
  }
 }
